@@ -1,0 +1,47 @@
+{
+  "scenarios_requested": 60,
+  "accepted": 59,
+  "failed": 1,
+  "failed_by_reason": {
+    "rejected:digits_in_text": 1
+  },
+  "candidates": 1,
+  "concurrency": 4,
+  "seed": 1,
+  "model": "gemini-3.5-flash-lite",
+  "critic_model": null,
+  "prompt_version": "p9",
+  "wall_seconds": 89.23599639999884,
+  "generator_calls": 78,
+  "critic_calls": 0,
+  "generator_tokens": {
+    "prompt": 134530,
+    "output": 49039,
+    "thoughts": 0,
+    "total": 183569
+  },
+  "critic_tokens": {
+    "prompt": 0,
+    "output": 0,
+    "thoughts": 0,
+    "total": 0
+  },
+  "generator_outcomes": {
+    "ok": 59,
+    "rejected": 13
+  },
+  "rejection_rate": 0.2435897435897436,
+  "critic_outcomes": {},
+  "rejection_issue_codes": {
+    "word_budget": 2,
+    "digits_in_text": 4,
+    "number_rule": 4,
+    "secret_request_in_legit": 1,
+    "verification_rule": 1,
+    "disclaimer": 1,
+    "behavior_mismatch": 1,
+    "coinage": 1,
+    "real_entity": 1
+  },
+  "note": "merged: first pass plus --resume --retry-round 1 and 2 for the failed scenario"
+}

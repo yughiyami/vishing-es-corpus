@@ -1,0 +1,44 @@
+{
+  "passes": 9,
+  "accepted": 3977,
+  "wall_seconds": 5875.099161700004,
+  "generator_calls": 4848,
+  "generator_tokens": {
+    "prompt": 7907012,
+    "output": 2809118,
+    "thoughts": 0,
+    "total": 10716130
+  },
+  "generator_outcomes": {
+    "ok": 3977,
+    "rejected": 600,
+    "http_429": 263,
+    "http_0": 7,
+    "max_tokens": 1
+  },
+  "rejection_issue_codes": {
+    "number_rule": 201,
+    "word_budget": 123,
+    "secret_request_in_legit": 21,
+    "behavior_mismatch": 8,
+    "coinage": 192,
+    "real_entity": 12,
+    "disclaimer": 67,
+    "foreign_link": 6,
+    "signal_turn": 2,
+    "victim_advice": 8,
+    "verification_rule": 3,
+    "digits_in_text": 5,
+    "schema": 3,
+    "stage_directions": 18
+  },
+  "failed_by_reason": {
+    "rejected:coinage": 38,
+    "rejected:disclaimer": 8,
+    "rejected:word_budget": 7,
+    "rejected:secret_request_in_legit": 3,
+    "rejected:number_rule": 11,
+    "http_429": 26
+  },
+  "rejection_rate": 0.1796617161716172
+}

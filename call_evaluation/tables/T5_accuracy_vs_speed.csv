@@ -1,0 +1,14 @@
+system,label,device,wer,wer_lo,wer_hi,key_hits,lag_p50_s,share_le_3s,rtf,rtf_note,p50_le_3s,pareto_phone_wer_vs_lag_p50
+phone1_base_b5,"Phone 1, Whisper base, beam 5, full context",Phone 1 (POCO X5 Pro),0.4511,0.3891,0.5086,70,3.486,0.1716,0.7815,"phone, replay",False,True
+phone1_base_b1,"Phone 1, Whisper base, beam 1, ctx 768",Phone 1 (POCO X5 Pro),0.5053,0.4432,0.565,60,1.203,0.9407,0.3525,"phone, replay",True,True
+a71_base_b1,"Phone 2 (A71), Whisper base, beam 1, ctx 768",Phone 2 (Samsung Galaxy A71),0.5053,0.4432,0.565,60,1.861,0.9852,0.5324,"phone, replay",True,False
+a71_small_q5,"Phone 2 (A71), Whisper small q5_1, beam 1, ctx 768",Phone 2 (Samsung Galaxy A71),0.3669,0.3078,0.4267,82,34.143,0.0,3.6187,"phone, replay",False,True
+pc_base,"PC faster-whisper base (int8, whole session, global norm)",PC CPU int8,0.3911,0.3363,0.4515,87,,,0.1128,"PC CPU, whole-session offline decode",,
+pc_base_win,"PC faster-whisper base (per-30 s-window norm, sanity check)",PC CPU int8,0.4279,0.3535,0.5114,87,,,0.0739,"PC CPU, whole-session offline decode",,
+pc_small,PC faster-whisper small (int8),PC CPU int8,0.2798,0.2305,0.3324,96,,,0.2483,"PC CPU, whole-session offline decode",,
+pc_medium,PC faster-whisper medium (int8),PC CPU int8,0.2769,0.2218,0.3376,114,,,2.3375,"PC CPU, whole-session offline decode",,
+f1_greedy,"F1 Conformer-CTC 6.5 M, greedy (float PyTorch, seg/analytic)",PC CPU float,0.5305,0.4862,0.575,64,,,0.0072,"PC CPU float, front end + model",,
+f1_lex_analytic,"F1 + lexicon decoder (bgp_v4_b8), int8 engine, analytic",int8 C engine on PC (run_lex_wsl.py),0.4666,0.4261,0.5075,66,,,0.103,"C engine, per results_lexicon.json",,
+f1_eng_greedy_analytic,"F1 int8 engine, greedy, analytic",int8 C engine on PC (run_lex_wsl.py),0.5266,0.4834,0.5694,66,,,,,,
+f1_lex_calibrated,"F1 + lexicon decoder (bgp_v4_b8), int8 engine, calibrated (secondary)",int8 C engine on PC (run_lex_wsl.py),0.4724,0.4279,0.518,68,,,,,,
+f1_eng_greedy_calibrated,"F1 int8 engine, greedy, calibrated (secondary)",int8 C engine on PC (run_lex_wsl.py),0.5198,0.4771,0.5623,63,,,,,,

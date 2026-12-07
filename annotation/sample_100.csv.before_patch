@@ -1,0 +1,1507 @@
+﻿item_id,dialogue,realism_1_5,perceived_label,perceived_first_fraud_turn,comments
+R001,"0 CONTESTA: ¿Hola?
+1 LLAMANTE: Aló, buenas tardes, me comunico con el señor Deyvis Cárdenas de parte de Billetera Tinkuy.
+2 CONTESTA: Sí, con él habla, ¿de qué empresa me dice?
+3 LLAMANTE: Le llamo por el ticket que dejó abierto ayer sobre su recarga de ochenta soles.
+4 CONTESTA: Ah, sí, es que hice la operación y no llegaba el saldo a mi cuenta, me preocupé un poco.
+5 LLAMANTE: Claro, lo entiendo perfectamente, mmm, justamente revisando su caso en el sistema vi que faltaba validar un dato para proceder con el abono.
+6 CONTESTA: Espere, ¿ustedes llaman para pedir datos personales? Porque siempre dicen que tenga cuidado con eso.
+7 LLAMANTE: No se preocupe por eso, mire, para confirmar que hablo con el titular, ¿podría facilitarme su número de DNI por favor?
+8 CONTESTA: A ver, es cero cero cero cero seis ocho uno nueve, pero igual me da desconfianza, o sea, uno nunca sabe quién está al otro lado.
+9 LLAMANTE: Es muy comprensible su duda, señor Deyvis. Para que se sienta totalmente seguro, le sugiero que cierre esta llamada y revise la sección de ayuda dentro de la aplicación móvil de Billetera Tinkuy, ahí sale reflejado el estado actual de su solicitud.
+10 CONTESTA: Ah, ¿en la misma aplicación aparece registrado este problema?
+11 LLAMANTE: Así es, señor Deyvis, allí mismo va a ver el detalle de su caso y puede continuar el proceso directamente desde la plataforma oficial sin necesidad de dudar.
+12 CONTESTA: Está bien, voy a ingresar a la aplicación para revisar lo que me dice, gracias por la aclaración.
+13 LLAMANTE: A usted por su tiempo, que tenga una buena tarde, hasta luego.",,,,
+R002,"0 CONTESTA: ¿Hola?
+1 LLAMANTE: Aló, señora Katherine, le hablo de la comisaría central. Su hijo está retenido por un problema grave.
+2 CONTESTA: ¿Qué? ¿Mi hijo? Dios mío, ¿qué ha pasado? Ayúdeme, por favor.
+3 LLAMANTE: Mire, tranquilícese, estamos investigando un secuestro al paso. Debe seguir las instrucciones de inmediato para liberarlo.
+4 CONTESTA: Sí, sí, hago lo que sea. Dígame qué tengo que hacer, por favor.
+5 LLAMANTE: A ver, escuche bien. Debe transferir treinta soles ahora mismo al número nueve cero cero cero cero cero cuatro cero nueve.
+6 CONTESTA: Ya, ya mismo lo hago en el celular, espere un segundo.
+7 LLAMANTE: No cuelgue la llamada, manténgase en la línea porque esto es urgente y hay que actuar rápido.
+8 CONTESTA: Un momentito, que mi vecina está tocando la puerta... Ya le dije que estoy ocupada. Listo, ya hice la transferencia.
+9 LLAMANTE: Muy bien, quédese tranquila, ahora espere nuestra confirmación en la línea.",,,,
+R003,"0 CONTESTA: ¿Sí, aló?
+1 LLAMANTE: Muy buenos días, señor Segundo Salazar, le saluda Lucía Paredes del área de seguridad de Banco Río Sereno. ¿Cómo se encuentra usted el día de hoy?
+2 CONTESTA: Buenos días, señora. Estoy bien, gracias a Dios, aquí en casa pasando el rato. ¿En qué le puedo servir?
+3 LLAMANTE: Me alegra mucho escuchar eso, señor Segundo. Le llamo desde la central de Lima porque hemos detectado un movimiento extraño en sus cuentas que requiere nuestra atención inmediata.
+4 CONTESTA: ¿Un movimiento extraño? Pero si yo casi no uso la tarjeta, solamente retiro mi pensión a inicios de mes y nada más.
+5 LLAMANTE: Comprendo perfectamente, señor Segundo. Justamente por eso nos comunicamos, para proteger sus ahorros de cualquier inconveniente que pueda presentarse en el sistema.
+6 CONTESTA: Mire usted, qué susto me da escuchar eso. ¿Y qué es lo que ha pasado exactamente con mi cuenta?
+7 LLAMANTE: No se preocupe, estamos aquí para guiarle paso a paso. Para verificar su identidad y continuar con la revisión, ¿podría confirmarme por favor su número de documento de identidad?
+8 CONTESTA: Un momentito, déjame buscar mi documento porque lo tengo guardado en la cómoda. A ver... sí, aquí está. Es cero cero cero cero ocho siete cinco nueve.
+9 LLAMANTE: Muchas gracias, señor Segundo. Los datos coinciden correctamente con nuestros registros internos. Ahora bien, para asegurar que su dinero no corra riesgos, debemos transferirlo a una cuenta de custodia temporal.
+10 CONTESTA: ¿Cómo dice? ¿Transferir mi dinero a otra cuenta? Eso suena un poco extraño, la verdad.
+11 LLAMANTE: Es un procedimiento estándar de seguridad de Banco Río Sereno, señor Segundo. Si no lo hacemos antes de las seis de la tarde, sus fondos podrían quedar bloqueados indefinidamente por el sistema.
+12 CONTESTA: Ay, Dios mío, ¿bloqueados? Pero si ese dinero es para mis medicinas y la comida de la semana. ¿Por qué pasaría eso?
+13 LLAMANTE: Porque hay una alerta roja en el sistema central, señor Segundo. Debe realizar la transferencia de doscientos soles hacia la cuenta segura que le dictaré en este mismo instante para evitar la pérdida total.
+14 CONTESTA: Disculpe un segundo, señorita, que por aquí está pasando el vendedor de gas y hace mucha bulla con su claxon. ¿Me puede repetir lo que dijo de la cuenta?
+15 LLAMANTE: Le decía, señor Segundo, que debe transferir doscientos soles ahora mismo a la cuenta de respaldo antes de que sea demasiado tarde y pierda todo su capital.
+16 CONTESTA: ¿Sabe qué? Mejor voy a ir personalmente a la agencia bancaria que está cerca de mi casa mañana temprano porque yo no voy a estar transfiriendo nada por teléfono a desconocidos.
+17 LLAMANTE: Señor Segundo, espere un momento, si usted sale mañana ya no habrá tiempo porque el bloqueo se hará efectivo hoy mismo en pocos —
+18 CONTESTA: Ya, chau.",,,,
+R004,"0 CONTESTA: ¿Sí?
+1 LLAMANTE: Buenos días, hablo con la señora Marleni Salazar?
+2 CONTESTA: Sí, con ella misma. ¿De qué parte es?
+3 LLAMANTE: Le llamo de Banco Aurora Andina, mi nombre es Katherine Vásquez, área de atención al cliente.
+4 CONTESTA: Mmm, ¿es por alguna tarjeta o algo? Porque yo casi no uso ese banco.
+5 LLAMANTE: No se preocupe, es respecto a una cuenta de ahorros que mantiene abierta pero sin movimientos desde hace muchos meses.
+6 CONTESTA: Ah, la cuenta antigua. Bueno, es que ya no la uso, la dejé ahí nada más.
+7 LLAMANTE: Justamente por eso le contacto, señora Marleni, porque según los reglamentos vigentes, toda cuenta inactiva por un periodo prolongado entra en un proceso de cierre administrativo.
+8 CONTESTA: ¿Y eso qué significa? ¿Se va a perder mi dinero si hay algo ahí?
+9 LLAMANTE: A ver, si hay un saldo menor, este pasa a custodia, pero el motivo principal de la llamada es avisarle que tiene un plazo de treinta días para realizar un pequeño depósito o acercarse a una ventanilla a reactivarla si desea mantenerla abierta.
+10 CONTESTA: Pucha, es que ir hasta una agencia me complica un poco por el trabajo, y —
+11 LLAMANTE: Claro, lo entiendo perfectamente, por eso le menciono que también puede hacer un depósito mínimo desde trescientos soles mediante nuestros canales digitales habituales.
+12 CONTESTA: Ya, pero mire, yo ahora desconfío un poco de estas llamadas porque siempre llaman supuestamente del banco para estafar.
+13 LLAMANTE: Tiene toda la razón en dudar, señora Marleni, hoy en día hay que tener cuidado. Por eso le sugiero que si prefiere no hacer nada por teléfono, puede verificar esta misma alerta ingresando a nuestra web oficial digitando en su navegador example punto com barra a cinco siete uno nueve dos.
+14 CONTESTA: A ver, anótame bien eso o mejor dime si puedo llamar yo a un número oficial para estar más segura.
+15 LLAMANTE: Por supuesto, puede marcar al número de devolución de llamada que le puedo dictar si desea.
+16 CONTESTA: A ver, dictámelo por favor, para apuntarlo.
+17 LLAMANTE: Es el nueve cero cero cero nueve seis seis cinco seis, repito, nueve cero cero cero nueve seis seis cinco seis.
+18 CONTESTA: Ya lo anoté. Y dime, si dejo que se cierre sola la cuenta, ¿hay alguna penalidad o multa que me vayan a cobrar?
+19 LLAMANTE: No, multas no hay porque no es una tarjeta de crédito, simplemente la cuenta se cancela de forma definitiva y si hubiera un saldo remanente menor, queda disponible en la oficina principal para cuando pueda recogerlo.
+20 CONTESTA: Ah, bueno saberlo. ¿Y si quiero cerrarla de una vez sin ir?
+21 LLAMANTE: Para el cierre definitivo sí requerimos una firma presencial por motivos de seguridad del titular, por eso le indicábamos que tenía los treinta días para decidir si la mantiene o la cierra en agencia.
+22 CONTESTA: Entiendo, entonces voy a revisar con calma este fin de semana si me acerqu —
+23 LLAMANTE: Exacto, tómese el tiempo necesario, señora Marleni, no hay urgencia de hacerlo hoy mismo.
+24 CONTESTA: Ya, muy amable por la información, voy a llamar al número que me dio para confirmar.
+25 LLAMANTE: A usted por atenderme, que tenga un excelente día.",,,,
+R005,"0 LLAMANTE: Buenas, ¿hablo con señor Rolando Salazar?
+1 CONTESTA: Buenas tardes, disculpe la demora, estaba ocupado. Dígame usted.
+2 LLAMANTE: Buenas tardes, señor Rolando. Le llamo de Mensajería Rayo del Sur. Quería avisarle que pasaré por la oficina postal a recoger su paquete, ¿está bien?
+3 CONTESTA: Mmm, sí, claro que sí. Le agradezco mucho el favor, señorita Marleni.
+4 LLAMANTE: No se preocupe, me queda de camino —a ver si paso por ahí en un momento.
+5 CONTESTA: Perfecto, le estaré esperando entonces, muchas gracias por avisar.",,,,
+R006,"0 CONTESTA: ¿Aló, sí?
+1 LLAMANTE: Hola, papá, soy Fiorella. Te llamo a ver si ya despertaste bien.
+2 CONTESTA: Hola, hija, mmm, sí, recién despierto. Estoy un poco cansado todavía.
+3 LLAMANTE: Disculpa que te despierte temprano, pero quería pedirte un favorcito sobre la propina semanal.
+4 CONTESTA: A ver, dime, hija, qué pasa con la propina.
+5 LLAMANTE: Lo que pasa es que hoy tenemos el viaje escolar y necesito que me envíes los sesenta soles a la Billetera Tinkuy —
+6 CONTESTA: Ah, claro, la Billetera Tinkuy, te mando ahora mismo antes de almorzar, no te preocupes.
+7 LLAMANTE: Ay, gracias, papá, te lo agradezco mucho porque el bus sale temprano y debo registrar el pago.
+8 CONTESTA: Muy bien, hija, ya te hice la transferencia desde la cuenta. Fíjate si te llegó.
+9 LLAMANTE: Eh, a ver, un momento... Sí, ya me llegó la notificación. Muchas gracias, papá.
+10 CONTESTA: De nada, hija, que te vaya muy bien en tu viaje escolar y me escribes cuando lleguen.
+11 LLAMANTE: Sí, te aviso apenas bajemos del bus. Un beso, cuídate.
+12 CONTESTA: Chau, hija, cuídate bastante.",,,,
+R007,"0 CONTESTA: ¿Sí, dígame?
+1 LLAMANTE: Buenas tardes, señora Doris, le saludo de parte de Grupo Andino Futuro desde nuestra oficina en la avenida Los Pinos.
+2 CONTESTA: Buenas tardes, joven. Dígame, ¿en qué le puedo ayudar?
+3 LLAMANTE: Mire, le llamo porque hemos seleccionado a su número para ofrecerle una oportunidad única en barras de oro con ganancias mensuales garantizadas.
+4 CONTESTA: ¿De verdad? Pero yo no sé mucho de esas cosas de inversiones, siempre me da un poco de miedo.
+5 LLAMANTE: No se preocupe por eso, señora Doris, nosotros la guiamos paso a paso y este beneficio es por tiempo limitado, solo hoy.
+6 CONTESTA: Ah, entiendo, ¿y cómo sería eso?
+7 LLAMANTE: Para asegurar su participación hoy mismo, solo tiene que realizar una pequeña transferencia de doscientos cincuenta soles.
+8 CONTESTA: ¿Dos cientos cincuenta soles? ¿Y a dónde tengo que mandar eso?
+9 LLAMANTE: Debe depositarlo al número nueve cero cero cero ocho ocho dos nueve seis, y con eso ya queda activa su cuenta.
+10 CONTESTA: Ya, está bien, lo voy a hacer ahora mismo entonces nomás.
+11 LLAMANTE: Excelente decisión, señora Doris, quédese tranquila que su dinero empezará a rendir desde esta misma semana.",,,,
+R008,"0 CONTESTA: ¿Sí?
+1 LLAMANTE: Hola Noemí, te llamo de Supermercados La Canasta Feliz, soy Segundo Gamarra.
+2 CONTESTA: Hola Segundo, dime, ¿qué tal?
+3 LLAMANTE: Todo bien por aquí, mira, te llamaba por lo del intercambio de regalos de la oficina, para ver lo del presupuesto.
+4 CONTESTA: Mmm, sí justamente estaba pensando en eso, ¿de cuánto estamos hablando?
+5 LLAMANTE: Estuvimos conversando con los muchachos y pensamos que mil doscientos soles entre todos estaría bien para los regalos principales.
+6 CONTESTA: ¿Mil doscientos soles? Pucha, me parece un poco alto, la verdad.
+7 LLAMANTE: Bueno, es que somos bastantes en la sucursal de la avenida Los Pinos y queremos comprar algo bueno.
+8 CONTESTA: Entiendo, pero igual —
+9 LLAMANTE: Igual podemos fraccionarlo si te parece muy pesado de golpe.
+10 CONTESTA: Ah, ya, fraccionado suena mejor, ¿en cuántas partes sería?
+11 LLAMANTE: Podría ser en dos partes, para que no afecte tanto tu bolsillo.
+12 CONTESTA: Mmm, déjame ver mis cuentas y te aviso más tarde, ¿ya?
+13 LLAMANTE: No hay problema, me avisas cualquier cosa entonces.
+14 CONTESTA: Listo Segundo, gracias por llamar.
+15 LLAMANTE: De nada, cuídate.",,,,
+R009,"0 CONTESTA: ¿Aló?
+1 LLAMANTE: Buenas tardes, le hablo de Grupo Andino Futuro, me comunico con el señor Wilmer Huamán por favor.
+2 CONTESTA: Sí, con él mismo habla, buenas tardes, digáme de qué se trata.
+3 LLAMANTE: Mmm, mire, le llamo para comentarle sobre la nueva campaña de depósito a plazo fijo que tenemos vigente en la institución.
+4 CONTESTA: Un momentito por favor, vecino, ahora lo atiendo, cierre bien la puerta de la tienda.
+5 LLAMANTE: Ah, no se preocupe, eh, puedo esperarlo un instante si está ocupado con la clientela.
+6 CONTESTA: Ya, ya estoy libre, dígame rápido porque tengo que salir a ver unos encargos.
+7 LLAMANTE: Comprendo, bueno, la tasa preferencial está disponible solo hasta la próxima semana por el cierre del mes, digamos que —
+8 CONTESTA: Mire, joven, yo no tengo tiempo para estas cosas ahora, mejor no me insista con eso.
+9 LLAMANTE: Entiendo perfectamente, si gusta puede acercarse directamente a nuestra oficina principal cuando tenga disponibilidad.
+10 CONTESTA: No, no voy a ir a ninguna parte, estoy muy ocupado, mejor lo dejamos ahí, hasta luego.",,,,
+R010,"0 CONTESTA: ¿Diga?
+1 LLAMANTE: Buenas tardes, señora Doris. Le habla Lucía Ñahui. ¿Tiene un momento por favor para practicar la entrevista de mañana?
+2 CONTESTA: Buenas tardes, estimada Lucía. Sí, justo tengo un breve espacio antes de que —
+3 LLAMANTE: Mire, no se preocupe por el tiempo. Digamos que yo seré la persona de recursos humanos de Constructora Mirasol.
+4 CONTESTA: A ver, me parece muy bien. Espere un segundo, por favor, que mi vecino vino a dejar un encargo rápido.
+5 LLAMANTE: Claro, tómese su tiempo. Aquí la espero sin prisa alguna.
+6 CONTESTA: Ya estoy de regreso. Disculpe la pequeña interrupción. ¿Cómo empezamos con las preguntas?
+7 LLAMANTE: No se preocupe. Bueno, empezaremos saludando formalmente. ¿Podría usted presentarse y mencionar su experiencia laboral?
+8 CONTESTA: Buenas tardes. Mi nombre es Doris Rojas y tengo amplia trayectoria en la administración de proyectos.
+9 LLAMANTE: Excelente tono de voz. Eh, le sugiero mantener esa misma seguridad cuando hable de sus logros anteriores.
+10 CONTESTA: Muchas gracias por el consejo, Lucía. ¿Hay alguna otra pregunta típica que suelan hacer en la empresa?
+11 LLAMANTE: Sí, suelen preguntar por qué desea trabajar con nosotros. A ver, intente responder a esa interrogante.
+12 CONTESTA: Deseo formar parte de su institución porque valoro mucho el orden y la eficiencia en cada obra que realizan.
+13 LLAMANTE: Muy bien dicho. Creo que con esa actitud le irá excelente mañana en la entrevista real.
+14 CONTESTA: Le agradezco mucho la ayuda y su tiempo esta tarde. Que tenga una excelente semana.",,,,
+R011,"0 CONTESTA: ¿Sí?
+1 LLAMANTE: Hola Nilton, soy Marleni. Te llamo para saludarte y también para recordarte sobre el dinero del préstamo para los estudios.
+2 CONTESTA: Hola prima. Sí, justo estaba pensando en eso ahora mismo.
+3 LLAMANTE: A ver, como ya empezaste a trabajar este mes con tu primer salario, quería saber si puedes devolver los trescientos soles que te presté.
+4 CONTESTA: Claro que sí, justamente me acaban de depositar hoy en la mañana. Justo te iba a escribir.
+5 LLAMANTE: Ay, qué buena noticia, me alegro mucho por tu trabajo nuevo, te lo has ganado con esfuerzo.
+6 CONTESTA: Muchas gracias, sí estoy muy contento. Y sobre el dinero, te lo puedo transferir ahora mismo por la tarde.
+7 LLAMANTE: Perfecto, me avisas cuando lo hagas para revisar la cuenta de Recuperaciones Andinas Asociadas, donde me depositas siempre.
+8 CONTESTA: Ah, ya en la misma cuenta de siempre, ¿Verdad?
+9 LLAMANTE: Sí, en esa misma, no ha cambiado nada. Y bueno, era solo eso para coordinar.
+10 CONTESTA: Ya, no te preocupes, terminando de almorzar te hago la transferencia y te mando la foto del voucher por mensaje.
+11 LLAMANTE: Listo Nilton, muchas gracias de verdad. Cuídate mucho en la oficina.
+12 CONTESTA: Igualmente prima, saludos a todos por casa. Chao.",,,,
+R012,"0 CONTESTA: ¿Bueno?
+1 LLAMANTE: Hola, buenos días, le hablo de Cargo Express Pachamama, eh, comunico con la señora Jimena Huamán por favor.
+2 CONTESTA: Sí, soy yo, buenas tardes, disculpe, estaba ocupada en la cocina.
+3 LLAMANTE: No se preocupe, mire, le llamo porque tenemos aquí un paquete a su nombre que viene del extranjero, eh, con un valor declarado bastante alto, digamos.
+4 CONTESTA: Mmm, ¿un paquete? Pero yo no he pedido nada de afuera, creo que hay un error.
+5 LLAMANTE: Bueno, a ver, al parecer se trata de una encomienda familiar que le han enviado, pero el problema es que está retenida en aduanas por falta de trámite.
+6 CONTESTA: Caramba, qué extraño. Y dígeme, ¿qué se necesita hacer para solucionar eso?
+7 LLAMANTE: Claro, para poder liberar la carga hoy mismo antes de las seis de la tarde, necesitamos verificar su identidad primero con su número de DNI.
+8 CONTESTA: Ah, entiendo, mi documento es cero cero cero cero dos dos cero cinco.
+9 LLAMANTE: Perfecto, un momento, mmm, ya veo su registro. Pero fíjese que el primer pretexto de encomienda familiar no aplica porque figura como carga comercial gravada, así que tenemos que cambiar el trámite urgente.
+10 CONTESTA: Dios mío, ¿comercial? Pero si yo no tengo ningún negocio, ¿qué significa eso entonces?
+11 LLAMANTE: Significa que para no perder la mercadería y evitar una multa fuerte, tiene que hacer un pago inmediato por concepto de tasa extraordinaria de liberación.
+12 CONTESTA: Ay, santo cielo, ¿Y de cuánto estamos hablando? No dispongo de mucho dinero ahora.
+13 LLAMANTE: Son sesenta soles exactos, los cuales debe transferir ahora mismo para que no se venza el plazo del día de hoy.
+14 CONTESTA: Ya, entiendo, ¿y a dónde tengo que realizar ese depósito para que me entreguen mi caja?
+15 LLAMANTE: Tiene que hacerlo a través del número nueve cero cero cero nueve cuatro siete nueve dos que le estoy dictando.
+16 CONTESTA: A ver, anoto, nueve cero cero cero nueve cuatro siete nueve dos, ¿verdad?
+17 LLAMANTE: Exactamente, a ese número hace la transferencia de los sesenta soles y me avisa apenas sale la constancia en su pantalla.
+18 CONTESTA: Mmm, estoy entrando a la aplicación del celular, un momentito por favor, está cargando lento.
+19 LLAMANTE: No se demore mucho porque el sistema de aduanas cierra en pocos minutos y podríamos perder el expediente.
+20 CONTESTA: Ya estoy poniendo el número que me dio, nueve cero cero cero nueve cuatro siete nueve dos.
+21 LLAMANTE: Muy bien, coloque el monto de sesenta soles y en el concepto ponga liberación de carga express.
+22 CONTESTA: Listo, ya puse el monto, ahora le doy al botón de transferir, a ver... ya cargó.
+23 LLAMANTE: Excelente, ¿ya salió el mensaje de transferencia exitosa en su pantalla?
+24 CONTESTA: Sí, dice operación realizada con éxito y el nombre de la persona que recibe.
+25 LLAMANTE: Perfecto, quédese tranquila que con eso ya queda registrado y el paquete sale en ruta hacia su domicilio mañana mismo.
+26 CONTESTA: Muchas gracias por la ayuda, joven, que tenga buen día.
+27 LLAMANTE: Igualmente, hasta luego.
+28 CONTESTA: Chau.
+29 LLAMANTE: Adiós.",,,,
+R013,"0 CONTESTA: ¿Aló?
+1 LLAMANTE: Hola, buenos días, le hablo de Bazar El Mirador, ¿hablo con Carmen Ayala?
+2 CONTESTA: Sí, soy yo, pero recién me levanto, ¿qué pasa?
+3 LLAMANTE: Mire, le llamo porque usted ha ganado un viaje increíble hoy mismo.
+4 CONTESTA: Qué raro, yo nunca participo en nada de eso, a ver, explíqueme bien.
+5 LLAMANTE: Es un premio seguro, solamente dígame su número de DNI y deposite mil doscientos soles para los impuestos.
+6 CONTESTA: ¿Cómo que tengo que depositar dinero? No voy a dar nada de eso, qué desconfianza.
+7 LLAMANTE: No dude, señora, hágalo rápido antes de las seis porque se pierde el beneficio.",,,,
+R014,"0 LLAMANTE: Hola, ¿Gladys? Soy Rolando.
+1 CONTESTA: Hola, sí, con ella hablo. ¿Quién es?
+2 LLAMANTE: Hola, señora Gladys, le llamo de la asociación de transportistas. ¿Cómo va el día?
+3 CONTESTA: Ah, mmm, todo bien por acá, pero estoy un poco apurada porque tengo que salir a hacer unas compras.
+4 LLAMANTE: Entiendo, señora, no se preocupe que será rápido. Solo le llamaba para ver lo del mototaxi de su sobrino.
+5 CONTESTA: Mi sobrino trabaja todo el día con su vehículo. ¿Ha pasado algo con él?
+6 LLAMANTE: Nada malo todavía, pero mire, para que siga trabajando tranquilo y no le pase nada a su carro, tiene que abonar una cuota.
+7 CONTESTA: ¿Una cuota? No sé de qué me habla, él siempre paga sus cosas a tiempo.
+8 LLAMANTE: Es la cuota de seguridad de doscientos cincuenta soles que se paga mensual, señora. Si no lo hace hoy, vamos a tener que dañar el vehículo.
+9 CONTESTA: Ay, señor, qué me dice, no tengo esa cantidad ahora, déjeme ver cómo consigo.
+10 LLAMANTE: Mire bien, porque nadie la va a ayudar si le rompen las lunas. Tiene que depositar al número nueve cero cero cero tres siete nueve dos cero.
+11 CONTESTA: Dios mío, qué miedo. Voy a preguntarle a mi hijo mejor.
+12 LLAMANTE: No le cuente a nadie, señora, porque peor será para su familia. Haga el depósito de inmediato.",,,,
+R015,"0 CONTESTA: ¿Hola?
+1 LLAMANTE: Hola mamá, soy Henry. Te llamo para comentarte sobre lo que conversamos ayer de la cuenta de ahorros en el Banco Mirador del Sur.
+2 CONTESTA: Hola hijo, qué bueno que me llamas. Justo estaba pensando en eso —
+3 LLAMANTE: A ver, mmm, quería decirte que podemos ir el sábado por la agencia de la avenida Los Pinos para tramitar todo.
+4 CONTESTA: Me parece bien, hijo. ¿Necesito llevar algún documento además de mi carné?
+5 LLAMANTE: Eh, solo eso y el dinero para el depósito inicial que eran trescientos cincuenta soles, nada más.
+6 CONTESTA: Listo, ya tengo todo separado en el sobre. Nos vemos entonces el sábado en la mañana.
+7 LLAMANTE: De acuerdo mamá, te recojo temprano por tu casa. Cuídate mucho.
+8 CONTESTA: Ya, hijo, aquí te espero. Chao.",,,,
+R016,"0 CONTESTA: ¿Hola?
+1 LLAMANTE: Hola Mario, soy Doris, ¿cómo estás? Te llamo rápido porque estoy viendo lo del vuelo y creo que deberíamos hacerlo hoy mismo.
+2 CONTESTA: Hola Doris. Disculpa, estaba ocupado y recién escucho el teléfono. ¿Qué vuelo? No entiendo bien.
+3 LLAMANTE: El vuelo que tenemos pendiente para vernos. Estaba revisando la página web de la aerolínea y vi que la tarifa promocional termina hoy en la noche.
+4 CONTESTA: ¿Seguro? Me parece raro que avisen así de la nada. ¿No será alguna estafa o un aviso falso para sacarnos dinero?
+5 LLAMANTE: No, qué va a ser estafa, Mario. Lo estoy viendo directamente en la computadora. Podemos hacerlo juntos por internet para que estés tranquilo.
+6 CONTESTA: Es que con tantas noticias de robos por la red uno ya no sabe en quién confiar. Prefiero verificar bien antes de hacer cualquier cosa.
+7 LLAMANTE: Te entiendo perfectamente. Si quieres puedes entrar tú mismo a la página principal escribiendo example punto com barra ce dieciocho i ocho i.
+8 CONTESTA: A ver, déjame anotar eso. ¿Cómo me dijiste que era la dirección web para entrar con calma?
+9 LLAMANTE: example punto com barra ce dieciocho i ocho i. Entras ahí y vas a ver que el precio es exactamente el que te comenté.
+10 CONTESTA: ¿Y de cuánto estamos hablando exactamente para saber si tengo el saldo disponible en mi cuenta?
+11 LLAMANTE: El monto total por persona es de trescientos cincuenta soles, nada más, por eso te digo que está accesible.
+12 CONTESTA: Bueno, trescientos cincuenta soles no es poco tampoco, por eso prefiero revisar todo con cuidado y sin apuros.
+13 LLAMANTE: Claro, revisa con calma. Como te digo, lo puedes ver tú mismo en la computadora desde tu propia casa.
+14 CONTESTA: Voy a abrir la laptop un ratito. Oye, y si tengo alguna duda con el pago en la misma web, ¿dónde —
+15 LLAMANTE: Puedes llamar al número de atención al cliente que sale en la parte de contactos de la misma página oficial.
+16 CONTESTA: Ah, ya veo. Me da más confianza hacerlo así, viendo todo nosotros mismos paso a paso.
+17 LLAMANTE: Sí, por eso te llamé apenas vi la oferta, para que no nos gane el tiempo y alcancemos la tarifa.
+18 CONTESTA: Ya, está bien. Dame unos minutos para prender la computadora y entrar al enlace que me diste.
+19 LLAMANTE: Perfecto, yo me quedo en la línea un momento mientras abres la página web.
+20 CONTESTA: Listo, ya está prendiendo esto. Demora un poco porque está lenta, pero ya carga.
+21 LLAMANTE: No te preocupes, tómate tu tiempo. Avísame cuando ya estés en la pantalla principal.
+22 CONTESTA: Ya cargó. A ver, veo la sección de vuelos y busco la fecha que habíamos conversado.
+23 LLAMANTE: Exacto, busca esa misma fecha. Te vas a dar cuenta de que la tarifa sigue vigente ahora.
+24 CONTESTA: Sí, aquí sale. Bueno, parece que todo está conforme entonces.
+25 LLAMANTE: Viste que no había de qué preocuparse. Lo hacemos con calma y listo.
+26 CONTESTA: Ya, sigamos viendo los detalles entonces para dejar eso comprado hoy mismo.",,,,
+R017,"0 CONTESTA: ¿Sí?
+1 LLAMANTE: Hola Jimena, soy Rolando de la empresa de reparto Cargo Express Pachamama, te llamo porque —
+2 CONTESTA: Hola Rolando, dime, estoy un poco apurada porque ahorita tengo que salir.
+3 LLAMANTE: Ah, ya, disculpa, solo te avisaba que llegó un paquete tuyo y como no estabas, se lo dejaré al doorman.
+4 CONTESTA: Ay, perfecto, muchas gracias por avisar, justo estaba esperando eso.
+5 LLAMANTE: No te preocupes, ya le indico al vigilante que te lo guarde bien. Nos vemos.
+6 CONTESTA: Ya, gracias, chao.",,,,
+R018,"0 CONTESTA: ¿Sí, aló?
+1 LLAMANTE: Aló, joven Mario, hable bien, ¿me escucha? Soy Andrés Mamani, comunico de la comisaría porque su hermano tuvo un accidente grave manejando.
+2 CONTESTA: ¿Qué cosa? ¿Mi hermano choque? No entiendo bien qué pasó.
+3 LLAMANTE: Escúcheme bien, causó un choque fuerte y está retenido aquí. Para evitar que lo lleven detenido al calabozo y solucionar esto rápido, tiene que entregar cuarenta y cinco soles ahora mismo a un motorizado que va a pasar por su casa, no puede avisar a nadie.
+4 CONTESTA: Ya, chau.",,,,
+R019,"0 CONTESTA: Buenas.
+1 LLAMANTE: Hola, Édgar, soy yo, Rolando Quispe, el amigo de tu hijo. Te llamo rápido porque ha pasado algo grave en la calle.
+2 CONTESTA: Hola, Rolando. ¿Qué ha pasado? Hablo bajito porque estoy aquí en mi trabajo, pero dime.
+3 LLAMANTE: Tu hijo ha tenido un choque fuerte con el carro y está en la clínica ahora, no puede hablar bien.
+4 CONTESTA: Ay Dios mío, ¿cómo que ha chocado? ¿Está muy mal? Dime por favor en cuál clínica están.
+5 LLAMANTE: Tranquilo, mira, los médicos necesitan pagar urgente unos medicamentos y piden mil doscientos soles para ingresarlo a sala.
+6 CONTESTA: Mil doscientos soles, Dios, yo tengo algo ahorrado pero no sé cómo mandar eso ahora mismo.
+7 LLAMANTE: Escúchame bien, vas a transferir ese dinero al número nueve cero cero cero cuatro cero uno cero uno para que lo atiendan ya.
+8 CONTESTA: Ya, a ese número que me has dicho, nueve cero cero cero cuatro cero uno cero uno, ¿verdad?
+9 LLAMANTE: Sí, exactamente a ese, haz la transferencia rapidito y me avisas apenas termine para confirmar con el doctor.
+10 CONTESTA: Ya estoy entrando al aplicativo del banco para hacer la transferencia en este mismo instante, no te preocupes.
+11 LLAMANTE: A ver, avísame cuando salga la constancia para decirle al encargado de la clínica que ya está cubierto el gasto.
+12 CONTESTA: Listo, ya cargó la pantalla y estoy poniendo los dígitos del número que me diste, ya casi sale.
+13 LLAMANTE: Muy bien, quédate en la línea y me confirmas en cuanto la operación sea exitosa por favor.",,,,
+R020,"0 LLAMANTE: Buenas, ¿hablo con señora Yesenia Huamán?
+1 CONTESTA: Sí, con ella hablo. ¿De parte de quién?
+2 LLAMANTE: A ver, señora Yesenia, le llamo del puesto policial central. Mire, eh, se trata de un pequeño incidente de tráfico donde está involucrado un familiar suyo.
+3 CONTESTA: Dios mío, mmm, disculpe que le interrumpa pero hay mucha bulla aquí en la tienda, ¿me puede decir exactamente qué ha pasado?
+4 LLAMANTE: Comprendo, señora, no se preocupe. Un vehículo menor chocó despacio contra la unidad donde iba su sobrino, y bueno, estamos tomando los datos aquí en la comisaría.
+5 CONTESTA: Ay, caramba, qué susto. ¿Y por qué me llama usted ahora? ¿Paso algo grave con él?
+6 LLAMANTE: No, no hay heridos, felizmente. Digamos que necesitamos que usted se acerque por favor con su documento de identidad para firmar el acta de entrega y verificar los datos.
+7 CONTESTA: Mire, señor, uno siempre duda de estas llamadas porque hay muchos cuentos hoy en día. ¿Cómo sé que usted es policía de verdad?
+8 LLAMANTE: Me parece muy bien que desconfíe, señora. Si gusta, puede cortar ahora mismo y marcar a la central de la comisaría para corroborar que mi nombre es Mario Chávez.
+9 CONTESTA: A ver, mejor dígame el número al que debo llamar para estar completamente segura de que no es una broma.
+10 LLAMANTE: Claro que sí, apunte con calma, es el nueve cero cero cero seis seis cinco cero siete.
+11 CONTESTA: Ya, ya lo anoté. Voy a marcarles ahora mismo para confirmar y de ahí salgo para allá.
+12 LLAMANTE: Muy bien, señora Yesenia, aquí la esperamos con paciencia. Buenas tardes.",,,,
+R021,"0 CONTESTA: ¿Aló?
+1 LLAMANTE: Buenos días, señora Rosa Palomino, le llamo de Paquetería Andina Veloz.
+2 CONTESTA: Buenos días, joven. Dígame, ¿de qué empresa me dice que llama?
+3 LLAMANTE: De Paquetería Andina Veloz, señora. Le informo que tenemos un paquete a su nombre enviado desde el extranjero.
+4 CONTESTA: Mmm, ¿un paquete? Qué extraño, porque mi hijo vive en la capital, no en otro país.
+5 LLAMANTE: Comprendo, señora Rosa, pero este envío viene de un familiar desde España, según consta en nuestros registros.
+6 CONTESTA: A ver, déjeme pensar. ¿Será de mi sobrina que viajó hace tiempo? Aunque ella nunca manda nada.
+7 LLAMANTE: Es muy probable, señora. El asunto es que la encomienda ya se encuentra en la central de distribución de nuestra empresa.
+8 CONTESTA: Ah, ya. ¿Y por qué me llama recién? ¿Ha pasado algo con la caja?
+9 LLAMANTE: No ha pasado nada malo, señora, pero para proceder con la entrega a su domicilio debemos regularizar un pago previo por concepto de seguro de aduanas.
+10 CONTESTA: Dios mío, seguro. ¿Y cuánto cuesta eso? Porque ahora las cosas están bien caras por el mercado.
+11 LLAMANTE: El monto exacto es de ciento cincuenta soles, señora Rosa.
+12 CONTESTA: Ciento cincuenta soles, qué barbaridad. ¿Y por qué tengo que pagar si el envío ya debió venir cancelado?
+13 LLAMANTE: Son normas internacionales para envíos pesados, señora. Pero no se preocupe, es un trámite rápido.
+14 CONTESTA: Mmm, no sé, joven. Tendría que consultar con mi esposo, él guarda la platita en la gaveta y él sale tarde del trabajo hoy.
+15 LLAMANTE: Digamos que es mejor hacerlo ahora mismo para que el camión salga hoy en la tarde y llegue sin demora a su puerta.
+16 CONTESTA: Es que mire, justo ahora está sonando la olla en la cocina, se me va a quemar el arroz que puse en la hornilla—
+17 LLAMANTE: Atienda su cocina, señora, pero manténgase en la línea para no perder el turno del trámite del seguro.
+18 CONTESTA: Ya, un momentito, ya apagué la hornilla. Qué susto me dio. ¿Y cómo se haría ese pago que dice?
+19 LLAMANTE: Para hacer la transferencia rápida y segura, debe depositar a la cuenta autorizada de la empresa.
+20 CONTESTA: Ay, joven, yo con los bancos casi no entiendo nada, mi nieto es el que me ayuda cuando hay que ir al cajero.
+21 LLAMANTE: No se complique con el banco, señora Rosa, lo puede hacer directamente desde su teléfono o apuntando el número de cuenta.
+22 CONTESTA: A ver, traiga papel y lápiz, espere un ratito que no encuentro dónde dejé el cuaderno donde anoto las cosas de la bodega.
+23 LLAMANTE: Le dicto con calma el número de cuenta y el monto exacto para que no cometa ningún error al momento de girar.
+24 CONTESTA: Ya, ya tengo el lapicero. A ver, dígame el número, pero despacio porque mi mano a veces tiembla un poco.
+25 LLAMANTE: Anote por favor: nueve cero cero cero ocho dos nueve tres cero.
+26 CONTESTA: Nueve, cero, cero, cero, ocho, dos, nueve, tres, cero. ¿A nombre de quién sale esa cuenta, joven?
+27 LLAMANTE: Sale a nombre de la empresa de reparto, señora. Recuerde que debe realizarlo de manera reservada para agilizar el proceso.
+28 CONTESTA: ¿Reservada? ¿Por qué dice eso? A mí no me gusta hacer cosas a escondidas de mi familia.
+29 LLAMANTE: Por motivos de seguridad interna de la empresa, señora Rosa, para evitar aglomeraciones en la oficina central.
+30 CONTESTA: Mmm, qué raro suena eso. Déjame ver si mejor voy a la oficina yo misma en estos días que pase el mercado.
+31 LLAMANTE: Si no lo hace hoy, el paquete será devuelto al extranjero y perderá la oportunidad de recibir el obsequio de su familiar.
+32 CONTESTA: Ay, Dios mío, qué apito me pone. Déjeme pensarlo un rato hasta la tarde, ¿sí?",,,,
+R022,"0 CONTESTA: Buenas.
+1 LLAMANTE: Buenas tardes, se comunica Milagros Paredes de Monedero Chaska. ¿Hablo con Marleni Ñahui?
+2 CONTESTA: Sí, soy yo. ¿De dónde dice que llama? Me parece extraño.
+3 LLAMANTE: Le llamo por el reclamo que dejó registrado la semana pasada sobre la transferencia de mil doscientos soles que quedó retenida.
+4 CONTESTA: Ah, sí, el dinero no llegó a la cuenta de mi madre en el jirón Los Pinos. Estoy muy preocupada por eso.
+5 LLAMANTE: Comprendo su inquietud. Para confirmar que hablo con la titular, ¿podría indicarme su número de documento de identidad por favor?
+6 CONTESTA: Mmm, está bien, es cero cero cero cero ocho cinco dos siete.
+7 LLAMANTE: Gracias, señora Marleni. Le informo que el área técnica ya revisó el caso y el monto será abonado en su saldo en el transcurso del día.
+8 CONTESTA: O sea, ¿ya no tengo que ir a la oficina principal a hacer otro trámite?
+9 LLAMANTE: No es necesario que acuda presencialmente. Puede verificar el estado del caso ingresando a nuestra aplicación oficial, en la sección de soporte.
+10 CONTESTA: Está bien, voy a revisar la aplicación entonces. Gracias por avisarme.
+11 LLAMANTE: A usted por su paciencia. Que tenga buena tarde.",,,,
+R023,"0 CONTESTA: Sí, dígame.
+1 LLAMANTE: Hola, señora Patricia, buenos días, le saluda Andrés Gamarra de la empresa Servicios Generales Quilla por el aviso del puesto en el centro de llamadas.
+2 CONTESTA: Buenos días, joven, recién me levanto, estoy un poco cansada, ¿me llamó usted?
+3 LLAMANTE: Sí, justamente revisé su postulación y me alegra mucho porque cumple con el perfil que buscamos para empezar esta misma semana.
+4 CONTESTA: Ah, caramba, qué buena noticia, la verdad necesitaba un trabajo tranquilo para estos meses.
+5 LLAMANTE: Claro que sí, señora Patricia, le ofrecemos un sueldo muy conveniente y bonos por puntualidad todos los meses.
+6 CONTESTA: Qué alivio escuchar eso, señor Andrés, ¿y qué tendría que hacer para confirmar mi vacante?
+7 LLAMANTE: Para formalizar el registro y separar su uniforme junto con los materiales de capacitación, solo necesitamos realizar un pago único de ciento cincuenta soles.
+8 CONTESTA: Ah, ya, entiendo, ¿y cómo se hace ese depósito para que quede listo hoy mismo?
+9 LLAMANTE: Debe transferir ese monto al número de teléfono nueve cero cero cero seis cinco tres dos dos y me envía la captura por favor.
+10 CONTESTA: A ver, déjeme buscar mis anteojos y mi cartera para hacer la operación desde mi celular.
+11 LLAMANTE: Tómese su tiempo, señora Patricia, mientras tanto yo voy anotando sus datos oficiales para el contrato de trabajo.
+12 CONTESTA: Muy bien, ya tengo aquí la aplicación abierta, dígame otra vez el número por si acaso.
+13 LLAMANTE: Es el nueve cero cero cero seis cinco tres dos dos, haga el envío de los ciento cincuenta soles y me avisa cuando termine.
+14 CONTESTA: Ya estoy poniendo los datos, un momento por favor, ya casi termino de confirmar la transferencia.",,,,
+R024,"0 CONTESTA: ¿Bueno?
+1 LLAMANTE: Hola, buenas noches, hablo con Rolando Cárdenas? Soy Andrés Vásquez de Agroindustrias Valle Fértil.
+2 CONTESTA: Sí, buenas noches, con él habla. ¿Qué tal? ¿De qué empresa dice que me llama?
+3 LLAMANTE: De Agroindustrias Valle Fértil. Te llamo para comentarte sobre tu ingreso para este lunes, mmm, para revisar los documentos que debes traer —
+4 CONTESTA: Un momento, déjame entender bien, ¿tengo que pagar algo para firmar el contrato o para el curso de inducción?
+5 LLAMANTE: Ah, no, para nada, todo el entrenamiento es pagado por la empresa, no tienes que abonar ningún monto. Solo necesitamos tu dni y tu certificado de estudios.
+6 CONTESTA: Ah, ya entiendo, me asusté un poco porque pensé que era un cobro. Bueno, y a qué correo te mando los papeles?
+7 LLAMANTE: Puedes subirlos directamente en la web oficial en example punto com barra bjw siete cb, o si prefieres lo traes impreso mañana.",,,,
+R025,"0 CONTESTA: ¿Quién habla?
+1 LLAMANTE: Buenas tardes, hermana. Le llamo de Inti Móvil para conversar sobre su renovación.
+2 CONTESTA: Buenas tardes, hermano. Mire, estoy un poco de salida, pero dígame rápido.
+3 LLAMANTE: Eh, sí, comprendo. Solo quería consultarle sobre los modelos que estuvimos viendo para cambiar de equipo celular.
+4 CONTESTA: A ver, estuve pensando en el modelo mediano que me enseñó el otro día en la tienda.
+5 LLAMANTE: Mmm, claro, el de pantalla grande. ¿Le parece bien ese o prefiere —
+6 CONTESTA: Prefiero ese mismo porque tiene buena cámara para el trabajo diario.
+7 LLAMANTE: Muy bien, entonces haré el registro para que se lo envíen pronto.
+8 CONTESTA: Le agradezco mucho la gestión. ¿Hay que pagar algo adicional hoy?
+9 LLAMANTE: No, señora, nada por ahora. Todo queda registrado con su contrato actual.
+10 CONTESTA: Perfecto, entonces nos comunicamos luego que tengo que tomar el carro.
+11 LLAMANTE: Hasta luego, que tenga buena tarde con su diligencia.",,,,
+R026,"0 CONTESTA: Sí, dígame.
+1 LLAMANTE: Hola, Don Rolando, soy Jimena Ñahui de Hablanet Perú Móvil. ¿Cómo está?
+2 CONTESTA: Hola, Jimena, qué gusto. Todo bien por aquí, trabajando pues.
+3 LLAMANTE: Qué bueno, mire, le llamaba porque justo estoy intentando mostrar un archivo desde mi laptop al proyector de la oficina, pero no logro conectarlo.
+4 CONTESTA: Ah, ya veo. ¿Y has revisado el cable HDMI que va hacia la pantalla?
+5 LLAMANTE: Sí, está conectado, pero creo que falta configurar algo en la pantalla de la computadora, eh, no sé muy bien cómo se hace.
+6 CONTESTA: No te preocupes, solo presiona la tecla con el icono de la pantallita y la letra P al mismo tiempo.
+7 LLAMANTE: A ver, un momento... Ah, ya me salió un menú al costado.
+8 CONTESTA: Eso es. Ahora elige la opción que dice duplicar para que se vea lo mismo en ambos lados.
+9 LLAMANTE: Listo, ya se ve en el proyector. Muchas gracias por la ayuda, Don Rolando.
+10 CONTESTA: De nada, Jimena, cualquier cosa me avisas.",,,,
+R027,"0 CONTESTA: ¿Bueno?
+1 LLAMANTE: Buenas noches, señor Nilton Ñahui, le hablo de parte de su familiar que está de viaje por trabajo.
+2 CONTESTA: Buenas noches, eh, ¿quién habla? ¿De qué familiar me dice?
+3 LLAMANTE: Soy Lucía Condori, mire, lo llamo urgente porque su sobrino ha tenido un problema fuerte aquí en la carretera.
+4 CONTESTA: Ay, Dios mío, ¿qué le ha pasado? Él salió temprano hacia el norte.
+5 LLAMANTE: Sí, justamente en el trayecto nuestro grupo lo ha intervenido y digamos que no puede continuar hasta que se arregle un tema.
+6 CONTESTA: ¿Lo han intervenido? Pero, ¿por qué? ¿Ha chocado o qué cosa?
+7 LLAMANTE: No ha sido choque, mmm, digamos que hay una retención preventiva por daños a terceros, y para dejarlo ir ahora mismo piden un depósito.
+8 CONTESTA: Santo cielo, ¿y cuánto piden? No tengo mucho dinero en la casa, pero a ver cómo hago.
+9 LLAMANTE: Mire, la cantidad que tiene que transferir inmediatamente es de ciento cincuenta soles para solucionar esto y que no pase a mayores.
+10 CONTESTA: Ciento cincuenta soles, ya, ya, déjeme ver dónde está mi tarjeta.
+11 LLAMANTE: Escúcheme bien, por favor no cuelgue ni llame a nadie más para no complicar más al muchacho, hágalo rápido.
+12 CONTESTA: Está bien, no voy a llamar a nadie, solo dígame a dónde tengo que mandar.
+13 LLAMANTE: Tiene que hacer la transferencia al número nueve cero cero cero nueve siete cuatro dos nueve, anótelo bien.
+14 CONTESTA: A ver, nueve cero cero cero nueve siete cuatro dos nueve, ya lo anoté.
+15 LLAMANTE: Exacto, a ese número de celular hace la operación y me avisa apenas sale la constancia.
+16 CONTESTA: Un momentito, estoy entrando a la aplicación del banco desde mi celular.
+17 LLAMANTE: Ya, hágalo con calma pero sin demorarse mucho porque los muchachos se ponen impacientes por acá.
+18 CONTESTA: Listo, ya puse el número, ahora pongo el monto de ciento cincuenta soles.
+19 LLAMANTE: Muy bien, confirme la transferencia y me dicta el número de operación que sale en la pantalla.
+20 CONTESTA: Ya va a cargar, un segundo, está dando vueltas la pantalla.
+21 LLAMANTE: Avíseme cuando salga, recuerde que nadie más debe saber de esto para proteger a su sobrino.
+22 CONTESTA: Sí, ya salió, el código de operación es ocho cuatro tres dos uno.
+23 LLAMANTE: Perfecto, ya quedó registrado aquí por nuestro lado, ahora quédese tranquila en su casa.
+24 CONTESTA: Gracias a Dios, ¿ya lo van a dejar libre entonces?
+25 LLAMANTE: Sí, en unos minutos se retiran del lugar, buenas noches.
+26 CONTESTA: Buenas noches, muchas gracias señorita.",,,,
+R028,"0 CONTESTA: ¿Hola?
+1 LLAMANTE: Hola, buenos días, hablo con la madre de Mateo? Le llamo de la institución educativa San Gabriel, eh, por un pequeño incidente.
+2 CONTESTA: Sí, soy su mamá. Diga, ¿qué pasó con mi hijo?
+3 LLAMANTE: Mmm, mire, él ha tenido una caída leve jugando en el patio y, bueno, necesitamos que venga a recogerlo para llevarlo al centro médico por precaución.
+4 CONTESTA: Ay, Dios mío, ¿está muy mal? ¿Tengo que pagar algo para la atención?
+5 LLAMANTE: No, señora, no tiene que pagar nada, solo venga por favor. Si desea confirmar, puede llamar al número oficial que está en la libreta escolar.
+6 CONTESTA: Está bien, a ver, salgo ahora mismo para allá.",,,,
+R029,"0 LLAMANTE: Buenas, ¿hablo con Julio?
+1 CONTESTA: Sí, con él hablo. ¿Quién es?
+2 LLAMANTE: Buenos días, señor Julio. Le llamo de la oficina de la doctora Carmen Cárdenas respecto a una carta notarial enviada a su domicilio.
+3 CONTESTA: ¿Una qué? ¿Carta normal?
+4 LLAMANTE: No, carta notarial, por un documento pendiente que figura en nuestros registros. A ver, mire, la dirección de la oficina es la avenida principal número quinientos cincuenta.
+5 CONTESTA: Mmm, no entiendo. ¿De qué oficina me habla? Yo no tengo ningún problema legal.
+6 LLAMANTE: Es sobre un expediente de arbitraje comercial que lleva su nombre y el de la constructora del norte, eh, con un monto fijado en ochenta soles por gastos administrativos.
+7 CONTESTA: ¿Ochenta soles? Oiga, eso suena raro. ¿De qué empresa dice que llama?
+8 LLAMANTE: Le repito que soy la asistente legal Carmen Cárdenas, y si desea verificar la veracidad del trámite puede acercarse a nuestras oficinas en el horario de atención habitual o llamar al nueve cero cero cero seis cinco nueve cinco cuatro.
+9 CONTESTA: A ver, un momento, ¿me está pidiendo dinero o qué cosa? Porque yo no voy a pagar nada sin saber bien.
+10 LLAMANTE: No le estoy exigiendo un pago inmediato por teléfono, señor Julio, solo le informo que la carta llegó a su dirección y hay un plazo de cinco días hábiles para responder formalmente.
+11 CONTESTA: Pero es que me parece muy extraño que me llamen así de la nada. ¿Cuál es su número personal por si acaso?
+12 LLAMANTE: Mi número directo de contacto es el nueve cero cero cero uno dos tres nueve nueve, por si necesita llamarme luego de revisar el documento físico.
+13 CONTESTA: Bueno, la verdad es que estoy ocupado trabajando y no tengo tiempo para estas cosas, así que mejor lo dejamos ahí.
+14 LLAMANTE: Comprendo su situación, señor Julio, pero recuerde que el documento está en la garita de su edificio desde ayer por la ma—
+15 CONTESTA: Ya, ya, luego veo eso. Chao.",,,,
+R030,"0 CONTESTA: ¿Quién habla?
+1 LLAMANTE: Buenos días, señor Mario. Le llamo de Inti Móvil para informarle sobre una mejora gratuita en su línea y el cambio de chip por la nueva red cinco ge.
+2 CONTESTA: Buenos días, joven. ¿Qué clase de cambio? A ver, mi teléfono funciona bien, pero dígame.
+3 LLAMANTE: Sí, mire, es que las antenas antiguas van a dejar de funcionar en su zona y queremos evitar que se quede sin señal, ¿sabe? Es un beneficio por ser cliente puntual.
+4 CONTESTA: Ah, entiendo, señor. Qué bueno que avisen con tiempo porque uno a veces no sabe esas cosas de la tecnología.
+5 LLAMANTE: Claro, don Mario. Para actualizar sus datos en el sistema y enviarle el nuevo chip sin costo a su casa, necesito verificar su número de documento.
+6 CONTESTA: Mi documento, a ver... es cero cero cero cero ocho cuatro siete cuatro.
+7 LLAMANTE: Muy bien, un momento por favor, estoy actualizando el registro en la pantalla... Ya está quedando listo el perfil de su línea.
+8 CONTESTA: Un ratito, señor Nilton, que aquí mi vecina ha venido a tocar la puerta para saludarme un segundo.
+9 LLAMANTE: No se preocupe, don Mario, la espero un momento mientras sigo aquí con el sistema abierto.
+10 CONTESTA: Ya, ya volví, disculpe la demora. ¿En qué estábamos, joven?
+11 LLAMANTE: No se preocupe. Ahora le va a llegar un mensaje de texto con un código secreto para confirmar que usted acepta el cambio de chip y no otra persona.
+12 CONTESTA: ¿Un código secreto me va a llegar? ¿Y eso para qué es exactamente?
+13 LLAMANTE: Es para validar la operación de mejora, don Mario. Dícteme ese número apenas le llegue al celular para terminar el trámite hoy mismo.
+14 CONTESTA: Mire, mejor voy a ir a la oficina de la avenida a preguntar porque me da desconfianza dar códigos así por teléfono.
+15 LLAMANTE: No vaya, señor Mario, porque la oficina cierra hoy por mantenimiento y si no lo hace ahora se le va a bloquear la línea y perderá su número antiguo para siempre.
+16 CONTESTA: Sabe qué, mejor no me interesa ningún cambio, chau.
+17 LLAMANTE: Espere, don Mario, no corte —
+18 CONTESTA: Ya, chau.",,,,
+R031,"0 CONTESTA: ¿Aló?
+1 LLAMANTE: Muy buenos días, se comunica Jorge Chávez de la empresa Bazar El Mirador, ubicada en la avenida Los Rosales en el distrito de San Jerónimo.
+2 CONTESTA: Buenos días, dígame usted, ¿en qué le puedo servir a estas horas?
+3 LLAMANTE: Mmm, le llamo porque usted participó la semana pasada en una encuesta de opinión, y por ello ha ganado un bono de compra.
+4 CONTESTA: Ah, comprendo, pero es que yo no suelo contestar mucho estas cosas, ¿seguro que no debo pagar nada?
+5 LLAMANTE: No se preocupe, no se le pide ningún pago ni datos secretos, solo debe completar un breve registro en nuestra web para recibir su vale de compras.
+6 CONTESTA: Está bien, a ver si me dicta la dirección de la página para ingresar con calma más tarde.",,,,
+R032,"0 CONTESTA: ¿Con quién hablo?
+1 LLAMANTE: Hola, hablo con Patricia Rojas. Te llamo de la Oficina Central de Trámites Ciudadanos, o sea, el área de registros oficiales.
+2 CONTESTA: Sí, soy yo, pero dime rápido por favor que estoy saliendo a la calle apurada.
+3 LLAMANTE: Entiendo, a ver, es rapidísimo. Te contacto porque tienes una multa electoral pendiente que está bloqueando tus documentos de identidad.
+4 CONTESTA: ¿Una multa? Qué extraño, si yo siempre voté en todas las elecciones, ¿de cuándo es eso?
+5 LLAMANTE: Registra un código del año pasado, figura como no pagada. Necesito que me dictes tu número de DNI para verificar tu expediente ahora mismo.
+6 CONTESTA: A ver, es cero cero cero cero dos cuatro ocho nueve. ¿Y cuánto se supone que debo pagar o qué?
+7 LLAMANTE: El monto exacto es de ciento veinte soles y tienes que depositarlo hoy día antes de las seis de la tarde al número nueve cero cero cero cero nueve tres ocho uno.
+8 CONTESTA: Ah, ya, ya, pero mejor lo veo luego en la agencia porque ahora se me hace tarde, chau.",,,,
+R033,"0 CONTESTA: Buenas.
+1 LLAMANTE: Buenos días, le hablo de parte del Servicio Nacional de Recaudación Regional, me comunico con don Mario Gamarra.
+2 CONTESTA: Sí, soy yo, dígame, aunque hay un poco de ruido aquí en la calle.
+3 LLAMANTE: Comprendo, señor Mario. Le llamo para recordarle que tiene pendiente su trámite de certificación de supervivencia para continuar recibiendo su pensión mensual.
+4 CONTESTA: Mmm, recuerdo que debía hacer eso, pero pensé que el plazo vencía el próximo mes.
+5 LLAMANTE: A ver, el plazo establecido por la oficina vence exactamente dentro de treinta días, pero es mejor hacerlo con tiempo para evitar inconvenientes con el depósito de sus doscientos soles.
+6 CONTESTA: Comprendo, señor. Y dígame, ¿tengo que ir personalmente a la oficina o puede ir un familiar?
+7 LLAMANTE: Debe acercarse usted mismo a nuestra oficina principal dentro del plazo mencionado —
+8 CONTESTA: Espere, antes de ir quiero estar seguro de que esto es oficial. ¿Me puede dar un número para llamar y verificar?
+9 LLAMANTE: Por supuesto, señor Mario, puede anotar si desea, es el nueve cero cero cero dos ocho ocho cinco siete.
+10 CONTESTA: Muy bien, voy a apuntarlo en un papel. ¿Y cuál es su nombre completo para tenerlo anotado?
+11 LLAMANTE: Mi nombre es Segundo Quispe, y si necesita mi número personal también se lo dicto, es el nueve cero cero cero ocho uno tres cero seis.
+12 CONTESTA: Gracias, señor Quispe. Voy a revisar mis documentos y me acercaré a la oficina la próxima semana.
+13 LLAMANTE: Muchas gracias a usted, señor Mario, que tenga un buen día y hasta luego.",,,,
+R034,"0 LLAMANTE: Buenas, ¿hablo con Édgar?
+1 CONTESTA: Hola, Luis, dime, ¿qué tal?
+2 LLAMANTE: Hola, Édgar. Mira, te llamo rapidito porque justo estaba conversando con una vecina aquí en la oficina.
+3 CONTESTA: A ver, dime, ¿qué pasó?
+4 LLAMANTE: Me contaba sobre el trámite que hizo para sacar su permiso municipal para su puesto de venta.
+5 CONTESTA: Ah, caramba, esos trámites a veces demoran bastante, ¿no?
+6 LLAMANTE: Exacto, eso mismo pensé yo, pero ella me dijo que le costó trescientos cincuenta soles en total.
+7 CONTESTA: Mmm, no está tan caro comparado con otros años, supongo.
+8 LLAMANTE: Claro, eso le comentaba yo también, porque antes cobraban mucho más por esos papeles.
+9 CONTESTA: Y dígame, ¿le pidieron muchos requisitos o fue rápido?
+10 LLAMANTE: Bueno, ella dice que le pidieron copia de su documento y un par de formatos firmados nada más.
+11 CONTESTA: Bueno, menos mal que no fue tan complicado como antes.
+12 LLAMANTE: Sí, por eso me acordé de ti, porque sé que tú también estabas viendo algo parecido para tu local.
+13 CONTESTA: Ah, mira, qué oportuno, justo la próxima semana pensaba ir a preguntar por eso.
+14 LLAMANTE: Te sugiero que vayas temprano entonces, porque siempre se llena de gente por las mañanas.
+15 CONTESTA: Sí, tienes razón, iré temprano para terminar rápido.
+16 LLAMANTE: Y bueno, si necesitas algún dato o quieres que le pregunte algo más a mi vecina, me avisas.
+17 CONTESTA: Te agradezco mucho, Luis, cualquier cosa te doy una llamada por la tarde.
+18 LLAMANTE: Perfecto, Édgar, conversamos luego entonces.
+19 CONTESTA: Listo, un abrazo, cuídate.",,,,
+R035,"0 CONTESTA: Buenas.
+1 LLAMANTE: Hola Jorge, soy Nilton, ¿cómo estás? Te llamo desde la base.
+2 CONTESTA: Hola Nilton, qué sorpresa. ¿Todo bien por allá?
+3 LLAMANTE: Sí, todo bien, pero mira, te cuento que ya salió mi permiso para ir a visitarte.
+4 CONTESTA: Ah, qué buena noticia, de verdad me alegra mucho escuchar eso.
+5 LLAMANTE: Sí, pero hay un pequeño problema con los trámites de transporte, necesito hacer un pago hoy mismo antes de las seis de la tarde.
+6 CONTESTA: ¿Un pago? ¿Por qué concepto es eso?
+7 LLAMANTE: Es para la constancia de traslado, oye, y necesito que me apoyes con ochocientos soles para que me den el pase.
+8 CONTESTA: Mmm, ya, entiendo, ¿y cómo se hace ese depósito?
+9 LLAMANTE: Tienes que transferir a este número, apunta, es el nueve cero cero cero cinco dos dos cuatro cero.
+10 CONTESTA: A ver, déjame anotar, nueve cero cero cero cinco dos dos cuatro cero, ¿verdad?
+11 LLAMANTE: Exacto, hazlo rápido por favor, porque el sistema cierra temprano y si no pago hoy pierdo el viaje.
+12 CONTESTA: Ya, ahora mismo lo hago desde mi celular, no te preocupes.
+13 LLAMANTE: Me avisas apenas termines para confirmar el envío, gracias causa.",,,,
+R036,"0 CONTESTA: ¿Bueno?
+1 LLAMANTE: Buenos días, le hablo de parte del Banco Aurora Andina, me comunico con el señor Henry Ccori por favor.
+2 CONTESTA: Sí, con él habla. Buenos días, eh, ¿de qué banco me dice que llama?
+3 LLAMANTE: Le llamo del Banco Aurora Andina, señor Ccori, para informarle sobre la renovación de su seguro de hogar que se efectúa este mes.
+4 CONTESTA: Mmm, mire usted, no recuerdo haber solicitado ninguna renovación, ¿de cuánto estamos hablando?
+5 LLAMANTE: Es un cobro automático de trescientos soles que se debita este mes, y la fecha límite para cancelar el servicio si no lo desea es el viernes próximo.
+6 CONTESTA: Disculpe, no le escucho bien, la línea se corta un poco, ¿podría repetir la cantidad por favor?
+7 LLAMANTE: Le decía que el monto es de trescientos soles, señor Ccori, y bueno, si usted prefiere puede verificar esto ingresando a nuestra web en example punto com barra cero u c x v a.
+8 CONTESTA: A ver, déjame pensar, ¿puedo acercarme mejor a una agencia para ver este tema directamente en ventanilla?
+9 LLAMANTE: Por supuesto, usted tiene todo el derecho de acercarse a cualquier oficina nuestra o llamar al número oficial impreso al reverso de su tarjeta para confirmar la información.
+10 CONTESTA: Entiendo, digamos que prefiero ir a la oficina mañana mismo para gestionar la anulación de ese seguro entonces.
+11 LLAMANTE: Perfecto, señor Ccori, lo esperamos por la agencia en el horario habitual de atención para atenderle con mucho gusto. Buen día.
+12 CONTESTA: Muchas gracias por la aclaración, que tenga buen día también, hasta luego.",,,,
+R037,"0 LLAMANTE: Buenas, ¿hablo con señor Julio Palomino?
+1 CONTESTA: Sí, con él le hablo, buenas tardes, disculpe que le conteste así pero estoy aquí lavando unos platos.
+2 LLAMANTE: Buenas tardes, no se preocupe señor Julio, le llamo de la empresa PagaFácil Inti para informarle sobre la ampliación de su límite diario.
+3 CONTESTA: Ah, mmm, mire usted, justamente estaba pensando en eso porque necesito hacer un pago importante esta misma semana.
+4 LLAMANTE: Comprendo, eh, le comento que este trámite de aumento se puede realizar directamente desde el aplicativo móvil que usted ya tiene instalado.
+5 CONTESTA: A ver, déjeme recordar, ¿tengo que entrar a la sección de configuración o en mi perfil personal?
+6 LLAMANTE: Exactamente, debe ingresar a su perfil y buscar la opción de verificación de identidad para actualizar sus datos.
+7 CONTESTA: Ya, entiendo, ¿y eso tiene algún costo o comisión por hacer la modificación?
+8 LLAMANTE: No, es completamente gratuito desde la aplicación oficial, pero tiene como plazo límite hasta el día viernes.
+9 CONTESTA: Muy bien, agradezco mucho la información —voy a revisar mi teléfono en un momento.
+10 LLAMANTE: De nada, señor Julio, si tiene alguna duda adicional puede verificar los pasos en nuestro sitio oficial example punto com barra e y q d nueve r.
+11 CONTESTA: Perfecto, anotado, muchas gracias por llamar y explicarme con claridad.
+12 LLAMANTE: A usted por su tiempo, que tenga una excelente tarde.",,,,
+R038,"0 CONTESTA: ¿Diga?
+1 LLAMANTE: Aló, Noemí, buenas tardes. Habla Deyvis Condori desde la avenida Las Flores.
+2 CONTESTA: Aló, buenas tardes, Deyvis. Diga, te escucho.
+3 LLAMANTE: Quería conversar contigo sobre la pensión del colegio de los chicos, sabes que hoy vence el plazo.
+4 CONTESTA: Mmm, sí sé, pero la verdad estoy un poco ajustada con los gastos de esta quincena.
+5 LLAMANTE: Te entiendo, pero recuerda que acordamos entregar doscientos cincuenta soles para los materiales que piden hoy mismo.
+6 CONTESTA: A ver, déjame revisar bien mi cuenta, ¿podrías depositarme la mitad y el resto la próxima semana?
+7 LLAMANTE: No se puede fraccionar porque la dirección exige el pago completo para registrar la matrícula de los útiles.
+8 CONTESTA: Pucha, es que justo hoy tengo que pagar el recibo de la luz y no sé si alcance el dinero.
+9 LLAMANTE: Ya tratemos de solucionar esto temprano para que no nos marquen una demora en la secretaría.
+10 CONTESTA: Está bien, voy a transferir nomás lo que falta de mis ahorros, dame un momento por favor.
+11 LLAMANTE: Gracias, avísame apenas realices la operación para confirmar que todo esté conforme en el sistema.
+12 CONTESTA: Ya, listo, ahora te mando el comprobante por mensaje cuando termine.",,,,
+R039,"0 LLAMANTE: Hola, ¿Milagros? Soy Rosa.
+1 CONTESTA: Hola, sí, con ella hable. ¿Quién es?
+2 LLAMANTE: Hola Milagros, te llamo de Agroindustrias Valle Fértil por tu postulacion al puesto de empaque.
+3 CONTESTA: Ah, sí, mandé mi currículum la semana pasada.
+4 LLAMANTE: Exacto, justo estamos revisando los perfiles para cubrir tres meses de contrato por la temporada alta que entra.
+5 CONTESTA: Entiendo, justo necesito trabajar estos meses.
+6 LLAMANTE: Qué bueno escuchar eso porque necesitamos que comiences este lunes temprano para la inducción general.
+7 CONTESTA: ¿Este lunes tan rápido? Mmm, déjame ver si tengo todo listo para salir temprano de casa.
+8 LLAMANTE: Sí, la urgencia es por la alta demanda de envíos que tenemos acumulados desde el viernes pasado.
+9 CONTESTA: Comprendo perfectamente, y dime, ¿cuál es el tema de los pagos para los nuevos ingresos?
+10 LLAMANTE: Te comento que el sueldo base es el mínimo legal y nosotros jamás cobramos nada por el trámite del ingreso ni por los uniformes.
+11 CONTESTA: Menos mal, porque a veces piden depósitos raros para entrar a trabajar a ciertas fábricas.
+12 LLAMANTE: No, acá todo es transparente, de hecho puedes pasar por la oficina principal ubicada en la avenida los incas para firmar tu contrato físico.
+13 CONTESTA: Un momento por favor, mamá, baja la música un ratito que estoy hablando por teléfono importante. Ya, dígame, señorita.
+14 LLAMANTE: Te decía que puedes acercarte a la oficina para verificar el local y ver el rol de turnos antes del lunes.
+15 CONTESTA: Sí, mejor me doy una vuelta por allá hoy mismo en la tarde para dejar mis papeles en regla.
+16 LLAMANTE: Perfecto, te esperamos entonces con tu copia de documento de identidad y tu recibo de servicio.
+17 CONTESTA: Una consulta, si necesito llamar por cualquier duda sobre la dirección exacta, ¿me puedes dar un número de contacto?
+18 LLAMANTE: Claro que sí, apunta el nueve cero cero cero tres uno ocho nueve siete para cualquier consulta con administración.
+19 CONTESTA: A ver, repito, nueve cero cero cero tres uno ocho nueve siete, ¿verdad?
+20 LLAMANTE: Exactamente ese es el número directo de nuestra central de recursos humanos para atenderte hoy.
+21 CONTESTA: Muchas gracias, entonces nos vemos en la oficina en unas horas para coordinar todo.
+22 LLAMANTE: Listo, te esperamos allá, que tengas un buen día.
+23 CONTESTA: Igualmente, hasta luego.
+24 LLAMANTE: Chao, chao.",,,,
+R040,"0 LLAMANTE: Buenas, ¿hablo con señor Jorge Paredes?
+1 CONTESTA: Sí, buenos días. ¿Con quién tengo el gusto?
+2 LLAMANTE: Buenos días, señor Paredes. Le llama Jorge Huamán de Tuyo Móvil. ¿Cómo está usted?
+3 CONTESTA: Ah, qué tal, señor Huamán. Estoy bien, gracias. ¿A qué se debe su comunicación el día de hoy?
+4 LLAMANTE: Le llamo, mire usted, para conversar un momento sobre el servicio de internet en su domicilio de San Isidro.
+5 CONTESTA: Sí, claro, dígame usted. Justo estábamos revisando ese tema por aquí.
+6 LLAMANTE: Excelente. Verá, quería proponerle una revisión de la tarifa mensual para ver si podemos mejorar su plan actual.
+7 CONTESTA: Mmm, entiendo perfectamente. ¿Y de cuánto estamos hablando en el nuevo monto?
+8 LLAMANTE: El monto exacto se mantiene en cincuenta soles mensuales, pero con mayor velocidad de conexión.
+9 CONTESTA: Ah, me parece muy bien. Porque el recibo anterior llegó un poco alto, digamos, por algunos consumos adicionales.
+10 LLAMANTE: Claro, comprendo su punto. Por eso mismo le ofrezco esta alternativa para su mayor comodidad.
+11 CONTESTA: A ver, y dígame, ¿este cambio requiere algún trámite presencial en oficina?
+12 LLAMANTE: No, para nada. Todo lo podemos coordinar por este medio sin que tenga que salir de su casa.
+13 CONTESTA: Eso es magnífico. Entonces, digámoslo así, ¿cuándo empezaría a regir esta nueva tarifa?
+14 LLAMANTE: Empezaría a aplicarse desde el próximo ciclo de facturación, señor Paredes.
+15 CONTESTA: Muy bien, me parece correcto. ¿Y debo confirmar algo por correo o algo similar?
+16 LLAMANTE: No hace falta un correo. Solamente necesito que me confirme si está de acuerdo con la propuesta.
+17 CONTESTA: Sí, estoy completamente de acuerdo. Me parece una excelente opción para el hogar.
+18 LLAMANTE: Perfecto. Entonces voy a registrar su conformidad en nuestro sistema en este preciso instante.
+19 CONTESTA: Ya, excelente. Quedo a la espera de que se actualice el servicio entonces.
+20 LLAMANTE: Así será. ¿Tiene alguna otra duda respecto a su contrato o su recibo actual?
+21 CONTESTA: No, por ahora todo está muy claro. Le agradezco mucho su llamada y su gentileza.
+22 LLAMANTE: No hay de qué, señor Paredes. Para eso estamos. Que tenga una excelente semana.
+23 CONTESTA: Igualmente para usted. Hasta luego.
+24 LLAMANTE: Hasta luego, un cordial saludo.",,,,
+R041,"0 CONTESTA: ¿Hola?
+1 LLAMANTE: Hola tía, soy Rolando, te llamo desde el terminal porque estoy volviendo de viaje pero me quedé sin efectivo para el pasaje de la combi y necesito ochenta soles urgente.
+2 CONTESTA: ¿Rolando? Mmm, la verdad me agarras desvenida, habla un poco más fuerte porque la línea se corta y no le escucho bien.
+3 LLAMANTE: Te decía que estoy en la agencia y necesito que me hagas una transferencia rápida para pagar el boleto, por favor.
+4 CONTESTA: Ay hijo, es que me da desconfianza cuando me piden dinero así de la nada. ¿No puedes esperar a llegar a la casa?
+5 LLAMANTE: No tía, el último carro sale en diez minutos y si pierdo este turno tendré que dormir aquí en la calle hasta mañana.
+6 CONTESTA: Mmm, no sé, suena complicado. Mejor corta y te llamo yo misma a tu número de siempre para estar segura de que eres tú.
+7 LLAMANTE: Ya, está bien tía, llámame a mi celular, te espero.",,,,
+R042,"0 CONTESTA: ¿Con quién hablo?
+1 LLAMANTE: Hola, buenas tardes, me comunico de parte de Estudio de Cobranzas Balanza Justa con Nilton Paredes.
+2 CONTESTA: Sí, soy yo, pero estoy saliendo ahora, ¿De qué trata esto?
+3 LLAMANTE: Mire, es un aviso sobre su saldo pendiente de mil doscientos soles que —
+4 CONTESTA: Espere, ¿cómo sé que esto es legal y no un engaño? Prefiero verificar en su local.
+5 LLAMANTE: Claro, lo entiendo perfectamente, puede acercarse a nuestras oficinas físicas o revisar el sitio web oficial en example punto com barra m h ocho l uno siete.
+6 CONTESTA: Ah, ya veo, mejor voy a la agencia directamente entonces, gracias.",,,,
+R043,"0 CONTESTA: Hola, ¿quién es?
+1 LLAMANTE: Aló, buenos días, señora Yesenia. Le llamo de parte del Servicio Nacional de Recaudación Regional por un trámite pendiente.
+2 CONTESTA: Ay, buenos días... disculpe, estaba ocupada un poco. ¿De qué institución me dice que es?
+3 LLAMANTE: Del Servicio Nacional de Recaudación Regional, señora. Verá, le llamo porque tiene un saldo a favor de tres mil soles por una devolución de tributos que no se cobró.
+4 CONTESTA: Mmm, ¿en serio? Qué extraño, yo siempre pago mis cosas a tiempo. ¿Y por qué recién me avisan ahora?
+5 LLAMANTE: A ver, estos procesos toman su tiempo, doña Yesenia, pero ahora mismo podemos hacer la transferencia directa a su cuenta para que no pierda ese dinerito. Dígame, ¿usted vive por el distrito de Wanchaq?
+6 CONTESTA: Sí, vivo por ahí cerquita a la plaza... No sé, me da un poco de desconfianza estas cosas, joven.
+7 LLAMANTE: No se preocupe, es totalmente legal. Para proceder con el depósito inmediato de los tres mil soles y verificar que sea su tarjeta, necesito que me dicte el número de su tarjeta y la fecha de vencimiento —
+8 CONTESTA: Ah, ¿mi tarjeta? No sé si tengo eso a la mano ahorita, tendría que buscar en mi cartera.
+9 LLAMANTE: Busque señora Yesenia, tómese su tiempo. Pero no le cuelgue a nadie ni vaya al banco porque se puede anular el trámite, hágalo rápido.
+10 CONTESTA: Ya, voy a ver un ratito... aunque mejor creo que voy a preguntar a mi hija primero antes de dar esos datos.
+11 LLAMANTE: No, señora, si le dice a otra persona se cae el expediente y ya no habrá devolución, deme los números mejor de una vez.
+12 CONTESTA: Pucha, no encuentro bien dónde dejé la tarjeta... mejor llámeme más tarde, joven, estoy con la leche en la cocina.",,,,
+R044,"0 CONTESTA: ¿Aló, sí?
+1 LLAMANTE: Hola, señora Patricia, buenas tardes. Le hablo de Supermercados La Canasta Feliz, eh, Nilton Rojas es mi nombre.
+2 CONTESTA: ¿De dónde dice? ¿La canasta de qué? Mire que yo no compro fiado en ningún lado.
+3 LLAMANTE: No, señora, no es fiado, a ver, Supermercados La Canasta Feliz, la tienda de aquí de la avenida central.
+4 CONTESTA: Ah, la tienda, mmm, es que escuché mal. Pensé que me hablaba de otra cosa. ¿Y qué pasa con la tienda?
+5 LLAMANTE: Le llamo porque usted salió sorteada para un cupón de descuento de ciento cincuenta soles para compras en la tienda física.
+6 CONTESTA: ¿Sorteada yo? Qué raro, si yo nunca lleno esos papeles que dejan en la entrada.
+7 LLAMANTE: Sí, señora Patricia, mire, esto es por las compras mayores que registró con su DNI el mes pasado.
+8 CONTESTA: Mire, señor, con tantas cosas que se ven hoy en día en la televisión, uno ya no sabe si creerle a los desconocidos.
+9 LLAMANTE: Tiene toda la razón en dudar, señora Patricia, de verdad. Pero puede verificarlo usted misma acercándose al módulo de informaciones de la tienda.
+10 CONTESTA: A ver, dígame, ¿puedo ir cualquier día de esta semana o hay un plazo?
+11 LLAMANTE: Solamente esta semana, señora, porque el cupón vence el domingo por la noche y es válido únicamente en la tienda.
+12 CONTESTA: Ya, entiendo. Pero antes de ir prefiero llamar al número oficial que tengo en el folleto que me dieron la semana pasada.
+13 LLAMANTE: Me parece excelente, señora Patricia, haga eso para que se quede más tranquila. Puede llamar al número de atención al cliente de la tienda.
+14 CONTESTA: Exacto, mejor llamo yo misma. O si no, el sábado que salgo a hacer mis compras paso directo por el módulo.
+15 LLAMANTE: Claro que sí, pase por el módulo principal y ahí le entregan su cupón presentando su documento de identidad.
+16 CONTESTA: Muy bien, joven, entonces el sábado me doy una vuelta por allá para ver si es verdad lo que me dice.
+17 LLAMANTE: Así es, señora Patricia. Que tenga buena tarde, la esperamos por la tienda.
+18 CONTESTA: Gracias, igualmente, hasta luego.",,,,
+R045,"0 CONTESTA: ¿Aló?
+1 LLAMANTE: Hola Segundo, soy tu tía Patricia, ¿cómo estás por allá en la casa?
+2 CONTESTA: Hola tía, todo tranquilo por aquí, recién llegando de hacer unos mandados.
+3 LLAMANTE: Ah, qué bueno, te llamaba porque necesito un favorcito con un trámite que hice en la Oficina Central de Trámites Ciudadanos.
+4 CONTESTA: Dígame tía, ¿de qué se trata? En qué le puedo ayudar hoy día.
+5 LLAMANTE: Resulta que ya salió mi documento de identidad renovado y me da un poco de flojera ir hasta el centro con este calor.
+6 CONTESTA: Ah, ya entiendo, ¿quiere que vaya a recogerlo yo por usted?
+7 LLAMANTE: Sí, por favor, si pudieras hacerme ese gran favorcito te lo agradecería bastante, sobrino.
+8 CONTESTA: Claro que sí, tía, no hay problema. ¿Qué necesito llevar para que me lo entreguen a mí?
+9 LLAMANTE: A ver, mmm, creo que solamente te van a pedir una constancia que me mandaron al correo, o sea, la puedes imprimir o mostrar desde tu celular. Disculpa, se corta un poco la señal y no te escucho bien, ¿me puedes repetir si entendiste?
+10 CONTESTA: Sí, tía, le decía que sí voy a ir hoy en la tarde, no te preocupes por eso.
+11 LLAMANTE: Ay, qué amable eres, hijo, de verdad te pasaste con la ayuda.
+12 CONTESTA: No se preocupe, para eso estamos la familia. ¿A qué hora cierra la oficina más o menos?
+13 LLAMANTE: Creo que atienden de corrido hasta las cinco de la tarde, así que tienes tiempo de sobra.
+14 CONTESTA: Ya, entonces almuerzo tranquilo y me voy directo para allá caminando.
+15 LLAMANTE: Perfecto, y cuando llegues a la ventanilla vas a preguntar por el encargado de atención al ciudadano.
+16 CONTESTA: Anotado, preguntar por el encargado. ¿Necesitas que te compre algo de paso que regreso?
+17 LLAMANTE: No, hijo, con que me traigas el carné estoy más que satisfecha, de verdad.
+18 CONTESTA: Listo tía, entonces nos vemos más tarde en tu casa para entregártelo en la mano.
+19 LLAMANTE: Ya, nos vemos entonces, cuídate mucho por la calle.
+20 CONTESTA: Igual tú, tía, chao chao.",,,,
+R046,"0 LLAMANTE: Hola, ¿Wilmer? Soy Andrés.
+1 CONTESTA: Sí, con él hablo. Buenas tardes, estoy un poco ocupado en el trabajo, dígame rápido por favor.
+2 LLAMANTE: Buenas tardes, señor Wilmer. Le llamo de la financiera Caja Municipal Horizonte, muy amable por atender.
+3 CONTESTA: Ah, ya, mire usted. ¿De qué financiera dice? Es que justo estoy en horas de oficina.
+4 LLAMANTE: De Caja Municipal Horizonte, señor Wilmer. Le llamo porque usted registró una consulta para un préstamo hace unos días.
+5 CONTESTA: Mmm, creo que sí dejé mis datos en internet, pero no recuerdo bien en cuál página fue.
+6 LLAMANTE: No se preocupe, a ver, para eso estoy aquí, para ayudarle a gestionar todo de forma rápida y segura.
+7 CONTESTA: Ya, entiendo, ¿y cuánto es lo que prestan más o menos? Porque necesito un poco de dinero.
+8 LLAMANTE: Le podemos otorgar hasta cinco mil soles, señor Wilmer, con una tasa muy baja y facilidades de pago.
+9 CONTESTA: Cinco mil soles estaría bien, pero la verdad no sé si califico porque trabajo de manera independiente.
+10 LLAMANTE: Claro que califica, señor Wilmer. La empresa le otorga ese beneficio por tener un historial limpio.
+11 CONTESTA: Bueno, me sorprende un poco porque no tengo cuenta con ustedes, ¿cómo han visto eso?
+12 LLAMANTE: Tenemos convenios con varias entidades y por eso podemos ofrecerle este dinero garantizado de manera inmediata.
+13 CONTESTA: Mmm, ¿de verdad? A ver, y qué requisitos piden para que me den ese dinero en mi bolsillo?
+14 LLAMANTE: Solo necesitamos hacer la apertura del expediente de crédito con un pequeño depósito previo de cincuenta soles.
+15 CONTESTA: Un depósito antes de que me presten, eso no me suena muy bien, ¿por qué tendría que pagar?
+16 LLAMANTE: Es solo para cubrir los gastos administrativos de la notaría y activar el desembolso el día de hoy.
+17 CONTESTA: No sé, lo veo un poco dudoso, ¿no me estarán cobrando algo que no corresponde?
+18 LLAMANTE: Para nada, señor Wilmer, es un procedimiento estándar que hacemos con todos nuestros clientes seleccionados.
+19 CONTESTA: Déjame pensarlo un poco más, es que ahora estoy trabajando y no puedo salir a hacer depósitos.
+20 LLAMANTE: Entiendo, pero recuerde que la promoción vence hoy y los fondos se asignan por orden de llegada.
+21 CONTESTA: Ya, pero igual necesito consultarlo con mi esposa antes de mover cualquier dinero.
+22 LLAMANTE: Comprendo, señor Wilmer. Puede hacer el depósito a nuestro número autorizado que es el nueve cero cero cero cuatro cinco nueve cinco tres.
+23 CONTESTA: Voy a apuntarlo en un papel, pero no le prometo nada para hoy día porque tengo mucho trabajo acumulado.
+24 LLAMANTE: Está bien, señor Wilmer, me avisa cuando tenga el voucher listo para proceder con el depósito total.
+25 CONTESTA: Ya, gracias, luego le aviso si me decido. Tengo que cortar porque acaba de llegar mi jefe.
+26 LLAMANTE: Hasta luego, señor Wilmer, quedo a la espera de su confirmación para el préstamo.",,,,
+R047,"0 LLAMANTE: Hola, ¿Lucía? Soy Deyvis.
+1 CONTESTA: Hola, amor. ¿Dónde estás? La comida ya se va a enfriar pues.
+2 LLAMANTE: Ay, Lucía, discúlpame, estoy atrapado aquí en la avenida con un tráfico horrible —
+3 CONTESTA: ¿De verdad? Pero si saliste temprano de la oficina, ¿qué pasó?
+4 LLAMANTE: Sí, un carro se ha descompuesto justo en la bajada y todo está detenido.
+5 CONTESTA: Ya, no te preocupes entonces, te esperaré un ratito más para cenar juntos.
+6 LLAMANTE: Gracias, mi amor, ahorita llego apenas avance esto.",,,,
+R048,"0 CONTESTA: Buenas.
+1 LLAMANTE: Buenas tardes, hablo con el señor Henry Tello de parte de Caja Municipal Horizonte.
+2 CONTESTA: Sí, soy yo, buenas tardes. Dígame, ¿de qué se trata?
+3 LLAMANTE: Mire, le llamo porque tenemos una propuesta para rebajar la tasa de su préstamo actual, con una comisión única de trescientos cincuenta soles.
+4 CONTESTA: Un momentito, por favor, que aquí mi vecino me está hablando de otra cosa — escúcheme, eh, ¿cómo dice que es la comisión?
+5 LLAMANTE: Le decía que es de trescientos cincuenta soles, pero le sugiero que compare nuestra propuesta con otras opciones antes de tomar una decisión, señor Henry.
+6 CONTESTA: Comprendo, señor Tello. Voy a revisar mis papeles con calma y si me interesa, llamaré al número oficial que tengo en mi documento.",,,,
+R049,"0 CONTESTA: Buenas.
+1 LLAMANTE: Hola, buenos días, le llamo de Billetera Tinkuy para ver un tema de su cuenta.
+2 CONTESTA: Buenos días, recién despierto y no entiendo nada, ¿qué pasa?
+3 LLAMANTE: Mmm, mire, le informo que el límite de operaciones se va a reducir hoy mismo si no actualiza sus datos.
+4 CONTESTA: Pero si yo casi no uso esa aplicación, ¿por qué me harían eso?
+5 LLAMANTE: Es una medida general de seguridad para todos los clientes, señora Fiorella.
+6 CONTESTA: Ah, ya, y dígame, ¿cuánto tiempo tengo para hacer eso?
+7 LLAMANTE: Tiene solo hasta las seis de la tarde, si no se le bloqueará la tarjeta y perderá el bono de bienvenida.
+8 CONTESTA: Un bono, ¿qué bono? Yo no estoy esperando ningún premio ni nada de eso.
+9 LLAMANTE: Bueno, es un beneficio que se le otorga, pero para activarlo y evitar el bloqueo debe ingresar a nuestro enlace.
+10 CONTESTA: A ver, no me hable tan rápido, ¿qué enlace es ese?
+11 LLAMANTE: Debe entrar a example punto com barra ocho de cero uno ce erre y confirmar su código PIN.
+12 CONTESTA: ¿Su código PIN? ¿Para qué quieren mi clave secreta? Eso no me suena nada bien.
+13 LLAMANTE: Es un requisito indispensable del sistema para verificar que es usted la dueña de la cuenta.
+14 CONTESTA: No, mire, mejor voy a acercarme a una agencia en persona porque yo no doy claves por teléfono.
+15 LLAMANTE: Espere, señora, si no lo hace por este medio perderá trescientos soles que están listos para su depósito.
+16 CONTESTA: Ya no insista tanto que igual no voy a entrar a ninguna página rara. Prefiero perder el dinero.",,,,
+R050,"0 CONTESTA: ¿Bueno?
+1 LLAMANTE: Hola, buenas tardes, le hablo de Paquetería Andina Veloz por el envío que tenía programado para hoy.
+2 CONTESTA: Ay, mire usted, justo tuve que salir un momento y no había nadie en la casa para recibir el paquete.
+3 LLAMANTE: Sí, justamente el repartidor pasó y dejó un aviso de visita, pero queríamos ver la manera de reprogramarlo.
+4 CONTESTA: Claro, dígame cómo hacemos, porque yo puedo estar mañana todo el día en la casa.
+5 LLAMANTE: A ver, mire, para no complicarnos con llamadas, puede entrar directamente a la aplicación oficial de Paquetería Andina Veloz.
+6 CONTESTA: Un momentito, por favor, señora vecina, cierre un poco la puerta que estoy atendiendo el teléfono. Ya, dígame, joven.
+7 LLAMANTE: No se preocupe. Le decía que abre la aplicación y ahí busca la opción de mis envíos para elegir el nuevo horario.
+8 CONTESTA: Ah, ya entiendo, tengo que entrar al aplicativo de ustedes para marcar la nueva fecha, verdad?
+9 LLAMANTE: Exactamente, señora Carmen, solo eso, para que el sistema le asigne el turno del día de mañana sin ningún costo extra.
+10 CONTESTA: Muy bien, voy a revisar mi celular ahora mismo para hacer eso que me dice.
+11 LLAMANTE: Perfecto, le agradezco mucho la atención, que tenga una buena tarde.
+12 CONTESTA: Igualmente, joven, gracias por avisar, hasta luego.",,,,
+R051,"0 CONTESTA: ¿Aló?
+1 LLAMANTE: Buenos días, le hablo de Tuyo Móvil. ¿Me comunico con el señor Édgar Huamán?
+2 CONTESTA: Sí, él habla, pero espere un momentito que estoy viendo la olla... ¿De qué empresa dice que es?
+3 LLAMANTE: De Tuyo Móvil, señor Édgar. Le llamo para recordarle que este fin de mes vence el plazo para acercarse a actualizar los datos de su línea con su documento de identidad.
+4 CONTESTA: Mmm, ¿y por qué tengo que ir personalmente? A ver, dígame, ¿es obligatorio eso?
+5 LLAMANTE: Sí, las normas vigentes exigen la validación presencial en cualquier tienda autorizada de la empresa antes de que termine el mes para evitar la suspensión temporal del servicio.
+6 CONTESTA: Ay, carambas, siempre con tantas exigencias ustedes. Y yo justo ando ocupado atendiendo mi tiendita aquí en la casa.
+7 LLAMANTE: Comprendo su molestia, señor Édgar, pero puede ir con calma cualquier día de esta semana en horario de atención.
+8 CONTESTA: ¿Y no puedo mandar a alguien más con un papel firmado o algo?
+9 LLAMANTE: Lamentablemente es un trámite personal por motivos de seguridad en el registro, pues requiere la huella digital en el lector biométrico.
+10 CONTESTA: Bueno, ya, tendré que darme un salto por la oficina que está en la plaza principal antes del treinta.
+11 LLAMANTE: Exacto, señor Édgar, puede pasar por ahí cuando tenga un rato libre. Que tenga buen día.
+12 CONTESTA: Ya, gracias por avisar, joven. Hasta luego.",,,,
+R052,"0 LLAMANTE: Buenas, ¿hablo con Édgar?
+1 CONTESTA: Sí, con él hablo. ¿Quién es?
+2 LLAMANTE: Buenas tardes, señor Édgar. Le llamo de Hablanet Perú Móvil desde la oficina de San Isidro para informarle sobre su plan anual.
+3 CONTESTA: Ah, ya. ¿Qué pasa con mi plan? Porque yo no he pedido nada de cambio, mmm, digámoslo así.
+4 LLAMANTE: No se preocupe, no estamos cambiando nada. Solo le comunico que su renovación automática por el monto de doscientos cincuenta soles se efectúa la próxima semana.
+5 CONTESTA: Dos mil... perdón, ¿cuánto dijo? ¿Doscientos cincuenta soles?
+6 LLAMANTE: Exacto, doscientos cincuenta soles, señor Édgar. Si desea revisar los detalles o desactivar la renovación —
+7 CONTESTA: A ver, a ver, prefiero ver eso por mi cuenta. ¿En dónde puedo entrar?
+8 LLAMANTE: Claro que sí, puede ingresar directamente a nuestra página oficial en example.com/qbwvyi con su usuario para verificarlo todo con tranquilidad.
+9 CONTESTA: Ya, mejor voy a entrar ahí a la página para revisarlo bien. Gracias por avisar.",,,,
+R053,"0 CONTESTA: ¿Sí?
+1 LLAMANTE: Alo, buenos días, hablo con Andrés Chávez.
+2 CONTESTA: Sí, soy yo, recién me despierto, ¿quién es?
+3 LLAMANTE: Ah, discúlpeme la hora, señor Andrés. Le llamo de Cargo Express Pachamama, mire, tenemos un paquete a su nombre para entregar hoy día.
+4 CONTESTA: Mmm, ¿un paquete? No recuerdo haber pedido nada la verdad, estoy medio cansado.
+5 LLAMANTE: A ver, es una caja pequeña que viene con la modalidad de pago contra entrega, el monto exacto está impreso en el comprobante que trae el motorizado.
+6 CONTESTA: ¿Y de cuánto estamos hablando cuánto hay que pagar?
+7 LLAMANTE: El total es de doscientos cincuenta soles, señor, y le recuerdo que el pago es únicamente en efectivo y en persona al chofer cuando llega a su domicilio.
+8 CONTESTA: Pucha, doscientos cincuenta soles es bastante, y ahora no tengo suelto ni —
+9 LLAMANTE: Claro, si prefiere puede rechazar la entrega y el pedido regresa a nuestro almacén sin ningún costo para usted, no hay problema.
+10 CONTESTA: Mejor devuélvanlo porque ahora no puedo salir a buscar sencillo, gracias, chao.",,,,
+R054,"0 CONTESTA: Hola, ¿quién es?
+1 LLAMANTE: Hola Jorge, soy tu tía Carmen. Te llamo para avisarte que ayer mandé tu regalo de cumpleaños por Cargo Express Pachamama.
+2 CONTESTA: Hola tía Carmen, qué buena noticia, muchas gracias de verdad por acordarte de mí en esta fecha tan especial.
+3 LLAMANTE: No te preocupes sobrino, o sea, quería asegurarme de que sepas para que estés atento a cuando llegue la encomienda a tu casa.
+4 CONTESTA: Mamá, un ratito, estoy hablando por teléfono con la tía Carmen. Sí tía, estaré pendiente toda la semana por si acaso.
+5 LLAMANTE: Perfecto, me avisas apenas toque el cartero la puerta para quedarme tranquila de que todo salió bien con el envío.
+6 CONTESTA: Claro que sí, apenas lo reciba te mando un mensaje o te llamo directamente para confirmarte.
+7 LLAMANTE: Ya hijito, un abrazo fuerte y nos vemos pronto para celebrar como se debe.
+8 CONTESTA: Igualmente tía, cuídese mucho por allá.",,,,
+R055,"0 LLAMANTE: Hola, ¿Jorge? Soy Deyvis.
+1 CONTESTA: Sí, soy yo. Diga, ¿quién habla?
+2 LLAMANTE: Hola, Jorge. Hablo de Banco Cumbre Nuevo. Te llamo porque tu tarjeta presenta un cobro extraño.
+3 CONTESTA: ¿Un cobro extraño? Pero si yo casi no uso esa tarjeta, solo para mis compras de la semana.
+4 LLAMANTE: Claro, por eso mismo, mmm, un momento por favor. Veo que se ha intentado una compra grande hoy.
+5 CONTESTA: Disculpe, se escucha un poco de ruido aquí en la calle, estoy esperando mi movilidad. ¿De qué compra me habla?
+6 LLAMANTE: De sesenta soles en una tienda en línea. Pero no se preocupe, para cancelar eso y evitar que su cuenta sea bloqueada hoy mismo, necesito que me dicte los números de su tarjeta y la clave de cuatro dígitos.
+7 CONTESTA: ¿Que le dicte mi clave? Mire, joven, yo desconfío de estas llamadas. ¿Por qué tendría que darle mis datos por teléfono?
+8 LLAMANTE: Es por seguridad, señor Jorge. Debe hacerlo ya antes de las seis de la tarde, porque si no el sistema va a retener su dinero y no podrá retirarlo en la agencia.
+9 CONTESTA: Qué raro suena eso. Mejor me voy caminando a la agencia que está cerca de mi casa y lo veo personalmente con un cajero.
+10 LLAMANTE: No, no cuelgue, no vaya a la agencia porque perderá el turno y su cuenta quedará bloqueada definitivamente, y no le digas a nadie de esto para que el proceso no falle.
+11 CONTESTA: Ah, ya veo que me está exigiendo cosas raras. No le voy a dar nada y mejor corto aquí mismo.
+12 LLAMANTE: Escúcheme bien, si cuelga ahora mismo se arrepentirá porque su dinero desaparecerá de la cuenta y...",,,,
+R056,"0 CONTESTA: Hola, ¿quién es?
+1 LLAMANTE: Buenas noches, señora Yesenia. Le habla Édgar Tello, comisaría de la zona. Disculpe la hora, ¿me escucha bien?
+2 CONTESTA: Buenas noches. Sí, le escucho, aunque un poco bajito. ¿Qué ha pasado, oficial?
+3 LLAMANTE: Mire, eh, le llamo por un reporte que ingresó hace poco sobre su sobrino, Marcos Quispe.
+4 CONTESTA: Ay, Dios mío, ¿qué le ha ocurrido a mi muchacho? ¿Está bien?
+5 LLAMANTE: Tranquila, señora, no se alarme. Digamos que no ha llegado a su trabajo y nadie da con su paradero desde la tarde.
+6 CONTESTA: Virgen santa, él nunca hace eso. ¿A qué hora lo vieron por última vez?
+7 LLAMANTE: A ver, según los testigos, salió de su oficina a las tres de la tarde. Por eso le llamo —
+8 CONTESTA: Dígame, oficial, ¿qué necesita de mí para ayudar a buscarlo?
+9 LLAMANTE: Bueno, necesito si me puede facilitar una foto reciente y la hora exacta en que habló con él por última vez.
+10 CONTESTA: Sí, claro que sí, tengo una foto en el celular. ¿Se la puedo mandar por mensaje?
+11 LLAMANTE: Mire, mejor acérquese a la comisaría si puede, o si desea verificar que soy yo, puede llamar al número oficial de la central que es nueve cero cero cero ocho uno dos tres cero.
+12 CONTESTA: Está bien, oficial Tello, ahora mismo voy para allá con el documento y la foto. Muchas gracias.
+13 LLAMANTE: De nada, señora, la esperamos aquí con calma. Buenas noches.",,,,
+R057,"0 LLAMANTE: Buenas, ¿hablo con Doris?
+1 CONTESTA: Hola, Carlos, dime, estoy un poco apurada porque debo salir a la calle.
+2 LLAMANTE: Mmm, disculpa que te quite tiempo, solo quería preguntarte por tu nueva enamorada.
+3 CONTESTA: Ah, te refieres a Lucía. Sí, nos estamos conociendo recién, es muy amable.
+4 LLAMANTE: Ah, qué bueno, me alegro mucho por ti, hermano. ¿Y ya la conocí toda la familia?
+5 CONTESTA: Todavía, poco a poco eh, digo, con calma la vamos a presentar en la casa.
+6 LLAMANTE: Perfecto, entonces conversamos con más tranquilidad el fin de semana. Chao.
+7 CONTESTA: Ya, nos vemos el domingo, cuídate.",,,,
+R058,"0 CONTESTA: ¿Hola?
+1 LLAMANTE: Buenas noches, señora Noemí. Le saluda Édgar Tello. ¿Cómo se encuentra usted a estas horas?
+2 CONTESTA: Buenas noches, don Édgar. Mmm, por aquí descansando ya un poco después de la jornada en la oficina. ¿Y usted tal?
+3 LLAMANTE: Bien, gracias a Dios, terminando algunas pendientes. Bueno, le llamaba para conversar un momento sobre la cena de aniversario que tenemos pensada, digamos, para este fin de semana.
+4 CONTESTA: Ay, sí justamente pensaba en eso hace un instante. Eh, me parece muy bien que lo mencione porque hay que ver los detalles con calma.
+5 LLAMANTE: Así es, señora Noemí. Estuve averiguando un poco sobre aquel restaurante en el centro, el que nos recomendaron hace tiempo. Dicen que la atención es muy esmerada.
+6 CONTESTA: A ver, ¿es el que queda cerca de la plaza principal? Mmm, la verdad no recuerdo muy bien el nombre exacto, pero creo que fuimos a un evento por allí el año pasado.
+7 LLAMANTE: No exactamente, este queda a dos cuadras más arriba, frente al parque principal. Y bueno, estuve calculando que el presupuesto por persona ronda los cuarenta y cinco soles, más o menos.
+8 CONTESTA: Cuarenta y cinco soles por persona... mmm, me parece un precio razonable para una ocasión especial, la verdad. ¿Y se necesita hacer reservación con anticipación o cree que podemos ir —
+9 LLAMANTE: Prefiero que aseguremos la mesa desde ahora, señora Noemí, porque esos lugares se llenan rápido los sábados por la noche. No quisiera que lleguemos y no encontremos sitio.
+10 CONTESTA: Tiene toda la razón, don Édgar. Más vale prevenir que lamentar, como dicen. Eh, ¿usted cree que podamos llamar mañana mismo para apartar la mesa?
+11 LLAMANTE: Sí, claro, yo puedo hacer la llamada temprano durante mi hora de refrigerio en el trabajo, así nos evitamos carreras a última hora.
+12 CONTESTA: Muy bien, me parece una excelente idea. Oiga, y dígame, ¿había pensado en algún plato en especial para pedir esa noche?
+13 LLAMANTE: A decir verdad, no he revisado la carta completa, pero supongo que habrá variedad de platos típicos y algunas opciones internacionales también.
+14 CONTESTA: Ojalá que tengan ese postre de lúcuma que tanto le gusta a usted, porque la última vez que salimos no había en el menú.
+15 LLAMANTE: Jajaja, esperemos que sí lo tengan. Bueno, señora Noemí, creo que ya tenemos más o menos definido el plan principal para el sábado.
+16 CONTESTA: Sí, don Édgar, me deja más tranquila saber que ya estamos organizando todo con tiempo. Eh, le agradezco mucho la llamada para coordinar esto.
+17 LLAMANTE: No hay de qué, señora Noemí. Al contrario, gracias a usted por su tiempo y su paciencia. Entonces quedamos así para mañana.
+18 CONTESTA: Así quedamos, don Édgar. Que descanse usted plácidamente esta noche. Hasta luego.
+19 LLAMANTE: Igualmente para usted, señora Noemí. Muy buenas noches.",,,,
+R059,"0 CONTESTA: Buenas.
+1 LLAMANTE: Buenos días, estimado don Wilmer, le saluda Rolando Gamarra. Disculpe que le llame a esta hora, sé que tal vez recién ha despertado, eh, pero quería consultarle algo sobre la caminata del fin de semana.
+2 CONTESTA: Buenos días, señor Gamarra. Sí, mmm, recién me levanto, un poco cansado todavía, pero dígame, ¿en qué puedo ayudarle?
+3 LLAMANTE: A ver, la consulta es sencilla, eh, estábamos organizando los detalles para ir a las lomas y queríamos saber si usted cuenta con vehículo propio esta vez, digamos, para coordinar las plazas.
+4 CONTESTA: Comprendo perfectamente. Bueno, el carro de la familia, eh, está en el taller mecánico desde el martes pasado, así que esta vez no voy a poder llevarlo, lamentablemente.
+5 LLAMANTE: Ah, entiendo, no se preocupe, maestro. Entonces iremos viendo quién más tiene espacio, porque me parece que Alberto también iba a llevar su auto, ¿verdad?
+6 CONTESTA: Exacto, Alberto me comentó hace unos días que iba a pasar por mi casa temprano, así que supongo que él nos llevará a todos, bueno, a los que confirmemos.
+7 LLAMANTE: Excelente, entonces yo me comunico con Alberto más al rato para coordinar la hora exacta de salida y el punto de encuentro, para no estar corriendo a última hora.
+8 CONTESTA: Me parece muy bien, señor Gamarra. A ver si me avisa luego, porque yo igual tengo que preparar algunas cosas antes de salir, como agua y algo de fruta.
+9 LLAMANTE: Claro que sí, don Wilmer. Yo le envío un mensaje o le doy otra llamada más tarde, apenas hable con Alberto, para dejar todo bien cerrado.
+10 CONTESTA: Perfecto, quedamos así entonces. Muchas gracias por avisar con tiempo, que tenga una buena mañana.
+11 LLAMANTE: Igualmente para usted, descansa un rato más y nos vemos el sábado sin falta. Hasta luego.
+12 CONTESTA: Hasta luego, cuídese.",,,,
+R060,"0 CONTESTA: ¿Aló?
+1 LLAMANTE: Hola, Andrés, soy tu tía Carmen. ¿Cómo estás por ahí en tu trabajo?
+2 CONTESTA: Hola, tía. Estoy un poco ocupado ahora, hablando bajito porque hay mucho que hacer.
+3 LLAMANTE: Ah, entiendo, querido. Te llamaba porque necesito comentarte algo rápido sobre tu sobrino que tuvo un problemita en la calle.
+4 CONTESTA: ¿Qué pasó, tía? ¿Está todo bien con él?
+5 LLAMANTE: Sí, digamos que está demorado en la comisaría y necesitamos juntar ochocientos soles para la fianza urgente hoy mismo antes de las seis.
+6 CONTESTA: Un momento, ¿ochocientos soles para qué? Mejor llamo a sus padres para ver qué pasa —
+7 LLAMANTE: No, no llames a nadie todavía, por favor, hazlo rápido a este número de depósito nueve cero cero cero ocho cero siete cero cuatro.
+8 CONTESTA: Ya, chau.",,,,
+R061,"0 CONTESTA: ¿Sí, aló?
+1 LLAMANTE: Hola, Patricia, qué tal, te llamo de la Comisaría de San Sebastián del Valle, ¿cómo estás pasando el día?
+2 CONTESTA: Hola, bien, un poco ocupada con los chicos aquí en la casa, ¿qué pasa?
+3 LLAMANTE: Ah, entiendo, bueno, te llamo porque tenemos aquí un registro pendiente sobre un vehículo a tu nombre, mmm, una papeleta.
+4 CONTESTA: ¿Una papeleta? Pero si yo casi no uso el carro, ¿de qué fecha es eso?
+5 LLAMANTE: Es de la semana pasada, y mira, tienes que regularizarlo hoy mismo antes de las seis de la tarde o van a ordenar el internamiento al depósito.
+6 CONTESTA: ¡Dios mío! Pero cómo va a ser eso, y cuánto tengo que pagar o qué se hace en estos casos?
+7 LLAMANTE: El monto es de ochenta soles, y para verificar bien tus datos en el sistema necesito que me dictes tu número de DNI, a ver.
+8 CONTESTA: Es cero cero cero cero cuatro cero seis ocho, pero espérate un segundo que mi hijo me está hablando desde la puerta, oye, un momento...
+9 LLAMANTE: Sí, apúrate por favor porque el sistema se cierra y recuerda que esto no lo debes comentar con nadie todavía para que no se —
+10 CONTESTA: Ya, chau.",,,,
+R062,"0 CONTESTA: ¿Con quién hablo?
+1 LLAMANTE: Hola, buenas tardes, me comunico con el señor Deyvis Paredes de parte de Bazar El Mirador.
+2 CONTESTA: Ah, sí, soy yo, dígame, ¿de qué se trata?
+3 LLAMANTE: Mire usted, le llamo porque usted participó hace unos días en nuestra encuesta presencial y ha salido ganador de una tarjeta de regalo por ochocientos soles.
+4 CONTESTA: ¿En serio? No me acordaba de esa encuesta la verdad, ¿y cómo es eso?
+5 LLAMANTE: Así es pe, es un premio totalmente garantizado por nuestra tienda para nuestros clientes destacados, una devolución rápida y segura.
+6 CONTESTA: Qué bueno, pero no sé, tendré que pasar por el local a recogerlo supongo.
+7 LLAMANTE: No es necesario que venga porque el envío es a domicilio, pero para coordinar el despacho hoy mismo antes de las seis de la tarde necesitamos validar unos datos mínimos.
+8 CONTESTA: Ah, entiendo, ¿y qué datos necesitan exactamente?
+9 LLAMANTE: Es muy sencillo, solo debe ingresar a nuestra web oficial en example punto com barra e b u v cuatro y y registrar la tarjeta donde haremos el depósito del premio.
+10 CONTESTA: Un momento, ¿tengo que poner los datos de mi tarjeta en un enlace? Me suena un poco raro eso.
+11 LLAMANTE: No se preocupe que es totalmente seguro y confidencial, no le decimos que lo comente con nadie ni que llame a otra oficina para evitar que pierda su turno.
+12 CONTESTA: Es que no me gusta mucho meter esos datos así por internet, prefiero pensarlo bien.
+13 LLAMANTE: Le sugiero que no lo piense tanto porque el beneficio expira hoy mismo y hay mucha gente esperando quedarse con este premio que ya es suyo.
+14 CONTESTA: Ya, pero igual tengo mis dudas, ¿no hay otra forma de hacerlo directamente por teléfono o algo?
+15 LLAMANTE: Por teléfono no se puede procesar este tipo de recompensas, tiene que hacer clic en el enlace que le di para verificar que usted es el titular de la cuenta.
+16 CONTESTA: Déjame ver si encuentro mi celular donde tengo el internet, porque ahora estoy ocupado haciendo unas cosas en la casa.
+17 LLAMANTE: Apure un poco por favor porque el sistema se cierra en pocos minutos y si se cuelga la línea perderá los ochocientos soles de la tarjeta de regalo.
+18 CONTESTA: Mmm, ya, a ver, abro el navegador pero me da desconfianza poner mis números personales así.
+19 LLAMANTE: No desconfíe, le repito que soy Andrés Rojas de Bazar El Mirador y esta es una promoción exclusiva, así que abra el enlace y escriba su número de tarjeta.
+20 CONTESTA: Bueno, no sé si mejor me acerco mañana temprano a la tienda mejor dicho a preguntar.
+21 LLAMANTE: Si corta la llamada o se va a la tienda ya no va a encontrar el registro habilitado, hágalo ahora mismo desde su pantalla por favor.
+22 CONTESTA: Es que me complica un poco la vida esto, mejor llámeme más tarde, voy a ver si lo reviso con calma.
+23 LLAMANTE: No podemos devolver la llamada para esto, el proceso es en línea y continuo, así que ingrese a example punto com barra e b u v cuatro y.
+24 CONTESTA: Voy intentando pero la página carga lento y no me convence del todo la verdad.
+25 LLAMANTE: Siga intentando y ponga los datos de su tarjeta con la fecha de vencimiento y el código de seguridad para que el envío quede pagado hoy mismo.
+26 CONTESTA: ¿Cómo que para que el envío quede pagado? Dijeron que el premio era gratis.
+27 LLAMANTE: El premio es gratis, pero el costo de courier es mínimo y se cubre momentáneamente con su tarjeta, luego se le hace la devolución junto con los ochocientos soles.
+28 CONTESTA: Ahí sí que me suena extraño, creo que mejor lo dejamos ahí disculpe.",,,,
+R063,"0 CONTESTA: ¿Diga?
+1 LLAMANTE: Hola, buenos días, te llamo de Conectel Andina para verificar un detalle de tu línea.
+2 CONTESTA: Hola, disculpa, hay mucha bulla aquí en la calle, ¿de qué trata?
+3 LLAMANTE: Entiendo, solamente necesito que me confirmes si tú solicitaste el servicio de roaming internacional que vence hoy mismo.
+4 CONTESTA: A ver, mmm, sí, creo que lo marqué por equivocación en la app ayer.
+5 LLAMANTE: Ya, perfecto, entonces te comento que la tarifa diaria es de cuarenta y cinco soles, ¿deseas mantenerlo activo o lo cancelamos?
+6 CONTESTA: Mejor cancélalo ahorita por favor para que no me cobren nada.
+7 LLAMANTE: Conforme, queda anulado de inmediato, muchas gracias por atender.",,,,
+R064,"0 CONTESTA: ¿Hola?
+1 LLAMANTE: Hola Jimena, soy Carlos. Oye, te llamaba porque quería pedirte un gran favor para hoy en la tarde.
+2 CONTESTA: Hola Carlos, dime, justo estoy acá esperando que pase el microbús porque hace un frío horrible hoy.
+3 LLAMANTE: Sí, el clima está bien raro. Bueno, lo que pasa es que necesito ver si puedes acompañar a mi mamá al hospital central para su control de rutina.
+4 CONTESTA: Ah, claro, no hay problema, yo puedo ir con ella sin falta. ¿A qué hora sería más o menos?
+5 LLAMANTE: A ver, la cita es a las tres de la tarde, así que tendrías que estar allá un poco antes, digamos a las dos y media.
+6 CONTESTA: Ya, perfecto. ¿Le tengo que llevar algún documento o algo de eso?
+7 LLAMANTE: No, nada de eso, mmm, solamente su DNI y su tarjeta del seguro que ya tiene en su cartera.
+8 CONTESTA: Entendido. ¿Y la vas a alcanzar tú también más tarde?
+9 LLAMANTE: Sí, yo voy a llegar directo desde la oficina apenas pueda salir, pero quería asegurarme de que ella no vaya sola en el micro.
+10 CONTESTA: Tranquilo, yo me encargo de encontrarnos en la entrada del área de admisión.
+11 LLAMANTE: Muchas gracias de verdad, te lo agradezco bastante.
+12 CONTESTA: No te preocupes, para eso estamos los familiares. Nos vemos allá entonces.
+13 LLAMANTE: Listo, un abrazo, chao.
+14 CONTESTA: Chao, cuídate.",,,,
+R065,"0 CONTESTA: Hola, ¿quién es?
+1 LLAMANTE: Hola Henry, soy Percy, te llamo para avisarte que el autobús se ha demorado bastante.
+2 CONTESTA: Hola tío, mmm, ¿cómo que se ha demorado? Si ya debías estar por llegar.
+3 LLAMANTE: Sí, lo sé, pero bueno, ha habido un problema mecánico en la carretera y estamos esperando.
+4 CONTESTA: Ah, carambas, ¿y más o menos a qué hora calculas que vas a estar por acá?
+5 LLAMANTE: A ver, calculo que estaré llegando después de la medianoche, para ser exactos a la una de la mañana.
+6 CONTESTA: Uf, tan tarde, eh, bueno, tendré que dejar la puerta sin seguro para que puedas entrar sin hacer mucha bulla.
+7 LLAMANTE: Claro, no te preocupes, entraremos despacio para no despertar a nadie en la casa.
+8 CONTESTA: Y dime, ¿vienes con mucho equipaje o solo tu maleta de mano?
+9 LLAMANTE: Vengo con la maleta grande y una caja que me encargó tu tía desde la otra ciudad.
+10 CONTESTA: Ya, está bien, te ayudare a cargar eso cuando llegues, no te hagas problema.
+11 LLAMANTE: Muchas gracias, sobrino, la verdad el viaje ha sido largo y agotador.
+12 CONTESTA: ¿Y ya cenaste algo o te compro un sándwich antes de que cierren las tiendas por aquí?
+13 LLAMANTE: Comí un poco antes de subir al bus, pero mmm, un cafecito caliente no me caería nada mal al llegar.
+14 CONTESTA: Hecho, te preparo un buen café apenas cruces la puerta, descansa mientras tanto.
+15 LLAMANTE: Listo, nos vemos en unas horas entonces, avísale a los demás para que no se preocupen.
+16 CONTESTA: Ya, yo les aviso ahora mismo para que estén tranquilos con tu retraso.",,,,
+R066,"0 CONTESTA: ¿Aló?
+1 LLAMANTE: Aló, buenas tardes, ¿hablo con Henry Vásquez?
+2 CONTESTA: Sí, hola, ¿quién es?
+3 LLAMANTE: Hola, Henry, soy Nilton Mamani, te llamo desde el extranjero, ¿cómo estás?
+4 CONTESTA: Ah, Nilton, hola, mmm, qué milagro, recién me despierto, estoy un poco cansado todavía.
+5 LLAMANTE: Disculpa si te despierto, pero quería comentarte algo rápido sobre los trámites de la visa que tenemos pendiente.
+6 CONTESTA: Dime, te escucho, aunque tengo el tiempo cruzado hoy día.
+7 LLAMANTE: Mira, necesito que me envíes una copia escaneada del documento de identidad para completar el expediente en la oficina consular.
+8 CONTESTA: Claro, entiendo, ¿pero por qué medio lo mandamos? ¿Sirve una foto tomada con el celular?
+9 LLAMANTE: De preferencia escaneado para que se vea claro, y si gustas hacemos una videollamada más tarde para revisarlo juntos y explicarte bien.
+10 CONTESTA: Mmm, ya, está bien, ¿y eso se puede hacer a través de alguna página web o algo así?
+11 LLAMANTE: Sí, puedes subirlo directamente en example punto com barra jota b ese zeta nueve b, ahí está el enlace seguro.
+12 CONTESTA: A ver, déjame anotar, aunque justo ahora mi internet está fallando un poco en la habitación.
+13 LLAMANTE: No te preocupes, puedes hacerlo con calma cuando tengas mejor señal, no hay tanta prisa tampoco.
+14 CONTESTA: Ya, voy a ver si mi computadora enciende bien porque está lenta últimamente.
+15 LLAMANTE: Perfecto, y si tienes alguna duda durante el proceso me avisas y te guío paso a paso con la videollamada.
+16 CONTESTA: Oye, una consulta, ¿me puedes dar tu número exacto por si acaso se corta la llamada?
+17 LLAMANTE: Sí, claro, anota, es nueve cero cero cero ocho dos siete cero siete.
+18 CONTESTA: A ver, nueve cero cero cero ocho dos siete cero siete, listo, ya lo tengo guardado.
+19 LLAMANTE: Excelente, Henry, te dejo para que te levantes con calma, me avisas cualquier cosa.
+20 CONTESTA: Ya, gracias Nilton, estoy ocupado ahora con unas cosas de la casa, te escribo luego, chao.
+21 LLAMANTE: Chao, cuídate mucho.",,,,
+R067,"0 LLAMANTE: Buenas, ¿hablo con Rosa?
+1 CONTESTA: Sí, ella misma es, mmm, un momentito, estoy aquí viendo la olla que hierve, ¿quién habla?
+2 LLAMANTE: Buenas tardes, señorita Rosa, le saluda Henry Ayala, de la oficina principal, digamos, de recursos humanos.
+3 CONTESTA: Ah, mire usted, dígame, ¿de qué se trata? Estoy ocupada lavando unos platos, pero escucho.
+4 LLAMANTE: Bueno, la llamo porque hemos estado revisando el registro de asistencia del mes y notamos varios ingresos tarde, mmm.
+5 CONTESTA: Caramba, pero si siempre aviso a mi jefe directo cuando el tráfico se pone pesado, no es mi culpa.
+6 LLAMANTE: Comprendo, pero las normas de la institución son claras y la reiterada tardanza podría derivar en una llamada de atención formal.
+7 CONTESTA: Un momentito, ¿cómo sé que usted es de verdad de la oficina? A ver, deme un número para devolverle la llamada —
+8 LLAMANTE: Claro que sí, señorita Rosa, puede llamar al nueve cero cero cero cinco nueve nueve cero cuatro y preguntar por mí.
+9 CONTESTA: Mmm, está bien, anotaré eso, pero dígame exactamente qué día debo ir para aclarar este tema de las tardanzas.
+10 LLAMANTE: Le sugiero venir este jueves a las diez de la mañana directamente a la oficina para revisar su récord de marcación.
+11 CONTESTA: Ya, me parece correcto, iré entonces con mis papeletas de permiso que guardo en mi cuaderno, señor Ayala.
+12 LLAMANTE: Perfecto, la esperamos por aquí para conversar tranquilos y solucionar este inconveniente laboral de la mejor manera posible.
+13 CONTESTA: De acuerdo, muchas gracias por avisar y no tomar medidas drásticas sin antes conversar en persona. Hasta luego.
+14 LLAMANTE: Gracias a usted por su tiempo, que tenga una buena tarde. Hasta luego.",,,,
+R068,"0 CONTESTA: ¿Aló?
+1 LLAMANTE: Buenos días, don Jorge. Le habla Rosa Ccori. ¿Cómo está usted?
+2 CONTESTA: Buenos días, señora Rosa. Todo bien por aquí, con un poco de frío por la mañana. Dígame, ¿en qué le puedo ayudar?
+3 LLAMANTE: Mmm, le llamo porque quería pedirle un favor grande, digamos, si usted podría hacerme una carrerita —
+4 CONTESTA: Ah, claro que sí, cuente con mi apoyo para lo que necesite.
+5 LLAMANTE: Muchas gracias. Es que necesito que me lleve al aeropuerto este viernes a las cuatro de la madrugada.
+6 CONTESTA: Entiendo perfectamente. A esa hora estaré pasando por su casa sin falta, no se preocupe.
+7 LLAMANTE: Muy amable, don Jorge. Quedamos así entonces, que tenga un excelente día.",,,,
+R069,"0 CONTESTA: Hola, ¿quién es?
+1 LLAMANTE: Hola, buenos días, hablo con la señora Lucía Cárdenas.
+2 CONTESTA: Sí, soy yo, dígame, estoy ocupada ahora con la cocina.
+3 LLAMANTE: Comprendo, señora Lucía, disculpe la molestia, le llamo de Recuperaciones Andinas Asociadas.
+4 CONTESTA: Ah, mmm, ¿de dónde dice? Es que tengo la olla en el fuego.
+5 LLAMANTE: De Recuperaciones Andinas Asociadas, mire, la llamo por un tema familiar de un tío suyo.
+6 CONTESTA: De mi tío, ¿cuál de todos? Si tengo varios por parte de mi mamá y de mi papá.
+7 LLAMANTE: Claro, eh, el señor que vive por la zona norte, que dejó un saldo pendiente de hace tiempo.
+8 CONTESTA: No sé, la verdad yo casi no veo esas cosas, cada quien ve sus deudas.
+9 LLAMANTE: Bueno, señora, la cosa es que como familiar directo usted ha quedado como responsable solidaria.
+10 CONTESTA: ¿Cómo responsable? Pero si yo ni sabía de eso, qué raro.
+11 LLAMANTE: Sí, y por eso le hablo, para evitarle problemas mayores y que le embarguen sus cosas en la casa.
+12 CONTESTA: ¡Ay, caramba!, ¿embargar? Pero si apenas tengo lo necesario para mis cosas.
+13 LLAMANTE: Por eso mismo, señora Lucía, hay que solucionar esto hoy mismo antes de las seis de la tarde.
+14 CONTESTA: Ay, no sé qué decir, ahora no tengo plata, estoy sola con mis hijos.
+15 LLAMANTE: Mire, el monto total es de cuarenta y cinco soles para regularizar el expediente de su familiar.
+16 CONTESTA: A ver, cuarenta y cinco soles dice... ¿Y eso cómo se pagaría o qué?
+17 LLAMANTE: Tiene que hacer un depósito inmediato a través de nuestro número autorizado para cancelar esa deuda hoy.
+18 CONTESTA: Mmm, es que no salgo mucho al centro, y con la comida en la candela...
+19 LLAMANTE: No se preocupe, puede hacerlo desde su celular con una transferencia rápida al nueve cero cero cero nueve siete uno uno dos.
+20 CONTESTA: A ver, anótame bien el número porque se me va a olvidar con el ruido de la sartén.
+21 LLAMANTE: Es el nueve cero cero cero nueve siete uno uno dos, apúntelo bien.
+22 CONTESTA: Ya, a ver, nueve cero cero cero... ¿y después qué más era?
+23 LLAMANTE: Nueve siete uno uno dos, y luego me manda una foto del voucher por la página web en example punto com barra cincuenta d uno dieciséis q.
+24 CONTESTA: Pucha, con la tecnología yo me confundo harto, mi hijo mayor es el que maneja esas cosas del internet.
+25 LLAMANTE: Hágalo usted misma, señora, porque si no el recargo va a subir el doble y le va a costar más caro.
+26 CONTESTA: Bueno, déjame terminar el almuerzo primero, luego veo si le hago caso o mejor lo llamo más tarde.
+27 LLAMANTE: No hay más tarde, señora Lucía, o lo hace ahora o el sistema pasa su caso al área legal.
+28 CONTESTA: Ay, Dios mío, qué presión, mejor espéreme un ratito que voy a apagar la cocina.
+29 LLAMANTE: Apure entonces, que estoy esperando en la línea para confirmar su pago.
+30 CONTESTA: Ya, ya, ahora vengo, no me cuelgue.",,,,
+R070,"0 LLAMANTE: Buenas, ¿hablo con señor Édgar Salazar?
+1 CONTESTA: Sí, con él hablo, un momento por favor que estoy lavando unos platos. ¿De qué se trata?
+2 LLAMANTE: Buenas tardes, señor Édgar. Le saluda Gladys Chávez de Tuyo Móvil. Le llamo porque tenemos un bono especial de quinientos soles para nuestros clientes destacados.
+3 CONTESTA: Ah, mmm, mire usted, la verdad no sé nada de bonos, yo solo pago mi recibo puntual cada fin de mes y nada más.
+4 LLAMANTE: Comprendo perfectamente, señor Édgar. Pero a ver, aprovechando que está en la línea, queríamos comentarle también que su suscripción de televisión ha fallado y necesita actualización urgente hoy antes de las seis de la tarde.
+5 CONTESTA: Disculpe, ¿suscripción de televisión? Si yo no tengo contratado ningún servicio de cable con ustedes, solamente uso mi teléfono móvil.
+6 LLAMANTE: Bueno, es parte del paquete integral que se le asignó. Para solucionar esto y no perder el beneficio del bono, solo debe ingresar a example.com barra g tres h ene ocho n y digitar los datos de su tarjeta de crédito.
+7 CONTESTA: Oiga, ¿cómo que los datos de mi tarjeta? Mire, mejor no insista con eso, estoy ocupado y no voy a entrar a ningún enlace raro, chau.",,,,
+R071,"0 CONTESTA: ¿Sí, dígame?
+1 LLAMANTE: Buenas tardes, don Henry, le saluda su prima Fiorella Ayala de Caja Municipal Horizonte.
+2 CONTESTA: Buenas tardes, primita Fiorella, qué gusto escucharla por aquí. Justo estaba viendo unas cosas del trabajo.
+3 LLAMANTE: Ah, entiendo perfectamente. Mmm, la llamaba porque quería consultarle algo sobre un trámite bancario.
+4 CONTESTA: Dígame no más, en qué le puedo ayudar o qué duda tiene usted.
+5 LLAMANTE: A ver, es que estoy orientando a un conocido que quiere mejorar su historial crediticio en el banco.
+6 CONTESTA: Mire usted, para eso siempre es bueno empezar pagando puntual las deudas pequeñas que uno tenga.
+7 LLAMANTE: Claro, eso mismo le comentaba, pero quería saber si usted recuerda cómo hizo cuando sacó su primer préstamo.
+8 CONTESTA: Uh, ya pasó tiempo de eso, pero recuerdo que me pidieron mis documentos y revisar que no esté en Infocorp.
+9 LLAMANTE: Sí, justamente ese es el detalle, que mi conocido tiene un pequeño reporte negativo de hace años.
+10 CONTESTA: Espere un momento, por favor, que están tocando la puerta de la calle... ya regresé.
+11 LLAMANTE: No se preocupe, don Henry, tómese su tiempo. ¿Ya pasó el cartero?
+12 CONTESTA: Sí, era una vecina que preguntaba por mi tío. Bueno, siguiendo con lo del crédito, ¿qué más le han dicho?
+13 LLAMANTE: Digamos que en la oficina le sugirieron consolidar todo con un préstamo personal pequeño.
+14 CONTESTA: Eso es una buena salida, siempre y cuando la tasa de interés no sea muy alta para su bolsillo.
+15 LLAMANTE: Exacto, por eso le preguntaba, porque a veces cobran comisiones de mantenimiento de sesenta soles mensuales.
+16 CONTESTA: Mmm, sesenta soles es un monto razonable, pero hay que revisar bien el contrato antes de firmar.
+17 LLAMANTE: Tiene toda la razón, mejor es leer cada cláusula con calma para no tener sorpresas después.
+18 CONTESTA: Así es, primita, y más ahora que los bancos se ponen estrictos con los requisitos de ingresos.
+19 LLAMANTE: Bueno, le agradezco mucho por estos consejos que me da, le van a servir bastante a mi conocido.
+20 CONTESTA: No hay de qué, para eso estamos los familiares, para darnos una mano cuando se puede.
+21 LLAMANTE: Pronto estaré por su casa para visitarlos y saludar a toda la familia por allá.
+22 CONTESTA: Aquí la esperamos con mucho gusto, preparemos un cafecito bien caliente para conversar.
+23 LLAMANTE: Muy amable, don Henry. Que tenga una excelente tarde en sus labores diarias.
+24 CONTESTA: Igualmente para usted, Fiorella, cuídese mucho y saludos por la oficina.",,,,
+R072,"0 LLAMANTE: Buenas, ¿hablo con señor Henry Rojas?
+1 CONTESTA: Sí, soy yo. ¿De qué empresa se comunica usted y cómo consiguió mi número?
+2 LLAMANTE: Buenas tardes, señor Henry. Le llama Rolando Ñahui de Servicios Generales Quilla. Le contacto porque usted postuló a nuestra oferta laboral para trabajar como niñero en el extranjero.
+3 CONTESTA: Mmm, recuerdo haber enviado mi currículum hace semanas, pero pensé que ya no buscaban a nadie. A ver, dígame los detalles del puesto, por favor.
+4 LLAMANTE: Claro que sí, señor. El salario mensual es excelente y cubrimos todos sus pasajes, pero para gestionar su contrato internacional necesitamos que me dicte su número de documento nacional de identidad.
+5 CONTESTA: No sé, señor Ñahui, me parece extraño que me pida eso de frente sin una entrevista formal antes. ¿Para qué exactamente necesita mi DNI ahora?
+6 LLAMANTE: Es un requisito indispensable de la gerencia para registrar su expediente en el sistema. Además, para asegurar su cupo exclusivo en el programa, debe realizar un depósito previo de doscientos soles a través de nuestra cuenta autorizada.
+7 CONTESTA: ¿Cómo dice? No le escucho bien porque la línea está fallando un poco. ¿Un depósito dice usted? ¿Por qué tendría que pagar para conseguir un empleo?
+8 LLAMANTE: Disculpe, le decía que ese monto cubre los trámites administrativos del visado y se le devolverá íntegro con su primer sueldo. Puede transferir al número nueve cero cero cero tres ocho seis siete uno.
+9 CONTESTA: Eso suena completamente irregular. Ninguna agencia seria cobra por tramitar un contrato de trabajo. Prefiero rechazar la oferta y retirarme del proceso, gracias.
+10 LLAMANTE: Espere, señor Henry, no pierda esta gran oportunidad dorada. Permítame comunicarle con mi supervisor inmediato para que le explique la legalidad del procedimiento.
+11 CONTESTA: No me pase con nadie, ya le dije que no voy a depositar nada de dinero ni pienso dar más datos personales. Buenas tardes.",,,,
+R073,"0 CONTESTA: ¿Sí, aló?
+1 LLAMANTE: Aló, Andrés, buenas tardes. Le llamo para conversar sobre lo que conversamos ayer en la mañana.
+2 CONTESTA: Buenas tardes, Patricia. Ah, sí, mmm, disculpe, es que recién me he despertado y un poco que estoy procesando las cosas, a ver... Dígame.
+3 LLAMANTE: No se preocupe, entiendo perfectamente. Le llamaba para ver si ya pudo revisar lo de la tarjeta en la aplicación de Banco Cumbre Nuevo.
+4 CONTESTA: Eh... mire, la verdad es que todavía no he entrado al aplicativo hoy, estuve ocupado con unas cosas en la casa y se me pasó por completo.
+5 LLAMANTE: Ah, ya veo. Lo que pasa es que hoy toca pagar la cuota mensual y quería recordarle para no olvidarnos y evitar cualquier inconveniente.
+6 CONTESTA: Sí, claro, tiene razón. A ver, déjame recordar... creo que la fecha límite era justamente hoy, ¿no es cierto?
+7 LLAMANTE: Exactamente, es hoy. Por eso le decía si puede hacerlo más tarde desde su celular con calma.
+8 CONTESTA: Mmm, sí, lo puedo hacer en la noche, terminando de almorzar bien o ya más tarde cuando esté más despejado. Pero dígame, ¿el monto sigue siendo el mismo de siempre?
+9 LLAMANTE: No, esta vez hay un pequeño consumo adicional del supermercado que hicimos el fin de semana pasado, ¿se acuerda?
+10 CONTESTA: A ver... mmm, sí, creo que sí me acuerdo, pero no tengo claro cuánto era exactamente ese monto extra.
+11 LLAMANTE: Era ochenta soles exactos por las compras que faltaban para la semana.
+12 CONTESTA: Ah, ya, ochenta soles. Bueno, entonces tendré que sumar eso al total de la cuota para hacer la transferencia hoy mismo.
+13 LLAMANTE: Sí, por favor. Y ya que va a entrar al aplicativo, ¿podría aprovechar para revisar si hay saldo suficiente en la cuenta principal?
+14 CONTESTA: Eh, supongo que sí hay, pero igual voy a verificar antes de hacer cualquier operación para no tener sorpresas desagradables.
+15 LLAMANTE: Me parece muy bien que sea prudente. Siempre es mejor revisar dos veces antes de confirmar cualquier pago.
+16 CONTESTA: Exacto. Oiga, y hablando de compras, ¿qué más anotó en la lista para esta semana? Porque yo ya me olvidé de la mitad de las cosas que faltaban.
+17 LLAMANTE: Bueno, anoté verduras frescas, un poco de pollo y las frutas que le gustan para los desayunos.
+18 CONTESTA: Ah, perfecto. Entonces pasando por la tienda de la esquina de regreso puedo comprar todo eso sin problema.
+19 LLAMANTE: Sí, por favor, compre lo necesario nada más para no acumular demasiadas cosas en la refrigeradora.
+20 CONTESTA: Ya, está bien. Entonces quedamos así: yo reviso el aplicativo en la noche, hago el pago de la tarjeta y luego paso por la tienda.
+21 LLAMANTE: Me parece muy bien, Andrés. Cualquier cosa me avisa por mensaje antes de realizar la operación.
+22 CONTESTA: Listo, Patricia. Muchas gracias por la llamada y por hacerme recordar el pago.
+23 LLAMANTE: De nada, cuídese mucho. Hasta luego.
+24 CONTESTA: Hasta luego, chao.",,,,
+R074,"0 LLAMANTE: Hola, ¿Fiorella? Soy Julio.
+1 CONTESTA: Hola Julio, disculpa la demora, estaba ocupada con unas cosas de la casa. ¿Qué tal?
+2 LLAMANTE: Hola Fiorella, todo bien por aquí. Oye, te llamaba para consultarte algo sobre inversiones, ya que tú trabajas en eso.
+3 CONTESTA: Ah, claro, dime, ¿en qué te puedo ayudar?
+4 LLAMANTE: Mira, estaba viendo opciones en Grupo Andino Futuro y quería saber cuál tipo de depósito a plazo fijo conviene más para seis meses.
+5 CONTESTA: A ver, para ese tiempo generalmente los intereses son fijos, pero depende de si quieres retirar los intereses cada mes o al final del plazo.
+6 LLAMANTE: Claro, yo prefiero recibir todo al final, pero quería estar seguro de si hay alguna comisión oculta o algo así.
+7 CONTESTA: No, normalmente no hay cobros por mantenimiento en esos depósitos a plazo fijo, al menos en la mayoría de entidades financieras de por aquí.
+8 LLAMANTE: Ah, perfecto, entonces creo que tomaré esa opción para guardar un dinero que tengo ahorrado.
+9 CONTESTA: Sí, es una buena alternativa para que tu dinero no pierda valor con el tiempo. ¿Te han dado algún folleto con las tasas?
+10 LLAMANTE: Sí, me enviaron un enlace con toda la información detallada para revisarlo con calma más tarde.
+11 CONTESTA: Excelente, revísalo bien y si tienes alguna duda me avisas después.
+12 LLAMANTE: Listo, muchas gracias por el dato, Fiorella. Hablamos luego.
+13 CONTESTA: De nada, Julio, cuídate mucho. Chao.",,,,
+R075,"0 CONTESTA: ¿Hola?
+1 LLAMANTE: Buenos días, le saluda Yesenia Quispe de Financiera Luz del Valle.
+2 CONTESTA: ¿Qué tal? Buenos días, señora. A ver, un momentito por favor que aquí los perros están ladrando un poco.
+3 LLAMANTE: No se preocupe, comprendo perfectamente. Disculpe la molestia, le llamo para saludarle y comentarle que usted cuenta con una línea preaprobada para un préstamo en efectivo.
+4 CONTESTA: Mmm, mire usted, qué interesante, aunque justo ahora estoy saliendo a hacer unas compras por el mercado central.
+5 LLAMANTE: Le entiendo, señora o caballero, pero esta promoción especial vence hoy mismo antes de las seis de la tarde, por eso es importante aprovecharla ahora.
+6 CONTESTA: Ah, caramba, con razón me llama entonces. ¿Y cuánto es lo que me prestan más o menos?
+7 LLAMANTE: Podemos otorgarle hasta trescientos soles directamente abonados a su tarjeta de crédito de manera rápida y sencilla.
+8 CONTESTA: Bueno, no es una gran cantidad, pero algo ayuda para los gastos de la casa, verdad.
+9 LLAMANTE: Así es, además el trámite es inmediato. Para realizar el depósito correspondiente a su cuenta, necesito que me indique los números de su tarjeta de crédito por favor.
+10 CONTESTA: A ver, déjeme buscar en mi cartera dónde dejé la tarjeta... creo que está aquí en este bolsillo.
+11 LLAMANTE: Tómese su tiempo, por favor. Cuando la tenga a la mano, dígame los dieciséis dígitos con calma para avanzar con el registro.
+12 CONTESTA: Ya la encontré. A ver, anote, es el cuatro cinco uno dos, el ocho nueve cero tres...
+13 LLAMANTE: Ajá, sigan los siguientes cuatro dígitos por favor.
+14 CONTESTA: Sí, a ver, es el uno dos tres cuatro y finalmente el cinco seis siete ocho.
+15 LLAMANTE: Perfecto, ahora indíqueme la fecha de caducidad y el código de seguridad que está al reverso para validar la operación.
+16 CONTESTA: Espere un segundito que por aquí pasa el camión recolector de basura y hace un poco de ruido. A ver, la fecha es cero cinco del veintiocho.
+17 LLAMANTE: Excelente, y el código de seguridad de tres dígitos por favor.
+18 CONTESTA: Mire, el número de atrás es el nueve cuatro dos.
+19 LLAMANTE: Muy bien, ya casi terminamos. Ahora le va a llegar un mensaje con un código de verificación a su celular.
+20 CONTESTA: A ver, justamente acabo de sentir que el teléfono vibró en el bolsillo, déjeme ver la pantalla.
+21 LLAMANTE: Léame los seis dígitos de ese mensaje apenas lo abra, para confirmar el desembolso del dinero.
+22 CONTESTA: Dice ocho tres nueve uno dos cuatro.
+23 LLAMANTE: Ya está, la operación ha sido procesada con éxito y el dinero se reflejará en su cuenta en los próximos minutos, quédese muy tranquila.
+24 CONTESTA: Muchísimas gracias por la ayuda y la gentileza, señorita Yesenia, que tenga buen día.
+25 LLAMANTE: Gracias a usted, hasta luego.",,,,
+R076,"0 LLAMANTE: Hola, ¿Julio? Soy Édgar.
+1 CONTESTA: Hola, Édgar. Qué sorpresa, justo estoy trabajando ahora, pero dime.
+2 LLAMANTE: Hola, Julio, te llamo porque mis cuentas están bloqueadas por un problema en el banco y necesito que me envíes cuarenta y soles para pagar el hotel.
+3 CONTESTA: ¿Cómo dices? ¿Cuarenta y soles? No entiendo bien, ¿qué hotel?
+4 LLAMANTE: Sí, escúchame bien, no le digas a nadie de esto, solo hazme una transferencia al número nueve cero cero cero seis uno seis tres dos.
+5 CONTESTA: Mmm, no sé, me parece raro, mejor lo veo más tarde con calma.",,,,
+R077,"0 CONTESTA: ¿Bueno?
+1 LLAMANTE: Buenas tardes, señora Elvira. Le llamo de Monedero Chaska por una devolución pendiente de ciento veinte soles que le hemos cargado por error en su cuenta.
+2 CONTESTA: Buenas tardes, mire usted, justamente me parecía raro ver ese monto descontado. ¿Y cómo hacemos para solucionarlo?
+3 LLAMANTE: No se preocupe, para hacerle el reajuste hoy mismo antes de las seis de la tarde, debe ingresar a nuestro enlace example punto com barra nueve cinco k nueve nueve t.
+4 CONTESTA: A ver, déjame apuntar eso con un lápiz que tengo por aquí. ¿Me repite la dirección por favor?
+5 LLAMANTE: Claro que sí, anote bien: example punto com barra nueve cinco k nueve nueve t —
+6 CONTESTA: Ya tengo la página abierta en el celular, ¿y ahora qué debo hacer exactamente?
+7 LLAMANTE: Bueno, en la pantalla le va a salir un formulario donde debe confirmar sus datos y hacer una pequeña transferencia de prueba para verificar.
+8 CONTESTA: Ah, ya veo, tengo que mandar un monto chico entonces para que me devuelvan todo lo demás.
+9 LLAMANTE: Exactamente, señora, hágalo rápido porque este beneficio vence hoy y así le devolvemos su dinero completo.
+10 CONTESTA: Muy bien, ahora mismo hago esa transferencia pequeña como me indica.",,,,
+R078,"0 CONTESTA: ¿Sí?
+1 LLAMANTE: Hola, mi amor, soy yo, Marleni.
+2 CONTESTA: Hola, Marleni, mi amor. Qué milagro que me llamas. Justo estoy por la calle y hay un poco de ruido de carros aquí.
+3 LLAMANTE: Sí, te llamo rapidito porque te extraño mucho, mi amor.
+4 CONTESTA: Yo también te extraño bastante, pero dime por qué nunca podemos hacer videollamada para vernos las caras.
+5 LLAMANTE: Ay, mi amor, ya sabes que mi cámara se malogró por completo y no tengo cómo arreglarla ahora.
+6 CONTESTA: Pero con lo que conversamos siempre me da pena no poder verte bien.
+7 LLAMANTE: Por eso justamente te llamo, mi amor, necesito que me ayudes con algo urgente para comprar una nueva cámara.
+8 CONTESTA: Ah, ya, dime cuánto necesitas para ver si te puedo mandar.
+9 LLAMANTE: Necesito que me mandes mil quinientos soles para la cámara nueva, pe.
+10 CONTESTA: Uy, mil quinientos soles es un poco fuerte, pero si es para vernos...
+11 LLAMANTE: Claro, mi amor, hazme la transferencia a mi número nuevo que es el nueve cero cero cero cuatro nueve cero dos siete.
+12 CONTESTA: A ver, anoto, nueve cero cero cero cuatro nueve cero dos siete, ¿verdad?
+13 LLAMANTE: Exacto, mi amor, mándalo nomás rapidito antes de que cierre el agente.
+14 CONTESTA: Ya, ahora busco un agente por acá cerca para hacer el depósito.
+15 LLAMANTE: Y no le cuentes a nadie de esto, mi amor, que es entre nosotros dos nada más.
+16 CONTESTA: No te preocupes, no le diré nada a nadie, todo queda entre nosotros.
+17 LLAMANTE: Muy bien, mi amor, apenas hagas el depósito me avisas con la constancia.
+18 CONTESTA: Sí, apenas salga del agente te llamo para avisarte que ya está hecho.
+19 LLAMANTE: Ya, te dejo entonces, apúrate para vernos pronto por video.
+20 CONTESTA: Ya, mi amor, un beso, ahora voy al agente.",,,,
+R079,"0 LLAMANTE: Buenas, ¿hablo con Jimena?
+1 CONTESTA: Sí, ella habla, ¿quién es?
+2 LLAMANTE: Hola Jimena, le llamo de Tiendas Sol Naciente, le comento que usted ha salido ganadora del sorteo mensual de un teléfono inteligente.
+3 CONTESTA: Ay, mire usted, justo estoy caminando por la calle y hay un poco de ruido de autos, ¿de verdad gané algo? Pero si yo no compré nada este mes.
+4 LLAMANTE: No se preocupe por eso, el sorteo fue general para todos nuestros clientes registrados, pero para proceder con el envío a su domicilio, solo debe cubrir el pago del courier y los impuestos por trescientos soles.
+5 CONTESTA: Ah, entiendo, y ¿cómo se hace ese pago, tengo que ir a alguna agencia o se puede por teléfono?
+6 LLAMANTE: Lo hacemos directo por aquí de forma rápida, a ver, dicteme los números de su tarjeta de crédito o débito para realizar el cargo correspondiente.
+7 CONTESTA: Bueno, a ver, espere que busque en mi cartera, ya, la tarjeta es la cuatro cinco uno dos...",,,,
+R080,"0 CONTESTA: ¿Sí, dígame?
+1 LLAMANTE: Hola Carlos, soy Marleni. Oye, te llamo para avisarte que mañana en el partido de fútbol te vamos a ganar por goleada, prepárate bien pe.
+2 CONTESTA: Hola Marleni, habla despacio por favor que estoy trabajando. Mmm, no te creas tanto, mi equipo está jugando mejor este mes.
+3 LLAMANTE: Ya veremos en la cancha, ¿a ver si me apuestas algo? Digamos, unos trescientos cincuenta soles para ponerle más emoción.
+4 CONTESTA: Uy, eso es mucho dinero —pero bueno, acepto la apuesta porque confíame en mis muchachos.
+5 LLAMANTE: Listo entonces, queda dicha la palabra, mañana nos vemos en la losa deportiva.
+6 CONTESTA: Ya, nos vemos allá, chau.",,,,
+R081,"0 CONTESTA: ¿Diga?
+1 LLAMANTE: Buenos días, le hablo de Conectel Andina con el señor Édgar Ccori por favor.
+2 CONTESTA: Sí, con él habla. Buenos días, ¿de qué empresa me dice que llama?
+3 LLAMANTE: Le llamo de Conectel Andina, eh, por el reporte que ingresó sobre la velocidad de su internet en el domicilio.
+4 CONTESTA: Ah, sí, claro, el reclamo lo puse ayer porque estaba fallando mucho la conexión, mmm, ¿ustedes son los técnicos?
+5 LLAMANTE: Exacto, soy Édgar Rojas del área de soporte técnico. Queremos coordinar la visita para revisar el router en su casa hoy.
+6 CONTESTA: Comprendo, pero es que me sorprende un poco porque normalmente avisan con más días de anticipación, a ver, ¿por qué es tan rápido?
+7 LLAMANTE: Bueno, tenemos una cuadrilla en su zona justo ahora y nos asignaron su caso para solucionarlo esta misma mañana, digamos antes del mediodía.
+8 CONTESTA: Mmm, ya veo, pero en este momento no sé si haya un adulto responsable porque yo estoy saliendo y —
+9 LLAMANTE: Justamente por eso le llamo, necesitamos que una persona mayor de edad permanezca en la vivienda para dar el acceso al técnico.
+10 CONTESTA: Entiendo, eh, ¿y hay algún costo por esta visita domiciliaria de revisión?
+11 LLAMANTE: No, la visita por mantenimiento correctivo no tiene ningún cobro adicional, es parte de su contrato mensual.
+12 CONTESTA: Menos mal, porque uno nunca sabe con tantos cobros raros que aparecen en los recibos, a ver, ¿me puede dar algún número para verificar que esto es real?
+13 LLAMANTE: Claro que sí, puede llamar al nueve cero cero cero tres seis seis dos ocho para confirmar la orden con nuestra central.
+14 CONTESTA: A ver, déjeme anotar el número por favor, ¿nueve qué me dijo?
+15 LLAMANTE: Es el nueve cero cero cero tres seis seis dos ocho, ahí le confirman mi nombre y el código de la visita.
+16 CONTESTA: Ya, voy a marcar de inmediato desde mi celular para estar completamente seguro de que no es ninguna broma.
+17 LLAMANTE: Me parece muy bien, hágale la consulta a la operadora de la central y me avisa cuando termine.
+18 CONTESTA: Hola, ya llamé y me contestaron de la central indicando que sí hay un reporte a mi nombre, así que disculpe la desconfianza.
+19 LLAMANTE: No se preocupe, es completamente normal que usted quiera verificar por su seguridad y la de su hogar.
+20 CONTESTA: Entonces, ¿a qué hora exacta estaría llegando el técnico?
+21 LLAMANTE: El especialista llegará entre las once y media y el mediodía, por lo que le pedimos que el router esté accesible, por favor.
+22 CONTESTA: Ya, el equipo está en la sala principal, así que no hay ningún problema para que lo revisen con tranquilidad.
+23 LLAMANTE: Excelente, entonces dejamos la visita agendada para ese horario, muchas gracias por su tiempo y cooperación.
+24 CONTESTA: De nada, gracias a usted por la llamada, estaré esperando al técnico entonces.
+25 LLAMANTE: Que tenga un buen día, hasta luego.
+26 CONTESTA: Igualmente, hasta luego.",,,,
+R082,"0 LLAMANTE: Buenas, ¿hablo con señor Deyvis Quispe?
+1 CONTESTA: Sí, con él hablo. Disculpe, hay un poco de bulla porque estoy caminando por la calle, ¿de qué empresa me llama?
+2 LLAMANTE: No se preocupe, señor Deyvis. Le llamo de Financiera Luz del Valle. Mi nombre es Luis Gamarra.
+3 CONTESTA: Ah, ya, entiendo. ¿Y a qué se debe su llamada exactamente? Porque hoy en día uno desconfía de cualquier cosa.
+4 LLAMANTE: Comprendo perfectamente su postura, señor Quispe. Le llamo porque usted califica para un crédito preaprobado sujeto a evaluación.
+5 CONTESTA: ¿Y de cuánto estamos hablando? ¿Me van a pedir que deposite algo por adelantado o una cuota de inscripción?
+6 LLAMANTE: De ninguna manera, señor. Nosotros jamás pedimos pagos adelantados ni transferencias previas. El monto evaluado es de mil doscientos soles, pero todo debe verse en ventanilla.
+7 CONTESTA: Mmm, está bien. ¿Cómo puedo verificar que esto es cierto y no es un engaño para sacarme información?
+8 LLAMANTE: Usted puede acercarse a cualquier agencia nuestra con su documento de identidad. Si desea, le puedo dictar mi número para que valide con el banco.
+9 CONTESTA: A ver, dícteme su número de teléfono para estar más seguro y poder llamarle después si me desocupe.
+10 LLAMANTE: Claro que sí, anote por favor: nueve cero cero cero uno cinco tres dos cinco. Pregunta por Luis Gamarra.
+11 CONTESTA: Ya lo anoté. Voy a revisar mis tiempos y quizás me dé una vuelta por la oficina esta semana. Gracias por la información.
+12 LLAMANTE: A usted por su tiempo, señor Deyvis. Que tenga un buen día y lo esperamos cuando guste por la agencia.",,,,
+R083,"0 CONTESTA: ¿Diga?
+1 LLAMANTE: Buenos dias, me comunico con el señor Carlos Chávez por favor.
+2 CONTESTA: Sí, el mismo habla, pero estoy trabajando y hablo en voz baja. ¿De dónde es?
+3 LLAMANTE: Le llamo de Inti Móvil respecto a la solicitud de reposición de chip que registró en el sistema.
+4 CONTESTA: A ver, mmm, sí recuerdo haber hecho algo así hace unos días, pero pensé que demoraría mas.
+5 LLAMANTE: El trámite ya fue aprobado y tenemos una cita programada para hoy en nuestra tienda principal.
+6 CONTESTA: Espere un momento, ¿hoy día? No recuerdo que me hayan dado la fecha exacta por la web.
+7 LLAMANTE: Comprendo su duda, por eso le llamo para confirmar si puede acercarse hoy por la tarde.
+8 CONTESTA: Digamos que se me complica un poco salir del trabajo a estas horas de la tarde.
+9 LLAMANTE: No se preocupe, la cita es hasta las ocho de la noche en horario corrido, señor Chávez.
+10 CONTESTA: Bueno, a esa hora quizas pueda pasar, pero dígame, ¿hay que pagar algo por el nuevo chip?
+11 LLAMANTE: Sí, el costo por reposición por motivo de actualización es de ciento veinte soles.
+12 CONTESTA: Mmm, ciento veinte soles me parece un monto algo elevado para un simple cambio de tarjeta.
+13 LLAMANTE: Esa tarifa corresponde al modelo de chip con soporte de tecnologia actual y los respaldos de seguridad.
+14 CONTESTA: Entiendo, pero antes de ir quisiera saber si puedo verificar esto en alguna parte.
+15 LLAMANTE: Claro que sí, puede revisar los detalles generales en nuestra página web oficial en la sección de tarifas.
+16 CONTESTA: A ver, prefiero revisar eso con calma antes de confirmar nada para hoy.
+17 LLAMANTE: Está en todo su derecho. Si prefiere, también puede acercarse directamente a la tienda para que le informen allí.
+18 CONTESTA: Dígame, ¿cuál es el número de la tienda para llamar yo mismo después?
+19 LLAMANTE: Puede comunicarse a nuestra central o al número de atención que figura en nuestros canales oficiales.
+20 CONTESTA: Mmm, prefiero que me dé el número directo si lo tiene a la mano.
+21 LLAMANTE: Mi número de contacto directo como asesora es el nueve cero cero cero cuatro seis dos seis tres.
+22 CONTESTA: A ver, déjeme anotar, nueve cero cero cero cuatro seis dos seis tres, ¿correcto?
+23 LLAMANTE: Exacto, ese es mi número personal asignado para el seguimiento de su caso.
+24 CONTESTA: Muy bien, entonces yo le llamo más tarde si decido ir hoy día.
+25 LLAMANTE: Me parece bien, señor Chávez. Quedo a la espera de su llamada entonces.
+26 CONTESTA: Ya, muchas gracias por la información, hasta luego.
+27 LLAMANTE: Gracias a usted, que tenga buen dia, hasta luego.",,,,
+R084,"0 CONTESTA: Buenas.
+1 LLAMANTE: Aló, con Patricia Salazar, por favor.
+2 CONTESTA: Sí, ella habla. ¿Quién es?
+3 LLAMANTE: Buenas tardes, señorita Patricia, le llamo de la asociación central de comerciantes.
+4 CONTESTA: Ah, ya. ¿Qué pasa con la asociación?
+5 LLAMANTE: Mire, le hablo porque hay un tema pendiente con su puesto de venta en la feria.
+6 CONTESTA: Pero si yo pago mis cosas al día, no entiendo qué puede haber.
+7 LLAMANTE: Disculpe, no le escucho bien, la línea está fallando un poco.
+8 CONTESTA: Le decía que yo no tengo ninguna deuda con el mercado, todo está pagado.
+9 LLAMANTE: Eso cree usted, pero hay una nueva cuota obligatoria de cinco mil soles que debe abonar hoy mismo.
+10 CONTESTA: ¡Cinco mil soles! ¿De dónde voy a sacar esa plata? Es muchísimo.
+11 LLAMANTE: Ese es su problema, señorita, si no deposita esa cantidad a nuestro número, vamos a tener que prender fuego a su puesto.
+12 CONTESTA: No me diga eso, por favor, o sea, ¿es una broma o qué?
+13 LLAMANTE: Aquí nadie está jugando, pague rápido o se queda sin negocio.
+14 CONTESTA: Dios mío, no sé qué hacer, déjame ver con calma, espere un momento.
+15 LLAMANTE: No hay tiempo para esperar, anote el número nueve cero cero cero cuatro tres uno cuatro seis para hacer el depósito ahora mismo.
+16 CONTESTA: Voy a buscar papel para anotar bien los números.
+17 LLAMANTE: Apure, que la medianoche es el plazo y luego no hay marcha atrás.
+18 CONTESTA: Ya tengo el papel, a ver, dictame de nuevo por favor.
+19 LLAMANTE: Nueve cero cero cero cuatro tres uno cuatro seis, y me manda la foto del voucher al instante.
+20 CONTESTA: Ya, voy a consultar con mi esposo si tenemos esa cantidad en la cuenta.
+21 LLAMANTE: No consulte con nadie, señorita, porque si avisa a otra persona las consecuencias serán peores para su local.
+22 CONTESTA: Me asusta lo que me dice, pero déjeme averiguar si el banco está abierto todavía.
+23 LLAMANTE: No es por banco, es transferencia directa a nuestro agente autorizado.
+24 CONTESTA: Bueno, voy a ver cómo consigo, espéreme un rato.",,,,
+R085,"0 LLAMANTE: Buenas, ¿hablo con señora Yesenia Condori?
+1 CONTESTA: Sí, buenos días, ¿con quién tengo el gusto?
+2 LLAMANTE: Hola, tía, soy Nilton Salazar. Le llamo desde Billetera Tinkuy para consultarle algo, eh, sobre un envío.
+3 CONTESTA: Ah, hola, sobrino, buenos días. Estoy un poco cansada porque recién me despierto, dígame usted.
+4 LLAMANTE: Le mandé trescientos cincuenta soles por su cumpleaños, a ver si —
+5 CONTESTA: A ver, déjame ver el celular, hijo, mmm, sí, ya llegó el dinero a mi cuenta, muchas gracias.
+6 LLAMANTE: Qué bueno, tía, me alegra mucho. Que tenga un buen día, hasta luego.",,,,
+R086,"0 LLAMANTE: Hola, ¿Rolando? Soy Carlos.
+1 CONTESTA: Sí, soy yo, dígame rápido que estoy saliendo a la calle, ¿quién llama?
+2 LLAMANTE: Hola, Rolando, te llamo de Recuperaciones Andinas Asociadas, soy Carlos Paredes, ¿cómo estás?
+3 CONTESTA: Ah, mmm, estoy apurado, tengo que irme a hacer unos trámites personales, ¿de qué trata la llamada?
+4 LLAMANTE: Es sobre tu historial en el sistema, necesito confirmar unos datos rápidos para ver tu caso pendiente, ¿estás en Lima?
+5 CONTESTA: Sí, vivo por San Borja, pero te digo que ando con el tiempo bien ajustado hoy.
+6 LLAMANTE: Entiendo, tranquilo que no te quito mucho tiempo, solo dime tu documento de identidad para buscar el expediente.
+7 CONTESTA: Ya, a ver, mi documento es cero cero cero cero dos cero cinco nueve.
+8 LLAMANTE: Perfecto, acá me sale que tienes un reporte negativo y van a embargar tus cuentas si no lo solucionas hoy.
+9 CONTESTA: ¿Qué cosa? ¿Embargar mis cuentas? Pero si yo siempre pago todo a tiempo pe.
+10 LLAMANTE: Sí, figura así en el sistema de la central de deudas, y la orden ya está firmada para ejecutarse en unas horas.
+11 CONTESTA: Carambas, y eso que nunca me atraso, ¿y ahora qué puedo hacer para evitar ese problema?
+12 LLAMANTE: Yo te puedo ayudar a limpiar el registro ahora mismo desde aquí, pero tienes que hacer un pago único para borrar la alerta.
+13 CONTESTA: ¿Cuánto tengo que pagar dices? Porque no tengo mucho efectivo en la billetera en este instante.
+14 LLAMANTE: El monto exacto para levantar la medida es de mil doscientos soles, y se hace con tarjeta de crédito o débito.
+15 CONTESTA: Mil doscientos soles es un dineral para mí, ¿no se puede hacer en partes o hablarlo en una oficina?
+16 LLAMANTE: No hay opción de partes porque el bloqueo entra en vigencia en una hora, y si vas a una agencia ya no vas a alcanzar.
+17 CONTESTA: Pucha, qué molesto, y yo que tenía que salir urgente a ver unas cosas de la familia.
+18 LLAMANTE: Por eso te digo que lo hagamos por teléfono rápido para que te libres de esto y puedas salir tranquilo a tus cosas.
+19 CONTESTA: Ya, bueno, ¿a dónde tengo que hacer el depósito o cómo es la jugada con la tarjeta?
+20 LLAMANTE: Dictame los números de tu tarjeta y la fecha de vencimiento para procesar el pago desde nuestro sistema central.
+21 CONTESTA: A ver, déjame buscar mi billetera en el saco, un momento, está un poco difícil de sacar...",,,,
+R087,"0 CONTESTA: Hola, ¿quién es?
+1 LLAMANTE: Buenos días, le llamo de Hablanet Perú Móvil, eh, para explicarle cómo reconectar su servicio de internet en casa, ¿tiene un momento?
+2 CONTESTA: Buenos días, sí, disculpe la bulla, estoy cerca de la calle principal, a ver, dígame por favor.
+3 LLAMANTE: Mire, es sencillo, solo debe apagar el aparato principal por diez segundos y luego volver a encenderlo.
+4 CONTESTA: Ah, entiendo, ¿y eso es todo lo que debo hacer para que regrese la señal?
+5 LLAMANTE: Sí, con eso debería restablecerse —pero si persiste el problema,
+6 CONTESTA: Dígame, ¿cuál sería el siguiente paso?
+7 LLAMANTE: Me avisa y revisamos juntos.",,,,
+R088,"0 CONTESTA: ¿Con quién hablo?
+1 LLAMANTE: Hola, hija, soy mamá. Te llamo para avisarte una cosa sobre el carro.
+2 CONTESTA: Hola, mami. Dime, ¿qué pasó con el auto?
+3 LLAMANTE: Lo llevé al taller temprano y me dice el mecánico que —
+4 CONTESTA: ¿Que se ha demorado más?
+5 LLAMANTE: Sí, exactamente. Me comentó que recién va a estar listo hasta el miércoles, por un repuesto que falta.
+6 CONTESTA: Ah, ya veo. Bueno, no hay problema, de todas formas yo puedo ir en micro a la universidad estos días.
+7 LLAMANTE: Sí, hija, menos mal que las clases no están tan lejos. Pero quería avisarte para que no te sorprendas mañana por la mañana.
+8 CONTESTA: Gracias por avisarme, mami. ¿Te ayudo en algo cuando llegue a la casa?
+9 LLAMANTE: No te preocupes, hija, todo está bajo control por acá. Solo ven con cuidado.
+10 CONTESTA: Listo, nos vemos en un ratito entonces.
+11 LLAMANTE: Ya, mi amor, un beso.",,,,
+R089,"0 CONTESTA: ¿Aló?
+1 LLAMANTE: Hola Patricia, soy Lucía, tu tía. Te llamo porque estoy aquí en Caja Municipal Horizonte y necesito que me hagas un favor.
+2 CONTESTA: Hola tía, dime, ¿qué pasó?
+3 LLAMANTE: A ver, mmm, lo que pasa es que vine a ver lo de un préstamo y me dieron unos papeles que no entiendo muy bien.
+4 CONTESTA: Ah, ya. ¿Quieres que los lea por ti?
+5 LLAMANTE: Sí, por favor. Mira, me piden pagar una comisión de ochenta soles al inicio, pero no sé si eso es normal.
+6 CONTESTA: Mmm, déjame pensar... no te escucho bien, la línea está fallando un poco.
+7 LLAMANTE: Te decía que si es normal esa comisión que cobran aquí en la oficina.
+8 CONTESTA: Ah, ya te entendí. Bueno, a veces los bancos cobran esas cosas por trámites, pero mejor revisa bien las letras pequeñas.
+9 LLAMANTE: Sí, eso estoy haciendo, pero mis lentes se quedaron en la casa y no veo casi nada.
+10 CONTESTA: Ya, te entiendo. Eh, ¿puedes tomarle una foto y enviármela?
+11 LLAMANTE: Claro que sí, ahora mismo te la mando por el chat.
+12 CONTESTA: Perfecto, tía. En cuanto me llegue la foto la reviso y te aviso qué dice exactamente.
+13 LLAMANTE: Muchas gracias, hija, te quedo muy agradecida.
+14 CONTESTA: De nada, tía, no te preocupes. Aquí estoy esperando la foto.",,,,
+R090,"0 CONTESTA: ¿Bueno?
+1 LLAMANTE: Buenos días, le llamo de Agroindustrias Valle Fértil, soy Rosa Cárdenas, ¿cómo está usted por favor?
+2 CONTESTA: Buenos días, señora Rosa, estoy muy bien, gracias a Dios. ¿En qué le puedo ayudar?
+3 LLAMANTE: Mmm, mire, le llamo para consultarle sobre su horario de la próxima semana, a ver si me confirma sus turnos.
+4 CONTESTA: Ah, sí, justamente estaba revisando eso con calma, digamos que prefiero el turno de la mañana.
+5 LLAMANTE: Entiendo perfectamente, y dígame —
+6 CONTESTA: Dígame usted, señora Rosa, le escucho con atención.
+7 LLAMANTE: Bueno, quería saber si puede cubrir el turno completo desde el lunes hasta el viernes.
+8 CONTESTA: Sí, claro que sí, puedo trabajar todos esos días en el horario habitual sin ningún inconveniente.
+9 LLAMANTE: Excelente, agradezco mucho su disposición y su puntualidad de siempre.
+10 CONTESTA: No hay de qué, es mi deber cumplir con la empresa y con mis labores.
+11 LLAMANTE: Entonces dejamos anotado eso para la programación oficial de la siguiente semana.
+12 CONTESTA: Perfecto, muchas gracias por avisarme con tiempo.
+13 LLAMANTE: Hasta luego, que tenga un excelente día.",,,,
+R091,"0 CONTESTA: ¿Sí, dígame?
+1 LLAMANTE: Hola, hijo, soy yo, Mario.
+2 CONTESTA: Hola, papá. ¿Qué tal? Te escucho un poco raro de voz.
+3 LLAMANTE: Sí, es que se me cayó el teléfono al agua y estoy llamando desde el celular de un amigo.
+4 CONTESTA: Ah, caramba, con razón. Qué mala suerte, papá.
+5 LLAMANTE: Sí. Oye, te llamo porque necesito hacer una compra urgente para el negocio y justo se me cerró la aplicación del banco.
+6 CONTESTA: Mmm, ¿y qué pasó? ¿No puedes entrar?
+7 LLAMANTE: No, me pide actualizar datos y no tengo tiempo de ir a la agencia porque estoy lejos. Mira, necesito que me hagas un favor rápido.
+8 CONTESTA: Dime, papá, ¿qué necesitas que haga?
+9 LLAMANTE: Eh, necesito que hagas una transferencia por mil quinientos soles antes de las seis de la tarde, porque si no pierdo el pedido.
+10 CONTESTA: ¿Mil quinientos soles? A ver, déjame revisar si tengo saldo en la cuenta.
+11 LLAMANTE: Apúrate un poco, hijo, porque la tienda cierra pronto y no quiero que otra persona se lleve la mercadería.
+12 CONTESTA: Ya, un segundo, estoy abriendo la aplicación en mi celular. ¿A qué número de cuenta lo mando?
+13 LLAMANTE: Anótalo bien, es al nueve cero cero cero cinco ocho nueve tres tres.
+14 CONTESTA: A ver, nueve cero cero cero cinco ocho nueve tres tres. ¿A nombre de quién sale?
+15 LLAMANTE: Sale a nombre de la empresa proveedora, pero hazlo rápido y no le digas a nadie de la familia todavía para evitar confusiones, ¿ya?
+16 CONTESTA: Ya, está bien, pero explícame bien cómo es eso de que no le diga a nadie.
+17 LLAMANTE: Es que después empiezan a preguntar y se arman problemas por gusto, hijo. Haz la transferencia y me avisas cuando termines.
+18 CONTESTA: Mmm, bueno, está bien. Estoy ingresando el monto ahora mismo. Oye, no te escucho bien, se corta un poco.
+19 LLAMANTE: Te decía que lo hagas de una vez porque el tiempo corre y necesito cerrar esto hoy.
+20 CONTESTA: Listo, ya puse el número y el monto. Ahora me pide un código que llegó por mensaje de texto.
+21 LLAMANTE: Ya, dictame ese código para avanzar rápido con la operación desde aquí.
+22 CONTESTA: A ver, el código es cuatro ocho dos nueve uno tres.",,,,
+R092,"0 CONTESTA: ¿Aló?
+1 LLAMANTE: Buenos días, le hablo de Inti Móvil para informarle sobre una actualización programada.
+2 CONTESTA: Buenos días, dígame, aunque hablo en voz baja porque estoy laborando en este momento.
+3 LLAMANTE: Comprendo perfectamente, señor Huamán, no le quitaré mucho tiempo con los detalles técnicos.
+4 CONTESTA: A ver, le escucho con atención, ¿de qué se trata la comunicación exactamente?
+5 LLAMANTE: Queremos notificarle que hoy por la noche realizaremos un mantenimiento en la red de su zona.
+6 CONTESTA: Mmm, entiendo, ¿eso significa que me quedaré sin señal o sin servicio de internet?
+7 LLAMANTE: Así es, habrá una interrupción temporal que comenzará a la medianoche y durará dos horas.
+8 CONTESTA: Bueno, a esa hora ya estaré descansando en mi domicilio, así que no me afectará tanto.
+9 LLAMANTE: Exacto, por eso mismo queríamos avisarle con anticipación para que tome las precauciones debidas.
+10 CONTESTA: Le agradezco el aviso, señor, la verdad pensé que era otro tipo de llamada por el tono.
+11 LLAMANTE: No se preocupe, es un procedimiento rutinario que hacemos cada cierto tiempo para mejorar la señal.
+12 CONTESTA: Está bien, ¿necesita que le confirme algún dato para registrar este aviso en su sistema?
+13 LLAMANTE: No es obligatorio, pero si desea puede brindarme su número de documento para el registro interno.
+14 CONTESTA: Claro, mi número de documento es cero cero cero cero dos siete siete uno.
+15 LLAMANTE: Muchas gracias, señor Huamán, los datos coinciden correctamente con el titular de la línea.
+16 CONTESTA: Perfecto, ¿habrá algún comunicado adicional que deba revisar en su página web?
+17 LLAMANTE: Puede revisar los detalles completos ingresando a example.com barra dos cero ge nueve tres eme.
+18 CONTESTA: Anotado, revisaré ese enlace más tarde desde mi computadora personal en casa.
+19 LLAMANTE: Le recuerdo que esta intervención no requiere ninguna acción de su parte ni pago alguno.
+20 CONTESTA: Menos mal, porque uno siempre duda cuando llaman de las empresas de telecomunicaciones.
+21 LLAMANTE: Tiene toda la razón en ser cauto, siempre es mejor verificar por los canales oficiales.
+22 CONTESTA: Así es, señor, por eso le agradezco la claridad y la paciencia durante la llamada.
+23 LLAMANTE: A usted por su tiempo y comprensión, que tenga una excelente jornada laboral.
+24 CONTESTA: Igualmente para usted, hasta luego, muy amable por la información brindada.
+25 LLAMANTE: Hasta luego, que tenga un buen día.",,,,
+R093,"0 CONTESTA: ¿Quién habla?
+1 LLAMANTE: Buenas tardes, señora Elvira. Le habla Julio Ccori del Estudio de Cobranzas Balanza Justa.
+2 CONTESTA: Buenas tardes, señor. A ver, dígame, ¿de qué se trata esto?
+3 LLAMANTE: Es sobre una citación judicial pendiente por la deuda de trescientos cincuenta soles que figura en el sistema.
+4 CONTESTA: Mmm, ¿una citación? Pero si yo ya pagué eso hace tiempo, joven, no entiendo por qué —
+5 LLAMANTE: Entiendo su duda, señora Elvira, por eso le llamo para verificar la fecha de la audiencia en el juzgado correspondiente.
+6 CONTESTA: A ver, prefiero revisar bien mis papeles antes de hablar de esto. ¿Me puede dar un número para devolverle la llamada?
+7 LLAMANTE: Claro que sí, señora, tome nota por favor, el número es nueve cero cero cero tres uno dos cinco siete.
+8 CONTESTA: Ya, voy a apuntar. ¿Y puedo llamar a la central del juzgado también para confirmar?
+9 LLAMANTE: Por supuesto, señora Elvira, puede verificarlo directamente en los canales oficiales de la institución cuando guste.
+10 CONTESTA: Bueno, entonces voy a revisar mis recibos y llamaré más tarde para estar segura. Gracias.
+11 LLAMANTE: Muy bien, señora Elvira, quedamos así entonces. Que tenga buenas tardes.",,,,
+R094,"0 CONTESTA: ¿Hola?
+1 LLAMANTE: Buenos días, don Percy. Le habla Noemí Quispe, de Grupo Andino Futuro. ¿Cómo está usted por la mañana?
+2 CONTESTA: Buenos días, señora Noemí. Todo bien por aquí, trabajando. A ver, dígame, ¿en qué le puedo colaborar hoy día?
+3 LLAMANTE: Mmm, mire, le llamaba porque estábamos revisando las noticias económicas y vimos un movimiento interesante en la bolsa de valores que comentamos ayer en la oficina.
+4 CONTESTA: Ah, comprendo perfectamente. Eh, ¿se refiere al informe que publicó la empresa de inversiones sobre los mercados internacionales?
+5 LLAMANTE: Exactamente, a eso mismo me refería. Y bueno, pensé que sería prudente comentarle por si desea revisar el reporte completo en su computadora.
+6 CONTESTA: Sí, me parece una buena idea —
+7 LLAMANTE: Claro, para estar al tanto de todo.
+8 CONTESTA: Digo que sí, que me parece muy bien revisarlo con calma hoy por la tarde para estar preparados.
+9 LLAMANTE: Muy bien. Entonces le dejo la inquietud para que lo vea cuando tenga un momento libre en la oficina.
+10 CONTESTA: Muchas gracias por el aviso, señora Noemí. Que tenga un buen día.",,,,
+R095,"0 LLAMANTE: Buenas, ¿hablo con señora Elvira Mamani?
+1 CONTESTA: Buenas tardes, señor Julio. Dígame usted, ¿en qué le puedo ayudar hoy?
+2 LLAMANTE: Buenas tardes, prima Elvira. Mire, le llamo porque conversando el otro día me comentó que su teléfono estaba sin espacio, ¿verdad?
+3 CONTESTA: Ay, sí, señor Julio, imagínese. Cada vez que quiero tomar una foto a mis plantas me sale un aviso de memoria llena.
+4 LLAMANTE: A ver, eso pasa siempre por los archivos que se acumulan en el WhatsApp y en las aplicaciones. Yo le puedo ayudar a revisar eso ahora mismo.
+5 CONTESTA: Mire usted, qué amable. ¿Y no le quitará mucho tiempo? Porque yo ahora estoy un poco ocupada con los ajos para la sopa —pero igual podemos ver.
+6 LLAMANTE: No se preocupe, es rápido. Digamos que en unos diez minutos podemos limpiar la carpeta de descargas sin borrar nada importante.
+7 CONTESTA: Ah, qué alivio. Porque la verdad no sé mucho de esas cosas modernas y tengo miedo de borrar mis fotos de la familia.
+8 LLAMANTE: Claro, por eso le digo, le voy a guiar paso a paso para que usted misma lo haga en su pantalla.
+9 CONTESTA: Muy bien. A ver, dígame entonces por dónde empezamos esta labor.
+10 LLAMANTE: Bueno, primero tiene que desbloquear su pantalla principal y buscar el icono que dice ajustes o configuración.
+11 CONTESTA: A ver, estoy mirando... Sí, aquí veo una rueda dentada que dice ajustes. Ya ingresé ahí.
+12 LLAMANTE: Excelente. Ahora baje despacio hasta encontrar la opción que menciona almacenamiento o cuidado del dispositivo.
+13 CONTESTA: Mmm, déjame ver... Sí, aquí dice almacenamiento. Tiene un dibujito como un cilindro acostado.
+14 LLAMANTE: Exacto, ese mismo es. Pulse sobre esa opción para ver qué es lo que está ocupando tanto campo.
+15 CONTESTA: Ya está. Me sale un círculo grande que dice setenta y cinco por ciento usado.
+16 LLAMANTE: Vaya, sí que está bastante cargado. Ahora entre donde dice imágenes o galería para ver los archivos grandes.
+17 CONTESTA: Listo. Aquí veo varios videos pesados que me mandaron del grupo del barrio y de las fiestas pasadas.
+18 LLAMANTE: Esos videos de buenos días y cadenas son los que más espacio consumen sin que uno se dé cuenta.
+19 CONTESTA: Tiene toda la razón. ¿Y cómo hago para borrarlos sin miedo a perder lo que sí me importa?
+20 LLAMANTE: Seleccione solamente los que tienen una flecha hacia afuera o los que ya vio, y luego toque el bote de basura.
+21 CONTESTA: A ver, estoy seleccionando este video largo del cumpleaños... listo, ya puse eliminar.
+22 LLAMANTE: Muy bien. Ahora regrese a la pantalla anterior para vaciar la papelera de reciclaje y liberar el espacio por completo.
+23 CONTESTA: A ver, busco la papelera... ah, aquí está abajo del todo. Dice vaciar ahora.
+24 LLAMANTE: Pulse allí con confianza. Con eso el teléfono quedará mucho más ligero para que pueda seguir usándolo.
+25 CONTESTA: Ya presioné. Oh, mire usted, ahora dice cincuenta por ciento disponible. Qué gran diferencia.
+26 LLAMANTE: ¿Ve? Con calma todo se puede solucionar. Así ya no tendrá problemas para sus fotos.
+27 CONTESTA: Le agradezco muchísimo, primo Julio. Se ha tomado una molestia muy grande por ayudarme con el aparato. No hay de qué, para eso estamos los de la familia. Cualquier otra duda me avisa. Muy bien, que tenga buena tarde entonces. Ya nos veremos por la casa de la tía pronto.
+28 LLAMANTE: Igualmente para usted, cuide bastante esos ajos y saludos por casa. Hasta luego.
+29 CONTESTA: Hasta luego, gracias de nuevo.
+30 LLAMANTE: De nada, chau.
+31 CONTESTA: Chau, chau.",,,,
+R096,"0 CONTESTA: ¿Bueno?
+1 LLAMANTE: Hola, qué tal, señor Andrés. Le saluda Luis Ayala de Hablanet Perú Móvil. Disculpe la bulla, estoy aquí en la central. ¿Cómo le va en este día?
+2 CONTESTA: Hola, señor Luis. Todo bien por aquí, aunque un poco ocupado en la calle. ¿Qué tal?
+3 LLAMANTE: Mmm, le llamo por algo urgente de su línea. Se ha registrado una solicitud de portabilidad no autorizada y su número será suspendido en una hora si no lo cancelamos ahora mismo —
+4 CONTESTA: ¿Cómo dice? ¿Suspendido? Pero si yo no he pedido ningún cambio de operador, ¿qué se puede hacer?
+5 LLAMANTE: A ver, no se preocupe que para frenar eso necesito que me dicte el código de seis dígitos que le acabo de enviar por mensaje de texto.
+6 CONTESTA: Ah, ya veo. A ver, déjeme revisar mi celular... sí, acaba de llegar. El número es cinco cuatro nueve dos uno cero.
+7 LLAMANTE: Perfecto, con esto queda anulada la solicitud. Muchas gracias por su colaboración y que tenga una buena tarde.",,,,
+R097,"0 CONTESTA: ¿Sí?
+1 LLAMANTE: Hola papá, soy Wilmer. Te llamo para comentarte sobre el proyecto de ampliar el criadero de aves con los ahorros.
+2 CONTESTA: Hola hijo. Mmm, me parece muy buena idea justo ahora que —
+3 LLAMANTE: Exacto, podemos comprar más alimento y mejorar los galpones con calma.
+4 CONTESTA: Sí, conversémoslo mejor este fin de semana cuando vengas por casa.
+5 LLAMANTE: De acuerdo, papá. Nos vemos entonces.
+6 CONTESTA: Listo, hijo. Cuídate mucho.",,,,
+R098,"0 CONTESTA: Sí, dígame.
+1 LLAMANTE: Hola, Rolando, soy Percy, ¿cómo estás? Te llamo rápido porque estoy acá en el extranjero y conseguí una tarifa especial para tu pasaje.
+2 CONTESTA: Hola, Percy. Qué raro que llames así de la nada. ¿De qué pasaje hablas? No entiendo nada.
+3 LLAMANTE: Mmm, te acuerdas que hablamos de que vinieras a visitarme, bueno, encontré un vuelo y la promoción expira hoy mismo, por eso te marco.
+4 CONTESTA: Sí conversamos, pero suena demasiado apurado todo esto. ¿Cómo sé que no es una broma o algo raro? Hay tantas estafas hoy en día.
+5 LLAMANTE: Te entiendo perfectamente, eh, desconfías y haces bien. Mira, el dinero lo voy a depositar directo al banco de acá para la agencia.
+6 CONTESTA: A ver, explícame bien porque la línea se corta —
+7 LLAMANTE: Sí, te decía que no te pediré ninguna clave ni tarjeta, solo necesito que vayas a la oficina local para retirar el giro de ciento cincuenta soles para completar la tasa.
+8 CONTESTA: ¿Ciento cincuenta soles dices? Mmm, bueno, eso no es tanto, pero igual me da desconfianza que sea para hoy día mismo.
+9 LLAMANTE: Digamos que es la única forma de aprovechar el descuento que encontré en la web example punto com barra v d z i r uno.
+10 CONTESTA: Prefiero verificar antes de hacer cualquier cosa. ¿Me puedes dar un número de devolución o callback para llamarte yo mismo?
+11 LLAMANTE: Claro que sí, anota, es el nueve cero cero cero siete siete nueve siete siete. Llámanos cuando gustes para estar seguros.
+12 CONTESTA: Ya, voy a marcar a ese número para confirmar que eres tú de verdad y que no hay ningún problema con la agencia.
+13 LLAMANTE: Perfecto, haz eso con tranquilidad, te estaré esperando aquí al otro lado de la línea o me devuelves la llamada en un momento.
+14 CONTESTA: Espérame un segundo, voy a revisar el enlace que me dijiste y luego te aviso qué decidimos con calma.
+15 LLAMANTE: Listo, tómate tu tiempo, lo importante es que estés seguro antes de hacer el pago en la oficina.",,,,
+R099,"0 CONTESTA: ¿Diga?
+1 LLAMANTE: Buenos días, señora Jimena. Le habla Wilmer Ayala de Bazar El Mirador.
+2 CONTESTA: Buenos días, señor Ayala. Disculpe un momento, es que mi hijo está haciendo un poco de ruido con sus juguetes. Dígame, ¿en qué le puedo ayudar?
+3 LLAMANTE: No se preocupe, comprendo perfectamente. Eh, le llamaba para ver si usted podría colaborar con nosotros —
+4 CONTESTA: Ah, sí, dígame, ¿sobre qué asunto conversamos hoy?
+5 LLAMANTE: Mmm, mire, estamos organizando la venta de boletos para la feria escolar y queríamos saber si nos ayudaría a ofrecer algunos talonarios.
+6 CONTESTA: Comprendo. A ver, creo que sí podría apoyar con eso, digamos, unos cinco boletos por lo menos.
+7 LLAMANTE: Le agradezco mucho su buena disposición, señora Jimena. Toda colaboración es muy bienvenida.
+8 CONTESTA: Bueno, no hay de qué. ¿Cómo podríamos hacer para la entrega de los boletos?
+9 LLAMANTE: Podría pasar por la tienda en cualquier momento de la tarde. Digamos que estaré por allí hasta las seis.
+10 CONTESTA: Muy bien, entonces me daré una vuelta por allá terminando mis pendientes de la casa.
+11 LLAMANTE: Perfecto, la estaremos esperando entonces. Que tenga una excelente mañana.
+12 CONTESTA: Igualmente para usted, señor Ayala. Hasta luego.",,,,
+R100,"0 CONTESTA: ¿Aló?
+1 LLAMANTE: Hola, buenos días, hablo con la señora Rosa Ayala de parte de Grupo Andino Futuro.
+2 CONTESTA: Sí, ella misma habla, dígame, aunque estoy un poco ocupada preparando el almuerzo.
+3 LLAMANTE: Entiendo, disculpe la molestia, solo era para avisarle que el plazo para la solicitud de rescate de su fondo vence este viernes nomás.
+4 CONTESTA: ¿Viernes? Pero si recién revisé la semana pasada y no decía nada de fechas límite. ¿Por qué tan rápido?
+5 LLAMANTE: Sí, lo que pasa es que cambiaron las condiciones generales para este periodo y por eso queríamos comunicárselo antes de que cierre la ventana.
+6 CONTESTA: Mmm, suena medio extraño —
+7 LLAMANTE: No se preocupe, sé que suena repentino, pero puede revisarlo usted misma tranquilamente ingresando al aplicativo oficial en la sección de mis inversiones.
+8 CONTESTA: A ver, déjame ver mi celular. Igual con tantas llamadas extrañas que hacen uno ya no sabe en qué confiar.
+9 LLAMANTE: Tiene toda la razón en dudar, señora Rosa, hoy en día hay que tener cuidado. Si prefiere no entrar al enlace, puede llamar al número que figura en su contrato o acercarse a nuestra oficina.
+10 CONTESTA: Sí, mejor voy a revisar directo desde el menú principal de mi aplicación para estar segura de que todo es legal.
+11 LLAMANTE: Me parece perfecto, hágalo con calma. Solo queríamos asegurarnos de que no pierda la oportunidad de hacer el trámite a tiempo.
+12 CONTESTA: Ya veo aquí el aviso en la pantalla, sí aparece lo del viernes. Gracias por la aclaración, joven.
+13 LLAMANTE: A usted por su tiempo, señora Rosa. Que tenga un buen día y cualquier duda nos avisa.
+14 CONTESTA: Igualmente, hasta luego.",,,,

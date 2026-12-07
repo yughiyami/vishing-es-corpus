@@ -1,0 +1,5 @@
+system,variant,n_sessions,finals_decoded,rejected,rejected_with_raw_decode,words_in_rejected_raw_decodes,reasons,wer_accepted,wer_accepted_lo,wer_accepted_hi,wer_all,wer_all_lo,wer_all_hi,delta_all_minus_accepted,delta_lo,delta_hi,key_accepted,key_all,key_total,key_fraud_accepted,key_fraud_all,key_fraud_total
+phone1_base_b5,final-t4,27,191,57,57,190,"{""low_confidence"": 48, ""tail_loop"": 4, ""low_density"": 2, ""char_repetition"": 2, ""no_content"": 1}",0.4511,0.3891,0.5086,0.6108,0.52,0.6917,0.1597,0.0987,0.2237,70,71,141,43,44,101
+phone1_base_b1,final-ctx768,27,191,56,56,110,"{""low_confidence"": 48, ""compression_ratio"": 2, ""low_density"": 4, ""no_content"": 2}",0.5053,0.4432,0.565,0.5789,0.4971,0.6591,0.0736,0.0382,0.121,60,62,141,36,38,101
+a71_base_b1,a71-base-ctx768,27,191,56,56,110,"{""low_confidence"": 48, ""compression_ratio"": 2, ""low_density"": 4, ""no_content"": 2}",0.5053,0.4432,0.565,0.5789,0.4971,0.6591,0.0736,0.0382,0.121,60,62,141,36,38,101
+a71_small_q5,a71-smallq5-ctx768,27,183,59,59,66,"{""low_confidence"": 56, ""low_density"": 1, ""no_content"": 2}",0.3669,0.3078,0.4267,0.4017,0.3387,0.4639,0.0348,0.0235,0.0461,82,82,141,50,50,101

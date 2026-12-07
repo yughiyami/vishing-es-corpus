@@ -1,0 +1,10 @@
+system,label_es,group,wer,ci_lo,ci_hi,lag_p50_s,rtf
+phone1_base_b5,Tel. 1 · base · beam 5,phone,0.4511,0.3891,0.5086,3.486,0.7815
+phone1_base_b1,Tel. 1 · base · beam 1,phone,0.5053,0.4432,0.565,1.203,0.3525
+a71_base_b1,A71 · base · beam 1,phone,0.5053,0.4432,0.565,1.861,0.5324
+a71_small_q5,A71 · small q5_1,phone,0.3669,0.3078,0.4267,34.143,3.6187
+pc_base,PC · base,pc,0.3911,0.3363,0.4515,,
+pc_small,PC · small,pc,0.2798,0.2305,0.3324,,
+pc_medium,PC · medium,pc,0.2769,0.2218,0.3376,,
+f1_greedy,F1 · voraz,f1,0.5305,0.4862,0.575,,
+f1_lex_analytic,F1 + léxico,f1,0.4666,0.4261,0.5075,,

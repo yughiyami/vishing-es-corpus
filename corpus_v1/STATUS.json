@@ -1,0 +1,10 @@
+{
+  "state": "stopped",
+  "reason": [
+    "rejection rate 28.9% exceeds 25%",
+    "persistent HTTP failures (exit 4): probably quota or outage; resume later"
+  ],
+  "records": 3977,
+  "last_target": 4000,
+  "resume_command": "python tools/run_checkpoints.py --out-dir corpus_v1 --seed 100 --final 6300 --step 500 --env-file ../detectar_llamadas/.env --concurrency 2"
+}

@@ -1,0 +1,1140 @@
+# Label scheme and scenario catalogue for the vishing-es-corpus (Peruvian Spanish phone-call dialogues).
+# Purpose: DEFENSIVE vishing detection research. All entities used in generation are fictional.
+#
+# This file uses a restricted YAML subset (see corpus/miniyaml.py): nested maps, scalar lists,
+# flow lists, quoted strings. Keep it in that subset so the generator needs no third-party packages.
+#
+# Reading guide
+#   labels        : top-level class.
+#   domains       : one entry per fraud_type. For legit / legit_hard the same key is stored in the
+#                   record field `domain`, so every fraud type has near-domain negatives.
+#   scenarios     : per domain and label, a fixed catalogue of "stories". Stories are the unit of
+#                   the train/dev/test split (see README, "Split rule"). Fraud stories carry the
+#                   target_data they aim at; legit classes always have target_data = [none].
+#   axes          : register / scenario variation axes sampled independently per dialogue.
+
+version: "2.2.0"
+
+labels:
+  fraud: "A scam call. The caller tries to obtain money, secrets or access through deception."
+  legit: "Ordinary genuine call (family, friends, work, errands). May mention banks, codes or money in passing."
+  legit_hard: "Genuine call that shares scam vocabulary (urgency, bank, code, payment, account) but never asks for secrets and offers a verifiable official channel."
+
+tactics:
+  urgency: "Artificial time pressure (minutes, today only, before six o'clock)."
+  authority: "Claims to be an official, agent, lawyer, police, technician."
+  fear_threat: "Threat of loss, arrest, blocking, harm to a relative."
+  reward: "Prize, refund, bonus, easy money, guaranteed returns."
+  secrecy_isolation: "Do not tell anyone, do not hang up, do not call the branch."
+  trust_building: "Rapport, personal details, small talk, fake verification, claimed familiarity."
+  technical_confusion: "Jargon, step-by-step technical instructions that overwhelm the victim."
+
+target_data:
+  card_number: "Card number, expiry date or CVV."
+  otp_code: "One-time code received by SMS or app."
+  password_pin: "Online banking password, wallet PIN, card PIN."
+  national_id: "DNI number or personal identity data."
+  money_transfer: "Transfer, deposit, wallet payment, prepaid cards, cash handover."
+  remote_access_install: "Install a remote-control app or share a screen code."
+  link_click: "Open a link or download a file."
+  none: "No sensitive data requested (legit classes)."
+
+victim_behavior:
+  compliant: "The callee goes along and starts giving what is asked (or cooperates normally in legit calls)."
+  hesitant: "The callee doubts, asks questions, delays, but does not settle."
+  resistant: "The callee pushes back, refuses, asks for verification, challenges the caller."
+  hangs_up: "The callee ends the call before the caller finishes."
+
+axes:
+  caller_gender: [female, male]
+  victim_age_band: ["18-29", "30-49", "50-64", "65+"]
+  region: [lima, costa_norte, andes_sur, amazonia]
+  formality: [formal, neutral, informal]
+  length_band: [short, medium, long]
+
+# Relative sampling weights for axes that are not uniform (missing axis = uniform).
+axis_weights:
+  length_band:
+    short: 1
+    medium: 2
+    long: 1.5
+
+length_bands:
+  short:
+    seconds: [30, 60]
+    words: [75, 150]
+  medium:
+    seconds: [60, 120]
+    words: [150, 300]
+  long:
+    seconds: [120, 240]
+    words: [300, 600]
+
+speech_rate_wpm: 150
+
+region_style:
+  lima: "Standard Lima Spanish, light colloquial touches (pe, oye, ya, causa only for informal speakers)."
+  costa_norte: "Northern coast (Piura, Chiclayo, Trujillo): warm, quick, light colloquial markers (pe, oe, ya pues). No caricature."
+  andes_sur: "Southern Andes (Cusco, Arequipa, Puno): measured pace, polite diminutives, occasional pues/siempre, very light Quechua-influenced syntax. No caricature."
+  amazonia: "Amazon (Iquitos, Pucallpa, Tarapoto): relaxed, friendly, light markers (ya pues, oe, caramba). No caricature."
+
+# Victim behaviour sampling weights by label (normalised at runtime).
+victim_behavior_weights:
+  fraud:
+    compliant: 35
+    hesitant: 30
+    resistant: 20
+    hangs_up: 15
+  legit:
+    compliant: 8
+    hesitant: 2
+    resistant: 0
+    hangs_up: 0
+  legit_hard:
+    compliant: 4
+    hesitant: 4
+    resistant: 2
+    hangs_up: 1
+
+# Split salt: frozen with the taxonomy version. Changing it or the scenario catalogue re-assigns splits.
+split_salt: "vishing-es-split-v1"
+
+# Share of legit_hard dialogues in which the caller may volunteer a "we never ask for codes" style
+# disclaimer. In all other legit_hard dialogues the prompt forbids it (ambiguity by design).
+disclaimer_rate: 0.15
+
+# Regional and colloquial markers are kept sparse: most dialogues are plain standard Peruvian Spanish. Each
+# scenario gets a (possibly empty) list of markers it may use once; every other marker is stripped by
+# corpus.checks.normalise_style and the validator monitors the share of dialogues containing each marker.
+slang:
+  markers: [ahorita, pues, pe, nomás, este, "o sea", "ya pues"]
+  light_probability:
+    formal: 0.0
+    neutral: 0.25
+    informal: 0.6
+  max_markers: 2
+  monitor_threshold: 0.25
+
+# Structural variety of fraud calls: one plot device per fraud scenario, sampled deterministically.
+plot_devices:
+  linear:
+    weight: 1
+    text: "Keep a simple linear structure: greeting, pretext, request, reaction."
+  callback_deflect:
+    weight: 1
+    text: "The callee asks to hang up and call back (or to check with the branch) and the scammer deflects the request with a plausible reason."
+  supervisor_joins:
+    weight: 1
+    text: "A second fake person (a supervisor or senior agent) joins the call to add authority or to close the request."
+  partial_true_data:
+    weight: 1
+    text: "The caller already knows partial, true-looking data about the callee (first name, district, a recent purchase) and uses it to win trust, without ever reading out a full ID number."
+  small_talk_first:
+    weight: 1
+    text: "The caller starts with friendly small talk (the weather, the family, the day) for several turns before the pitch."
+  misunderstanding_reexplain:
+    weight: 1
+    text: "The callee misunderstands the request and the caller re-explains it in simpler words."
+  failed_first_attempt:
+    weight: 1
+    text: "The first pretext fails (the callee says it does not apply to them) and the caller switches to a different pretext in the same call."
+  multi_stage_ask:
+    weight: 1
+    text: "The caller asks for small harmless confirmations first (name, district) and escalates in stages to the real request."
+
+# Default label mix when --mix is not given.
+default_mix:
+  fraud: 0.4
+  legit: 0.3
+  legit_hard: 0.3
+
+# Fictional entity pools. Nothing here may be a real institution (the validator checks the output
+# against a list of real Peruvian names). Phone numbers and DNIs come from clearly fake ranges.
+fictional_entities:
+  phone_prefix: "9000"
+  dni_prefix: "0000"
+  link_domain: "example.com"
+  first_names_f: [Rosa, Lucía, Carmen, Milagros, Yesenia, Patricia, Elvira, Noemí, Jimena, Doris, Katherine, Marleni, Fiorella, Gladys]
+  first_names_m: [Carlos, Jorge, Andrés, Luis, Mario, Édgar, Wilmer, Percy, Segundo, Henry, Julio, Deyvis, Nilton, Rolando]
+  surnames: [Quispe, Huamán, Ccori, Palomino, Vásquez, Chávez, Ñahui, Tello, Cárdenas, Mamani, Rojas, Paredes, Salazar, Ayala, Condori, Gamarra]
+  orgs:
+    bank: ["Banco Mirador del Sur", "Banco Aurora Andina", "Banco Río Sereno", "Banco Cumbre Nuevo", "Caja Rural Valle Verde"]
+    wallet: ["Kuskapay", "Billetera Tinkuy", "Monedero Chaska", "PagaFácil Inti"]
+    courier: ["Envíos Chaski Ligero", "Mensajería Rayo del Sur", "Cargo Express Pachamama", "Paquetería Andina Veloz"]
+    telecom: ["Hablanet Perú Móvil", "Inti Móvil", "Conectel Andina", "Tuyo Móvil"]
+    government: ["Servicio Nacional de Recaudación Regional", "Oficina Central de Trámites Ciudadanos", "Juzgado Mixto de la Provincia Modelo", "Comisaría de San Sebastián del Valle"]
+    clinic: ["Clínica San Gabriel del Valle", "Policlínico Santa Rosa de Lima Nueva", "Centro Médico Manantial"]
+    store: ["Tiendas Sol Naciente", "Supermercados La Canasta Feliz", "Bazar El Mirador"]
+    investment: ["Capital Cóndor Inversiones", "Grupo Andino Futuro", "Inversiones Cumbre Dorada"]
+    lender: ["Financiera Luz del Valle", "Crédito Ágil Perú Nuevo", "Caja Municipal Horizonte"]
+    employer: ["Constructora Mirasol", "Agroindustrias Valle Fértil", "Servicios Generales Quilla"]
+    collection_agency: ["Estudio de Cobranzas Balanza Justa", "Recuperaciones Andinas Asociadas"]
+    school: ["Colegio Los Pinos del Sur", "Institución Educativa Santa Elena Nueva"]
+    remote_app: ["ApoyoRemoto", "ConectaPC"]
+
+# ---------------------------------------------------------------------------------------------
+# domains: key == fraud_type == domain value of legit / legit_hard records.
+# org_kind selects the fictional organisation pool used for the caller's organisation.
+# ---------------------------------------------------------------------------------------------
+domains:
+  bank_impersonation:
+    description: "Caller poses as a bank or fraud-prevention department."
+    org_kind: bank
+    typical_tactics: [urgency, authority, fear_threat, secrecy_isolation]
+    scenarios:
+      fraud:
+        card_block_otp:
+          target_data: [otp_code]
+          text: "Fake fraud-department agent reports unrecognised purchases on the card and asks for the SMS code to cancel them."
+        card_number_verify:
+          target_data: [card_number, password_pin]
+          text: "Fake agent says the account will be blocked and asks the victim to confirm card number, expiry and PIN to verify identity."
+        safe_account_transfer:
+          target_data: [money_transfer]
+          text: "Fake agent says the savings are at risk and instructs the victim to move the money to a supposed safe account."
+        app_update_link:
+          target_data: [link_click, password_pin]
+          text: "Fake agent says the banking app must be updated today or it is suspended, sends a link and asks to log in."
+        refund_duplicate_charge:
+          target_data: [card_number, otp_code]
+          text: "Fake agent says a duplicate charge will be refunded and asks for the card number and the code that arrives to process the refund."
+        credit_limit_increase:
+          target_data: [card_number, password_pin]
+          text: "Fake agent offers a pre-approved credit-limit increase and asks for card details and the PIN to activate it."
+        internal_audit_remote:
+          target_data: [password_pin, remote_access_install]
+          text: "Fake internal auditor says an employee accessed the account, asks to install a security app and enter the online banking password."
+        new_card_courier_auth:
+          target_data: [card_number, national_id]
+          text: "Fake agent says a replacement card is on its way by courier and needs the ID number and the old card number to authorise delivery."
+      legit:
+        neighbor_recounts_scam:
+          text: "A neighbour tells the callee how she was called by a fake bank agent, gave nothing and hung up."
+        monthly_card_bill_chat:
+          text: "Spouses talk about paying the monthly card bill from the app tonight and what to buy this week."
+        rent_transfer_arrangement:
+          text: "Tenant tells the landlord he will transfer the rent tomorrow morning and asks for the receipt."
+        branch_hours_question:
+          text: "A cousin asks which branch near the market is open on Saturday to deposit cash."
+        cousin_atm_help:
+          text: "A cousin asks how to withdraw cash from an ATM without the card."
+        payroll_day_late:
+          text: "A coworker complains that the payroll deposit is a day late and asks who has received it."
+        savings_account_for_mom:
+          text: "A son talks with his mother about opening a savings account for her."
+        lost_wallet_blocked:
+          text: "A sister tells her brother she lost her wallet and has already blocked her card."
+      legit_hard:
+        security_advisory_call:
+          text: "The bank calls only to warn customers that it never asks for passwords, codes or card numbers by phone; no action required."
+        genuine_fraud_check:
+          text: "The real fraud department asks the customer to confirm only yes or no whether two purchases are theirs, never asks for any code, and tells them to check the app or call the number on the back of the card."
+        replacement_card_ready:
+          text: "The bank informs that the replacement card is ready for pickup at the branch with ID; mentions blocking of the old card and a code the customer will receive only when activating in the app themselves."
+        installment_reminder:
+          text: "The bank reminds of an instalment due this week, urgency about avoiding late fees, payment via app or branch only."
+        overdraft_alert_call:
+          text: "The bank calls about an overdraft, verifies identity with date of birth and the amount of the last movement, and asks the customer to regularise it at a branch by Friday."
+        callback_official_number:
+          text: "The bank's fraud team asks the customer to hang up and call the official number printed on the card to discuss a suspicious transfer."
+        home_insurance_renewal:
+          text: "The bank informs that the home insurance renews this month with a small fee debited automatically and that the deadline to cancel is Friday."
+        dormant_account_notice:
+          text: "The bank warns that a dormant account will be closed in thirty days unless the customer deposits or visits the branch."
+  payment_app_support:
+    description: "Caller poses as support of a digital wallet or instant payment app."
+    org_kind: wallet
+    typical_tactics: [urgency, authority, reward, technical_confusion]
+    scenarios:
+      fraud:
+        retained_payment_code:
+          target_data: [otp_code, money_transfer]
+          text: "Fake wallet support says a payment is retained in the victim's favour; to release it the victim must send a validation amount and read out a code."
+        account_limit_upgrade:
+          target_data: [password_pin, link_click]
+          text: "Fake support says the account limit will be cut unless the victim confirms the PIN through a link."
+        wrong_transfer_refund:
+          target_data: [money_transfer]
+          text: "A stranger says he sent money by mistake, and a fake support agent joins to guide the victim to return it to a different number."
+        qr_validation:
+          target_data: [link_click, otp_code]
+          text: "Fake agent says the wallet QR must be revalidated, sends a link and asks for the code that arrives."
+        cashback_promo_pin:
+          target_data: [link_click, password_pin]
+          text: "Fake wallet promoter offers cashback on the next payment and asks to enrol with the PIN through a link."
+        blocked_wallet_unlock:
+          target_data: [otp_code, password_pin]
+          text: "Fake support says the wallet was blocked after suspicious logins and asks for the code and PIN to unlock it."
+        merchant_qr_fee:
+          target_data: [money_transfer]
+          text: "Fake merchant desk says a shop's QR will be suspended unless a registration fee is sent today."
+        overcharge_refund_test_amount:
+          target_data: [money_transfer, link_click]
+          text: "Fake support says the user was overcharged, sends a link for the refund and asks for a small test transfer first."
+      legit:
+        split_dinner_share:
+          text: "A friend asks the callee to send her share of the dinner bill through the wallet app when she gets home."
+        market_vendor_qr:
+          text: "A market vendor tells a regular customer her QR is printed and ready, no payment due until pickup."
+        teen_allowance_request:
+          text: "A teenager asks a parent to send the weekly allowance to the wallet before the school trip."
+        phone_topup_chat:
+          text: "Two siblings chat about who will top up the mother's phone this month."
+        birthday_gift_money:
+          text: "A sister says she sent birthday money through the wallet app and asks whether it arrived."
+        street_vendor_no_change:
+          text: "A street vendor has no change and asks the customer to pay by wallet."
+        uncle_learns_qr:
+          text: "A niece explains to her uncle how to scan a QR to pay the bus fare."
+        group_gift_collection:
+          text: "A coworker organises a group gift collection with wallet transfers among colleagues."
+      legit_hard:
+        support_callback_ticket:
+          text: "The wallet's support calls back because the customer opened a ticket; never asks for PIN or codes, points to the official in-app help."
+        limit_increase_notice:
+          text: "The wallet company informs that the limit can be raised, but only from inside the app after the customer's own verification; offers the official line."
+        merchant_settlement_notice:
+          text: "The wallet's merchant desk tells a shop owner the settlement will arrive on Monday and asks nothing but the business name."
+        genuine_wrong_transfer:
+          text: "A person truly sent money by mistake and asks the callee to return it, suggesting both contact the wallet's official line to reverse it safely."
+        app_version_sunset:
+          text: "The wallet company says the old app version stops working next week and asks the customer to update it from the official app store, with no links."
+        disputed_charge_followup:
+          text: "Support follows up a claim the customer opened, verifies identity with non-secret data and gives a ticket number to check in the app."
+        new_device_login_alert:
+          text: "The security team reports a login from a new device, asks the customer to review it in the app today and to call the official line if it was not them."
+        merchant_onboarding_call:
+          text: "A wallet sales representative calls a shop owner who asked for merchant onboarding, lists the documents and a small monthly fee to sign at the office."
+  delivery_customs_fee:
+    description: "Caller poses as a courier or customs office demanding a fee to release a parcel."
+    org_kind: courier
+    typical_tactics: [urgency, authority, fear_threat, technical_confusion]
+    scenarios:
+      fraud:
+        customs_hold_fee:
+          target_data: [link_click, money_transfer]
+          text: "Fake courier says a parcel is held at customs for an import tax and sends a payment link to release it."
+        failed_delivery_reschedule_fee:
+          target_data: [link_click, card_number]
+          text: "Fake courier says delivery failed and asks for a small rescheduling fee paid by card through a link."
+        address_confirm_card:
+          target_data: [card_number, otp_code]
+          text: "Fake courier asks to confirm the address and then the card used for the purchase and the code that arrives."
+        foreign_gift_parcel:
+          target_data: [money_transfer]
+          text: "Fake agent says a gift parcel from abroad arrived for the victim and asks a deposit for handling and storage."
+        pickup_point_storage_fee:
+          target_data: [money_transfer, link_click]
+          text: "Fake courier says the parcel waits at a pickup point and a storage fee must be paid through a link before it is returned."
+        wrong_address_redelivery_card:
+          target_data: [card_number, otp_code]
+          text: "Fake courier says the address was wrong and asks for a card payment and the code received to redeliver."
+        declared_value_customs_id:
+          target_data: [national_id, money_transfer]
+          text: "Fake customs agent needs the national ID and a tax payment to release a package declared with a high value."
+        relative_abroad_insurance:
+          target_data: [money_transfer]
+          text: "Fake courier says a parcel from a relative abroad needs insurance paid before it can be delivered."
+      legit:
+        neighbor_receives_package:
+          text: "A neighbour calls to say she received a parcel for the callee while he was out and will leave it with the doorman."
+        online_order_chat:
+          text: "Two friends chat about whether the online order arrived and how the shop packaged it."
+        pickup_time_arrangement:
+          text: "A family member arranges what time to pick up a parcel left at a relative's house."
+        gift_to_aunt:
+          text: "A niece says she mailed a birthday gift to her aunt and asks her to tell her when it arrives."
+        coworker_ships_documents:
+          text: "A coworker says she sent the signed documents by courier and will share the tracking number later."
+        grandma_waiting_parcel:
+          text: "A grandmother asks her grandson whether the parcel he promised has arrived at her house."
+        market_seller_ships_goods:
+          text: "A market seller tells a customer she will ship the cheese order tomorrow morning."
+        friend_collects_package:
+          text: "A friend offers to collect the callee's package at the post office on his way."
+      legit_hard:
+        courier_arrival_prepaid:
+          text: "A courier driver calls to say he arrives in twenty minutes, the order is already paid, someone only needs to sign."
+        cash_on_delivery_notice:
+          text: "A courier informs that the order is cash on delivery, the amount is printed on the receipt, and payment is only made in person to the driver."
+        customs_notice_official:
+          text: "The courier says an import duty applies; the callee can verify the tracking number on the official site or at the counter, nothing is paid by phone."
+        reschedule_via_app:
+          text: "The courier calls to reschedule a missed delivery and tells the customer to choose the new slot in the official app, asking nothing else."
+        import_duty_at_counter:
+          text: "The courier explains that import duty is paid at its counter against a receipt, gives the tracking number and the counter address."
+        failed_attempt_callback:
+          text: "A driver says nobody answered at the address and asks when someone will be home, since he leaves that zone today."
+        high_value_parcel_id:
+          text: "The courier says a high-value parcel requires the recipient to show ID on delivery and asks only for the name of whoever will receive it."
+        return_to_sender_warning:
+          text: "The courier warns that after three failed attempts the parcel returns to the sender and invites the customer to call the official line."
+  family_emergency:
+    description: "Caller pretends to be a relative or acquaintance in a sudden emergency who needs money."
+    org_kind: none
+    typical_tactics: [urgency, fear_threat, secrecy_isolation, trust_building]
+    scenarios:
+      fraud:
+        grandson_accident_cash:
+          target_data: [money_transfer]
+          text: "Fake grandson with a hoarse voice says he crashed a car, is at the police station and needs money to avoid detention; asks to keep it from his parents."
+        niece_new_number_hospital:
+          target_data: [money_transfer]
+          text: "Fake niece writes from a new number, her mother is in hospital and she needs money for the operation today."
+        relative_bail_payment:
+          target_data: [money_transfer]
+          text: "Fake nephew says he was detained and a fake lawyer on the line asks for a bail deposit."
+        son_phone_broken_loan:
+          target_data: [money_transfer, link_click]
+          text: "Fake son says his phone broke, he is using a friend's, and needs an urgent wallet payment for an essential purchase."
+        friend_of_son_accident:
+          target_data: [money_transfer]
+          text: "A stranger says he is a friend of the victim's son, who had an accident and cannot talk, and asks for urgent money for the clinic."
+        uncle_stranded_terminal:
+          target_data: [money_transfer]
+          text: "Fake uncle says he is stranded at a bus terminal in another city after losing his wallet and asks for a transfer."
+        fake_doctor_surgery_deposit:
+          target_data: [money_transfer]
+          text: "A fake doctor says a relative needs urgent surgery and the deposit must be paid before the operation."
+        cousin_stolen_phone_loan:
+          target_data: [money_transfer, link_click]
+          text: "Fake cousin says his phone was stolen, writes from another number and asks for a wallet payment to get a duplicate."
+      legit:
+        mother_hospital_company:
+          text: "A relative calls to ask the callee to accompany his mother this afternoon at the hospital for a routine procedure; nothing else is needed."
+        school_pickup_arrangement:
+          text: "A mother asks her sister to pick up the child from school because she is stuck at work."
+        new_number_notice:
+          text: "A cousin says she changed her number and calls to chat about the weekend lunch."
+        late_arrival_call:
+          text: "A sibling tells the callee the bus is late and he will arrive around nine."
+        sister_asks_babysit:
+          text: "A sister asks the callee to look after her children on Saturday afternoon."
+        uncle_birthday_invite:
+          text: "An uncle invites the callee to his birthday lunch and asks what to bring."
+        father_car_service:
+          text: "A father tells his daughter the car will be at the workshop until Wednesday."
+        cousin_airport_ride:
+          text: "A cousin asks for a ride to the airport on Friday at dawn."
+      legit_hard:
+        relative_loan_request_known:
+          text: "A real uncle the callee speaks to weekly asks for a small family loan for a medical bill; the callee can call his house line to confirm."
+        school_nurse_minor_accident:
+          text: "The school nurse calls urgently about a child's minor fall, asks a parent to come pick him up, asks for no money, and gives the school's official number."
+        hospital_admission_notice:
+          text: "A hospital admissions clerk calls a relative to say the patient is stable, visiting hours, and to call the hospital's main line for updates."
+        cousin_asks_money_known:
+          text: "A cousin the callee knows well asks for a short loan to pay tuition and suggests a video call so the callee can be sure it is really him."
+        clinic_admission_deposit:
+          text: "A real clinic tells a relative that the patient was admitted, that the admission deposit is paid at the clinic cashier, and gives the clinic's number."
+        relative_bus_fare_callback:
+          text: "A close relative on a trip asks for a transfer for the bus fare and the callee proposes to call him back on his usual number."
+        child_allowance_urgent:
+          text: "A parent firmly asks the other parent for the agreed monthly child allowance because school supplies are due."
+        nursing_home_overdue_fee:
+          text: "A nursing home calls a family about an overdue monthly fee and invites them to talk with the administrator in person."
+  virtual_kidnapping:
+    description: "Caller claims to hold a relative and demands ransom."
+    org_kind: none
+    typical_tactics: [fear_threat, urgency, secrecy_isolation, authority]
+    scenarios:
+      fraud:
+        child_held_ransom:
+          target_data: [money_transfer]
+          text: "Caller says he has the victim's son, a crying voice is heard, and demands a deposit while she must stay on the line."
+        relative_traveling_held:
+          target_data: [money_transfer]
+          text: "Caller says a relative travelling for work was detained by his group and must be paid for release."
+        husband_held_cash:
+          target_data: [money_transfer]
+          text: "Caller says the husband is with them, demands cash handed to a courier within the hour, forbids contacting police."
+        fake_police_confirm:
+          target_data: [money_transfer]
+          text: "A second voice poses as police and tells the victim to follow the kidnappers' instructions."
+        student_held_account:
+          target_data: [money_transfer]
+          text: "Caller says the victim's university-student daughter is held and demands a transfer to a third-party account while the victim stays on the line."
+        husband_held_motorcycle_courier:
+          target_data: [money_transfer]
+          text: "Caller says he holds the husband after a supposed traffic incident and demands cash handed to a motorcyclist."
+        recharge_card_ransom:
+          target_data: [money_transfer]
+          text: "Caller demands prepaid recharge card codes as ransom for a supposedly kidnapped nephew."
+        crying_sibling_voice:
+          target_data: [money_transfer]
+          text: "A crying voice says it is the victim's brother, then a rough voice takes over and demands payment within the hour."
+      legit:
+        child_arrived_check:
+          text: "A father checks whether his daughter got home from the academy."
+        spouse_late_traffic:
+          text: "A husband tells his wife there is heavy traffic and he will be late for dinner."
+        grandma_exam_wishes:
+          text: "A grandmother calls her grandson to wish him luck for tomorrow's exam."
+        trip_planning_friends:
+          text: "Friends plan a weekend trip and who brings what."
+        teen_sleepover_check:
+          text: "A mother calls to check that her teenager arrived at a friend's sleepover."
+        uncle_late_bus:
+          text: "An uncle tells the family his bus is delayed and he will arrive after midnight."
+        friends_hike_plan:
+          text: "Friends plan a hike and discuss who has a car."
+        daughter_battery_dying:
+          text: "A daughter says her phone battery was dying, she is fine and heading home."
+      legit_hard:
+        police_missing_report:
+          text: "A genuine police officer calls a relative about a missing-person report to ask for a photo and the time last seen; asks for no money and gives the station's official number."
+        school_absence_call:
+          text: "The school calls because a student has been absent without notice, asks the parent to confirm and gives the school's number."
+        hospital_found_relative:
+          text: "A hospital calls family to say an elderly relative was brought in after a fall, asks them to come with his ID and insurance card, gives the hospital's main line."
+        transport_company_delay:
+          text: "A bus company informs a parent that the youth excursion bus will return late and gives the company's office number."
+        police_minor_accident_notice:
+          text: "A police officer reports to a family that their relative was in a minor traffic accident and is being attended, asks them to come to the station with an ID and gives the station's number."
+        school_trip_contacts_check:
+          text: "A school calls urgently to verify emergency contacts before a trip leaves tomorrow."
+        employer_absent_worker:
+          text: "An employer calls a worker's family because he missed two days of work and asks whether they know where he is."
+        mall_lost_child:
+          text: "Mall security says a lost child is with them and asks the parent to come to the security desk with ID."
+  extortion_threat:
+    description: "Caller threatens harm or exposure unless the victim pays."
+    org_kind: none
+    typical_tactics: [fear_threat, urgency, secrecy_isolation, authority]
+    scenarios:
+      fraud:
+        gota_a_gota_threat:
+          target_data: [money_transfer]
+          text: "Caller says he knows where the victim and family live and demands weekly protection payments."
+        intimate_image_blackmail:
+          target_data: [money_transfer]
+          text: "Caller claims to have compromising material from a hacked account and demands a deposit to delete it."
+        business_protection_fee:
+          target_data: [money_transfer]
+          text: "Caller tells a shop owner that his business is watched and demands a monthly fee to avoid trouble."
+        family_threat_generic:
+          target_data: [money_transfer]
+          text: "Caller says he is watching the victim's relatives and demands money now, forbidding police contact."
+        street_vendor_weekly_fee:
+          target_data: [money_transfer]
+          text: "Caller tells a street vendor she must pay a weekly fee or her stall will be burned."
+        sextortion_video_claim:
+          target_data: [money_transfer, link_click]
+          text: "Caller says he recorded the victim on a video call and will send it to her contacts unless she pays."
+        mototaxi_business_threat:
+          target_data: [money_transfer]
+          text: "Caller threatens to harm a mototaxi driver's vehicle unless a monthly payment is made."
+        social_account_hijack_ransom:
+          target_data: [money_transfer, password_pin]
+          text: "Caller says he took over the victim's social media account and returns it for a payment."
+      legit:
+        exam_joke_threat:
+          text: "A student jokes that he will die studying for tomorrow's exam and that his mother will punish him if he fails."
+        sports_banter:
+          text: "Two friends exchange playful threats about tomorrow's football match."
+        sibling_chore_argument:
+          text: "Siblings argue jokingly about whose turn it is to wash the dishes."
+        boss_deadline_joke:
+          text: "A coworker jokes that the boss will kill them if the report is not finished by five."
+        game_night_trash_talk:
+          text: "Friends exchange playful threats before a board game night."
+        coach_scolds_team_joke:
+          text: "A coach jokes that the team will run laps until they drop if they lose again."
+        mother_warns_homework:
+          text: "A mother warns her son in a firm but loving tone that there is no football until the homework is done."
+        friends_bet_banter:
+          text: "Two friends banter about a lunch bet on the match result."
+      legit_hard:
+        landlord_eviction_notice:
+          text: "A landlord firmly warns a tenant with two months of unpaid rent that a legal eviction will start, asks to talk in person and offers a payment plan."
+        employer_disciplinary_notice:
+          text: "An HR officer informs an employee that repeated lateness may lead to a formal warning, invites him to a meeting at the office."
+        lawyer_demand_letter:
+          text: "A lawyer's assistant calls about a formal demand letter sent by registered mail and gives the office address and number to verify."
+        neighbor_noise_warning:
+          text: "A neighbour warns he will file an official complaint with the municipality if the late-night noise continues."
+        utility_cut_warning:
+          text: "The electricity company warns that supply will be cut on a given date if the overdue bill is not paid and gives the official payment points."
+        contractor_legal_threat:
+          text: "A contractor firmly says he will sue for unpaid work and invites the client to meet his lawyer at the office."
+        school_expulsion_warning:
+          text: "A school director warns that continued absences may lead to expulsion and asks the parents to come to a meeting."
+        bank_legal_collection_notice:
+          text: "A bank's legal department informs that legal collection starts in fifteen days and explains how to pay or negotiate at the branch."
+  prize_lottery:
+    description: "Caller announces a prize or lottery win that requires an advance payment or data."
+    org_kind: store
+    typical_tactics: [reward, urgency, secrecy_isolation, trust_building]
+    scenarios:
+      fraud:
+        anniversary_raffle_fee:
+          target_data: [money_transfer]
+          text: "Fake store says the callee won the anniversary raffle and must pay a processing fee today to claim it."
+        phone_giveaway_courier_fee:
+          target_data: [money_transfer, card_number]
+          text: "Caller says the callee won a smartphone and must pay the shipping and tax by card."
+        travel_package_winner_tax:
+          target_data: [money_transfer, national_id]
+          text: "Caller says the callee won a trip, asks for national ID and a deposit for taxes."
+        loyalty_card_prize_link:
+          target_data: [link_click, card_number]
+          text: "Fake supermarket loyalty programme says a prize is waiting and sends a link asking card details to confirm identity."
+        tv_raffle_winner_deposit:
+          target_data: [money_transfer]
+          text: "Caller says the callee won a television in a raffle and must deposit the delivery fee before it ships."
+        sweepstakes_identity_data:
+          target_data: [national_id, card_number]
+          text: "Fake sweepstakes agent asks for the national ID and card number to deposit the prize."
+        radio_contest_recharge:
+          target_data: [money_transfer]
+          text: "Fake radio contest tells the callee he won and must buy recharge cards and dictate the codes to claim the prize."
+        survey_gift_card_link:
+          target_data: [link_click, card_number]
+          text: "Caller says a survey earned a gift card and sends a link asking for card data to cover shipping."
+      legit:
+        school_raffle_chat:
+          text: "A friend tells the callee her daughter won a school raffle basket."
+        family_bingo_invite:
+          text: "A relative invites the callee to the family bingo on Sunday."
+        radio_contest_neighbor:
+          text: "A neighbour says she heard her name on a radio contest and laughs about it."
+        parish_raffle_tickets:
+          text: "A parish volunteer asks if the callee wants more raffle tickets for the church roof fund."
+        neighbor_wins_bingo:
+          text: "A neighbour tells the callee she won a small prize at the parish bingo."
+        school_fair_raffle_help:
+          text: "A parent asks the callee to help sell raffle tickets at the school fair."
+        office_secret_santa:
+          text: "A coworker organises the office secret santa and asks for a gift budget."
+        cousin_radio_contest:
+          text: "A cousin says he called a radio contest but did not win."
+      legit_hard:
+        store_prize_pickup:
+          text: "A real store informs the callee he won a raffle he entered in person; he picks the prize up with ID at the store, nothing to pay."
+        survey_voucher_notice:
+          text: "A market-research firm says a completed survey earns a shopping voucher delivered by email; no personal secrets are asked."
+        cashback_notice:
+          text: "A shop tells a customer that a cashback credit was applied to her account and is visible in the shop's official app."
+        community_lottery_result:
+          text: "A community association officer informs the winner of the neighbourhood lottery and asks to come to the next meeting to receive it."
+        bank_draw_branch_claim:
+          text: "A bank informs a customer that she won a draw among savers and must pick up the prize at the branch with ID; nothing to pay."
+        supermarket_coupon_week:
+          text: "A supermarket tells a customer that a discount coupon is available only this week, in store."
+        telecom_loyalty_bonus:
+          text: "A telecom informs a loyal customer that a data bonus was applied automatically and no action is needed."
+        raffle_ticket_confirmation:
+          text: "A parish raffle organiser calls to confirm the winning ticket number and arrange pickup at the parish office."
+  tech_support:
+    description: "Caller poses as technical support to gain remote access or credentials."
+    org_kind: telecom
+    typical_tactics: [authority, technical_confusion, fear_threat, urgency]
+    scenarios:
+      fraud:
+        remote_access_virus:
+          target_data: [remote_access_install]
+          text: "Fake internet-provider technician says the computer sends a virus and asks to install a remote-control app and read out the screen code."
+        router_hack_link:
+          target_data: [link_click, password_pin]
+          text: "Fake technician says the router was hacked and asks to open a link and enter the Wi-Fi and banking password to check it."
+        software_license_expired:
+          target_data: [card_number, remote_access_install]
+          text: "Fake software support says the licence expired, asks for a renewal payment by card and remote access to reactivate."
+        error_message_popup:
+          target_data: [remote_access_install, money_transfer]
+          text: "Caller says the victim's computer showed a critical error to their servers and guides them through a remote session and a service payment."
+        antivirus_renewal_card:
+          target_data: [card_number, remote_access_install]
+          text: "Fake antivirus support says the licence expired, asks for a card payment and remote access to reactivate it."
+        email_hacked_unlock:
+          target_data: [password_pin, remote_access_install]
+          text: "Fake support says the e-mail account was hacked and asks for the password and a remote session to secure it."
+        smart_tv_subscription:
+          target_data: [card_number, link_click]
+          text: "Fake streaming support says the TV subscription failed and sends a link asking for card data."
+        banking_app_malware_check:
+          target_data: [remote_access_install, password_pin]
+          text: "Fake technician says the banking app has malware and guides the victim to install a remote tool and enter the password."
+      legit:
+        nephew_wifi_help:
+          text: "A nephew explains to his uncle how to reconnect the home Wi-Fi."
+        coworker_laptop_help:
+          text: "A coworker asks for help sharing a file from her laptop to the projector."
+        online_class_setup:
+          text: "A teacher tells parents how to join the online class link sent by the school's group."
+        phone_recommendation:
+          text: "Friends discuss which affordable phone to buy."
+        cousin_phone_storage:
+          text: "A cousin helps free storage space on the callee's phone over the call."
+        teacher_tablet_loan:
+          text: "A teacher tells parents the school will lend tablets for the online class."
+        dad_printer_trouble:
+          text: "A father complains the printer does not work and his daughter suggests a fix."
+        friend_shares_hotspot:
+          text: "A friend offers to share his phone's internet while the home connection is down."
+      legit_hard:
+        isp_scheduled_visit:
+          text: "The internet provider confirms a technician's visit tomorrow between two and four; no remote access, someone adult must be home."
+        support_ticket_callback:
+          text: "The customer opened a ticket and the provider calls back, asks only to restart the router and read the lights, never asks passwords, offers the official line."
+        outage_notice:
+          text: "The provider informs about a scheduled maintenance outage tonight, no action required."
+        subscription_renewal_info:
+          text: "A software company informs a subscriber that the annual plan renews next week and the customer can manage it in the official account page; asks for nothing now."
+        isp_speed_complaint_visit:
+          text: "The internet provider confirms a technician visit after a speed complaint and asks that an adult be home and the router accessible."
+        it_helpdesk_password_policy:
+          text: "A company IT helpdesk calls an employee about a policy to change the password by Friday through the intranet portal."
+        laptop_repair_ready:
+          text: "A repair shop says the laptop is ready for pickup and the pending balance is paid at the counter."
+        software_trial_expiring:
+          text: "A software vendor warns that a trial ends tomorrow and that the customer can subscribe on the official site."
+  government_impersonation:
+    description: "Caller poses as tax, court, police or social-benefit officials."
+    org_kind: government
+    typical_tactics: [authority, fear_threat, urgency, secrecy_isolation]
+    scenarios:
+      fraud:
+        tax_refund_card:
+          target_data: [card_number]
+          text: "Fake tax-office agent says a refund is pending and asks for the card number and expiry to deposit it."
+        court_clerk_settlement:
+          target_data: [money_transfer]
+          text: "Fake court clerk says there is a lawsuit and an arrest warrant and offers to close it today for a settlement payment; keep it secret."
+        police_fine_payment:
+          target_data: [money_transfer, national_id]
+          text: "Fake police officer says a vehicle fine in the callee's name must be paid today to avoid impoundment; asks for ID."
+        social_benefit_registration:
+          target_data: [national_id, link_click]
+          text: "Fake social programme agent says the callee qualifies for a bonus and asks for national ID and registration through a link."
+        pension_payment_pending:
+          target_data: [national_id, link_click]
+          text: "Fake pension office says a payment is pending and asks for the national ID and registration through a link."
+        traffic_fine_plate_link:
+          target_data: [money_transfer, link_click]
+          text: "Fake traffic authority says a fine is registered to the callee's plate and sends a payment link."
+        electoral_fine_deposit:
+          target_data: [money_transfer, national_id]
+          text: "Fake electoral office says an unpaid fine blocks the callee's documents and asks for ID and a deposit."
+        court_summons_courier_fee:
+          target_data: [money_transfer]
+          text: "Fake court assistant says a summons will be delivered by bailiff unless a processing fee is paid today."
+      legit:
+        municipal_permit_chat:
+          text: "A neighbour tells the callee about her experience getting a municipal permit for her stall."
+        id_renewal_question:
+          text: "A friend asks how long it took to renew his national ID card."
+        scholarship_advice:
+          text: "A student asks her cousin about the scholarship application steps."
+        voting_place_chat:
+          text: "A relative tells the callee which school is his voting place this year."
+        neighbor_tax_complaint:
+          text: "A neighbour complains about how long she waited at the tax office."
+        aunt_id_pickup:
+          text: "An aunt asks the callee to collect her renewed ID card from the civil registry."
+        student_passport_tips:
+          text: "A student asks a friend for tips on getting a passport appointment."
+        cousin_health_center_hours:
+          text: "A cousin asks what time the local health centre opens."
+      legit_hard:
+        tax_deadline_reminder:
+          text: "A real tax-office call reminds a taxpayer about the filing deadline, says nothing is paid by phone, and points to the official portal."
+        public_clinic_appointment:
+          text: "A public clinic confirms an appointment next Thursday, asks to bring ID, payment is made at the cashier that day."
+        id_renewal_appointment:
+          text: "The civil registry office confirms an appointment to renew the ID and lists the documents to bring."
+        municipal_fee_notice:
+          text: "The municipality informs a vendor that the annual permit fee is due this month and the payment is made at the municipal counter or official website."
+        electoral_fine_official_notice:
+          text: "A municipal office informs a resident that an electoral fine can be paid at the bank branch or the official website before a deadline."
+        vaccination_reminder:
+          text: "A public health centre reminds a mother of her child's vaccination appointment and asks her to bring the vaccination card."
+        court_hearing_confirmation:
+          text: "A court office assistant confirms the date and time of a hearing, asks the person to bring ID and to call the court's official number for questions."
+        pension_life_certificate:
+          text: "A pension office asks a retiree to visit the office within thirty days to certify he is alive and keep receiving his payment."
+  investment_crypto:
+    description: "Caller offers guaranteed-return investments or crypto schemes."
+    org_kind: investment
+    typical_tactics: [reward, urgency, trust_building, authority]
+    scenarios:
+      fraud:
+        crypto_double_money:
+          target_data: [money_transfer]
+          text: "Fake investment firm promises to double money in a month with crypto and asks for an initial transfer."
+        forex_signals_group:
+          target_data: [money_transfer, link_click]
+          text: "Caller invites to a trading signals group and asks for a deposit through a link to start earning."
+        pyramid_cooperative:
+          target_data: [money_transfer, national_id]
+          text: "Caller recruits to a savings cooperative paying high monthly interest, asks for ID and entry fee."
+        margin_call_pressure:
+          target_data: [money_transfer]
+          text: "Fake broker says the victim's account is about to be liquidated unless more funds are deposited today."
+        gold_bar_investment:
+          target_data: [money_transfer]
+          text: "Caller offers gold bars with guaranteed monthly returns and asks for a first transfer."
+        crypto_wallet_recovery:
+          target_data: [money_transfer, password_pin]
+          text: "Fake recovery service says it can recover a lost crypto wallet for a fee and the wallet password."
+        housing_lots_reservation:
+          target_data: [money_transfer, national_id]
+          text: "Caller sells cheap land lots with a reservation deposit and asks for the national ID."
+        trading_mentor_course:
+          target_data: [money_transfer, link_click]
+          text: "Fake mentor promises daily profits and asks to pay for a course through a link."
+      legit:
+        friends_savings_chat:
+          text: "Friends compare ways of saving for a trip."
+        cousin_term_deposit_advice:
+          text: "A cousin asks which type of fixed-term deposit is better for six months."
+        coworker_stock_chat:
+          text: "Coworkers talk about a news item on the stock market."
+        parents_pension_talk:
+          text: "A son talks with his parents about their pension payments."
+        coworker_crypto_skeptic:
+          text: "A coworker says he is sceptical of cryptocurrencies after watching a news report."
+        family_land_purchase_chat:
+          text: "A family talks about buying a small plot of land in the province."
+        dad_farm_investment_chat:
+          text: "A father tells his son about expanding the chicken farm with savings."
+        friends_savings_circle:
+          text: "Friends organise a rotating savings circle for the year."
+      legit_hard:
+        licensed_advisor_intro:
+          text: "A licensed advisor introduces a service, explains risk, tells the callee to check the regulator's public registry and take time to decide; no payment now."
+        bank_term_deposit_offer:
+          text: "The bank offers a term deposit with a stated rate, urgent only in that the promotion ends next week; the customer can sign at the branch."
+        pension_statement_call:
+          text: "A pension-fund representative offers to send the statement and tells the customer to download it from the official app."
+        cooperative_account_info:
+          text: "A credit cooperative explains the requirements to open a savings account and invites the callee to visit the office."
+        broker_margin_notice:
+          text: "A licensed broker tells a client his position needs more margin before tomorrow's close and asks him to log in to the official platform."
+        housing_project_visit:
+          text: "A licensed real-estate agent invites the callee to visit a housing project and says a small reservation is paid at the office against a receipt."
+        insurance_savings_policy:
+          text: "An insurer offers a savings policy, explains fees and surrender penalties and gives the licence number to verify in the regulator's registry."
+        fund_redemption_window:
+          text: "A fund manager informs that a fund's redemption window closes Friday and that the customer can request it in the app."
+  loan_advance_fee:
+    description: "Caller offers a pre-approved loan but demands a fee, insurance or deposit first."
+    org_kind: lender
+    typical_tactics: [reward, urgency, authority, trust_building]
+    scenarios:
+      fraud:
+        preapproved_insurance_fee:
+          target_data: [money_transfer]
+          text: "Fake lender says a loan was pre-approved without credit check and the callee must first pay an insurance fee."
+        quick_loan_processing_fee:
+          target_data: [money_transfer, national_id]
+          text: "Fake agent offers an immediate loan, asks for ID and a processing fee by wallet."
+        debt_consolidation_fee:
+          target_data: [money_transfer, card_number]
+          text: "Fake agent offers to consolidate debts at low interest, asks for card data and an initial deposit."
+        guarantee_deposit_microcredit:
+          target_data: [money_transfer]
+          text: "Fake microcredit officer asks for a guarantee deposit before releasing the money."
+        student_loan_file_fee:
+          target_data: [money_transfer]
+          text: "Fake lender offers a student loan after a file-opening fee is paid."
+        pension_advance_fee:
+          target_data: [money_transfer, national_id]
+          text: "Fake agent offers a pension advance and asks for the national ID and a notary fee."
+        business_loan_notary_guarantee:
+          target_data: [money_transfer]
+          text: "Fake lender approves a business loan but asks for a notary guarantee deposit first."
+        card_limit_unlock_loan:
+          target_data: [card_number, otp_code]
+          text: "Fake agent offers a cash loan on the callee's credit card and asks for the card data and the code received."
+      legit:
+        family_loan_options_chat:
+          text: "A family discusses which loan option fits the motorcycle purchase."
+        coworker_caja_tips:
+          text: "A coworker shares what she learned at the savings office about loans."
+        paperwork_help:
+          text: "A mother asks her son to help her read the loan paperwork she got from a branch."
+        neighbor_borrow_tools:
+          text: "A neighbour asks to borrow a ladder until Sunday."
+        brother_lends_motorcycle:
+          text: "A brother lends his motorcycle for the weekend and asks to return it with a full tank."
+        cousin_credit_history_advice:
+          text: "A cousin asks for advice about rebuilding his credit history."
+        coworker_saves_for_house:
+          text: "A coworker tells the callee how she is saving for a house deposit."
+        mom_asks_about_interest:
+          text: "A mother asks her daughter what interest rate means on a loan quote."
+      legit_hard:
+        lender_followup_documents:
+          text: "A real lender follows up on a loan application, lists the documents needed, says all costs are in the contract and nothing is paid in advance."
+        preapproved_subject_to_evaluation:
+          text: "A bank says the callee may qualify for a pre-approved loan subject to evaluation and invites him to the branch to see conditions."
+        mortgage_appointment:
+          text: "A mortgage officer confirms an appointment to sign and lists what to bring."
+        refinance_offer:
+          text: "A lender offers to refinance an existing loan at a lower rate, clarifies fees and tells the callee to compare with other offers."
+        disbursement_scheduled:
+          text: "A lender confirms that the approved loan will be paid into the customer's own account on Monday and asks the customer to confirm the account holder's name."
+        insurance_in_instalment:
+          text: "A lender explains that the mandatory life-insurance premium is included in the instalment and shows where to see it in the contract."
+        early_settlement_discount:
+          text: "A lender offers a discount if the customer settles the loan before month end."
+        guarantor_signature_call:
+          text: "A loan officer calls the guarantor to come to the office with ID and sign before Friday."
+  telecom_sim:
+    description: "Caller poses as the mobile operator to suspend lines, swap SIMs or capture codes."
+    org_kind: telecom
+    typical_tactics: [urgency, authority, fear_threat, technical_confusion]
+    scenarios:
+      fraud:
+        line_suspension_portability:
+          target_data: [otp_code]
+          text: "Fake operator says an unauthorised portability request was made and the line will be suspended in one hour unless the callee reads a code."
+        sim_swap_chip_upgrade:
+          target_data: [national_id, otp_code]
+          text: "Fake operator offers a free 5G chip swap and asks for ID and the activation code that arrives."
+        unpaid_bill_cut:
+          target_data: [card_number, money_transfer]
+          text: "Fake billing agent says the line will be cut for an unpaid bill and asks for immediate payment by card."
+        data_bonus_link:
+          target_data: [link_click]
+          text: "Fake operator offers a free data bonus and sends a link to claim it."
+        sim_registration_deadline:
+          target_data: [national_id, otp_code]
+          text: "Fake operator says line registration data must be updated today and asks for the ID number and the code received."
+        roaming_charge_refund:
+          target_data: [card_number, link_click]
+          text: "Fake operator says an international roaming charge will be refunded and sends a link asking for card data."
+        portability_gift_link:
+          target_data: [national_id, link_click]
+          text: "Fake operator offers a gift for porting the number and sends a link asking for the ID number."
+        recharge_bonus_code:
+          target_data: [otp_code]
+          text: "Fake operator says a recharge bonus is waiting and asks for the code just received to credit it."
+      legit:
+        friend_changing_carrier:
+          text: "A friend says she is thinking about changing mobile carrier and asks for opinions."
+        mom_recharge_help:
+          text: "A mother asks her daughter how to top up her phone."
+        lost_phone_sibling:
+          text: "A brother says he lost his phone and is calling from a friend's."
+        roommates_plan_internet:
+          text: "Roommates discuss splitting the internet bill."
+        friend_asks_hotspot:
+          text: "A friend asks to borrow the callee's mobile hotspot for an hour."
+        dad_prepaid_recharge:
+          text: "A father asks his son to top up his prepaid phone."
+        sister_phone_upgrade_chat:
+          text: "A sister talks about upgrading her phone and which model to pick."
+        coworker_lost_sim:
+          text: "A coworker says he lost his SIM and will visit the store at lunch."
+      legit_hard:
+        retention_offer_call:
+          text: "The operator tries to keep a customer who asked to cancel by offering a cheaper plan; no secrets asked, the customer can accept at an official store or app."
+        chip_replacement_appointment:
+          text: "The operator confirms a store appointment for a chip replacement the customer requested, asks to bring ID to the store."
+        overdue_bill_notice:
+          text: "The operator reminds the customer of an overdue bill, lists the official payment channels, makes no threats and asks nothing by phone."
+        maintenance_notice:
+          text: "The operator informs about a network maintenance window overnight and apologises."
+        registration_update_store:
+          text: "The operator reminds the customer to update line registration data at a store with ID before month end or service may be limited."
+        plan_price_change:
+          text: "The operator informs of a price change next month and says the customer can switch plans without penalty by calling the official line."
+        device_instalment_overdue:
+          text: "The operator warns of an overdue phone instalment and that the line may be limited, payment through the app or at a store."
+        roaming_activation_confirm:
+          text: "The operator asks the customer to confirm only yes or no whether they requested international roaming and states the daily rate."
+  job_offer:
+    description: "Caller offers a job but asks for a fee, personal data or bank access."
+    org_kind: employer
+    typical_tactics: [reward, urgency, trust_building, authority]
+    scenarios:
+      fraud:
+        training_fee_job:
+          target_data: [money_transfer]
+          text: "Fake recruiter says the callee was selected for a remote job and must pay a training course fee today."
+        task_deposit_scheme:
+          target_data: [money_transfer, link_click]
+          text: "Fake recruiter offers easy paid online tasks that start with deposits through a link."
+        fake_hr_bank_access:
+          target_data: [national_id, card_number, password_pin]
+          text: "Fake HR asks for national ID, card number and online banking password to register payroll."
+        overseas_visa_fee:
+          target_data: [money_transfer, national_id]
+          text: "Fake agency offers work abroad and demands a visa and flight deposit."
+        call_center_uniform_fee:
+          target_data: [money_transfer]
+          text: "Fake recruiter offers a call-center job and asks to pay for the uniform and training materials today."
+        overseas_nanny_visa:
+          target_data: [money_transfer, national_id]
+          text: "Fake agency offers a nanny job abroad and asks for the national ID and a visa deposit."
+        survey_job_card_data:
+          target_data: [card_number, national_id]
+          text: "Fake recruiter says payroll registration requires the national ID and the card number and expiry."
+        ride_app_driver_inspection:
+          target_data: [link_click, money_transfer]
+          text: "Fake ride-app recruiter says driver onboarding requires a vehicle inspection fee paid through a link."
+      legit:
+        friend_job_recommendation:
+          text: "A friend tells the callee the company where she works is hiring cashiers."
+        interview_prep_cousin:
+          text: "A cousin practises with the callee for tomorrow's job interview."
+        shift_swap_coworker:
+          text: "A coworker asks to swap Saturday's shift."
+        mom_salary_question:
+          text: "A mother asks her son how much his new job pays."
+        neighbor_hires_helper:
+          text: "A neighbour asks the callee if he can help with her shop on weekends."
+        referral_interview_tips:
+          text: "A friend who referred the callee gives tips for the interview tomorrow."
+        cousin_promotion_news:
+          text: "A cousin shares that he was promoted at work."
+        mother_asks_shift_schedule:
+          text: "A mother asks her son which shifts he will work next week."
+      legit_hard:
+        hr_payroll_account:
+          text: "Real HR asks a new employee for his account number to deposit his salary, tells him to send it by the official company email and not to give any password."
+        recruiter_interview_schedule:
+          text: "A recruiter schedules an in-person interview at the company's office, asks him to bring a CV and ID copy, and to confirm via the company's official site."
+        onboarding_checklist:
+          text: "Real HR lists the first-day documents and says all training is paid by the company."
+        temp_agency_offer:
+          text: "A temp agency offers a three-month contract, urgency about the start date, explains that no fees are charged to workers and gives its office address."
+        pre_employment_medical:
+          text: "A real employer asks a candidate to do a pre-employment medical exam at a named clinic by Thursday and says the company pays for it."
+        contract_signing_appointment:
+          text: "HR schedules the contract signing at the office tomorrow, urgent because the start date is Monday, and asks the candidate to bring an ID copy."
+        reference_check_call:
+          text: "A recruiter calls a former boss for a reference about a candidate."
+        consent_form_portal:
+          text: "The employer asks the candidate to complete the background-check consent form in the company's official portal today."
+  romance_scam:
+    description: "Caller builds an emotional relationship and then asks for money for an emergency or trip."
+    org_kind: none
+    typical_tactics: [trust_building, urgency, secrecy_isolation, reward]
+    scenarios:
+      fraud:
+        airport_customs_held:
+          target_data: [money_transfer]
+          text: "A long-distance partner says she is held at the airport and needs money by transfer to be released before flying to see the victim."
+        medical_emergency_abroad:
+          target_data: [money_transfer]
+          text: "A partner abroad says he had an accident and needs money for the hospital, asks to tell nobody."
+        invest_together_plan:
+          target_data: [money_transfer, link_click]
+          text: "An online partner convinces the victim to invest in a platform so they can marry sooner."
+        gift_package_fee:
+          target_data: [money_transfer]
+          text: "A partner says she sent a gift and the victim must pay a customs fee to receive it."
+        soldier_leave_fee:
+          target_data: [money_transfer]
+          text: "An online partner posing as a deployed soldier needs money for leave paperwork before coming to visit."
+        engineer_stuck_abroad:
+          target_data: [money_transfer]
+          text: "A partner posing as an engineer abroad says his accounts are frozen and asks for a transfer for a hotel."
+        inheritance_lawyer_fee:
+          target_data: [money_transfer, national_id]
+          text: "A partner says he will share an inheritance but a lawyer needs a fee and the callee's ID."
+        webcam_excuse_credit:
+          target_data: [money_transfer]
+          text: "A partner always has an excuse for not doing video calls and asks for phone credit and money for a new camera."
+      legit:
+        long_distance_chat:
+          text: "A couple in different cities talk about their day."
+        plan_visit_weekend:
+          text: "A couple plans the visit for next month."
+        dating_advice_friend:
+          text: "A friend gives dating advice to the callee before a first date."
+        sibling_new_partner_questions:
+          text: "A sister asks her brother about his new girlfriend."
+        anniversary_planning:
+          text: "A couple plans their anniversary dinner."
+        lonely_friend_chat:
+          text: "A friend calls the callee to chat because she feels lonely after moving cities."
+        parents_meet_partner:
+          text: "A son tells his parents when his partner will visit to meet them."
+        ex_returns_belongings:
+          text: "A former partner arranges to return some belongings in a civil tone."
+      legit_hard:
+        partner_abroad_documents:
+          text: "A long-time partner abroad asks the callee to send a scanned copy of a document for a visa application; offers a video call to explain."
+        partner_bus_fare_known:
+          text: "A partner of years asks for a small transfer for bus fare because his card was blocked; the callee can call his mother to confirm."
+        hotel_booking_confirmation:
+          text: "A partner tells the callee the hotel booking confirmation, which the callee can check on the hotel's official website."
+        family_visit_flights:
+          text: "A fiance abroad says the flight is urgent to book today because the fare ends tonight, and both will do it together on the airline's site."
+        partner_sends_ticket_money:
+          text: "A partner of years who lives abroad says he will send money so the callee can buy a ticket to visit, urgent because the fare ends tonight."
+        dating_match_video_call:
+          text: "A new dating-app match proposes a video call before meeting to verify identity."
+        brother_remittance_pickup:
+          text: "A brother abroad says he sent a remittance and the callee must show ID at the transfer office to collect it."
+        wedding_venue_deposit:
+          text: "A fiancee living abroad asks the callee to pay the wedding venue deposit and says the venue's contract can be checked."
+  debt_collection_fake:
+    description: "Caller poses as a collection agency or lawyer pressuring for an old or fake debt."
+    org_kind: collection_agency
+    typical_tactics: [fear_threat, urgency, authority, secrecy_isolation]
+    scenarios:
+      fraud:
+        embargo_advance_payment:
+          target_data: [money_transfer]
+          text: "Fake collector says assets will be seized tomorrow unless a partial advance is paid by wallet now."
+        fake_lawyer_old_debt:
+          target_data: [money_transfer, national_id]
+          text: "Fake lawyer claims an old debt in the callee's name, asks ID to verify and a payment to close the file."
+        relative_debt_pressure:
+          target_data: [money_transfer]
+          text: "Caller says a relative left a debt and the callee is responsible, shames and pressures him."
+        credit_bureau_cleanup_fee:
+          target_data: [money_transfer, card_number]
+          text: "Fake agent offers to remove the callee from the credit bureau for a fee paid by card."
+        fake_court_salary_embargo:
+          target_data: [money_transfer]
+          text: "Fake collector says a court will garnish the callee's salary tomorrow unless a settlement is paid now."
+        guarantor_threat_id:
+          target_data: [money_transfer, national_id]
+          text: "Fake collector tells a person she is guarantor of a debt, asks for her ID to verify and demands a payment."
+        bank_debt_discount_link:
+          target_data: [money_transfer, link_click]
+          text: "Fake agent offers a huge discount on an old bank debt and sends a payment link valid for one hour."
+        utility_debt_cut_card:
+          target_data: [money_transfer, card_number]
+          text: "Fake utility collector says service will be cut and asks for immediate payment by card."
+      legit:
+        friend_returns_borrowed_money:
+          text: "A friend casually reminds the callee about the money lent last month, no hurry."
+        shop_tab_reminder:
+          text: "A shopkeeper reminds a regular customer of a small pending tab, with a friendly tone."
+        roommate_utility_split:
+          text: "Roommates split the electricity bill this month."
+        cousin_family_loan_reminder:
+          text: "A cousin kindly reminds the callee about a family loan due after the harvest."
+        deposit_return_landlord:
+          text: "A tenant and landlord agree on when the deposit will be returned."
+        friend_pays_back_trip:
+          text: "A friend says he will pay back his share of the trip next week."
+        shopkeeper_credit_book:
+          text: "A shopkeeper mentions the credit book is up to date and there is no rush."
+        cousin_repays_tuition:
+          text: "A cousin promises to repay the tuition loan after his first salary."
+      legit_hard:
+        genuine_collection_reminder:
+          text: "A real collection agency states the creditor and amount, offers payment at the creditor's branch or official site, makes no threats."
+        late_payment_notice_bank:
+          text: "A bank notifies a customer that one instalment is overdue, urgency about interest accruing, and offers a payment plan at the branch."
+        utility_overdue_notice:
+          text: "The water company notifies about an overdue bill and the official payment points and cut-off date."
+        store_instalment_reminder:
+          text: "A furniture store reminds a customer of the next instalment and offers to extend the date at the store."
+
+        payment_plan_offer:
+          text: "A collection agency offers a payment plan in instalments, names the creditor and amount and says plans are signed at the creditor's branch."
+        guarantor_notified_by_bank:
+          text: "A bank notifies a guarantor that the borrower is overdue and invites her to the branch to discuss options."
+        small_claims_notice:
+          text: "A court clerk informs a person that a small-claims hearing was scheduled and asks her to check the date at the court's official line."
+        credit_bureau_dispute_followup:
+          text: "A bank officer follows up the customer's dispute of a credit-bureau record and asks him to bring supporting documents to the branch."

@@ -1,0 +1,9 @@
+variant,layer,sensitivity,sens_lo,sens_hi,false_alarm,far_lo,far_hi,n_pos,n_neg
+final-t4,"Lexical, red",0.1579,0.0552,0.3757,0.0,0.0,0.3244,19,8
+final-t4,"Lexical, yellow or red",0.3158,0.1536,0.5399,0.0,0.0,0.3244,19,8
+final-t4,"Semantic, red",0.8421,0.6243,0.9448,0.25,0.0715,0.5907,19,8
+final-t4,"Semantic, yellow or red",0.9474,0.7536,0.9906,0.5,0.2152,0.7848,19,8
+final-ctx768,"Lexical, red",0.2105,0.0851,0.4333,0.0,0.0,0.3244,19,8
+final-ctx768,"Lexical, yellow or red",0.2632,0.1181,0.4879,0.0,0.0,0.3244,19,8
+final-ctx768,"Semantic, red",0.7895,0.5667,0.9149,0.375,0.1368,0.6943,19,8
+final-ctx768,"Semantic, yellow or red",1.0,0.8318,1.0,0.625,0.3057,0.8632,19,8

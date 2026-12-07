@@ -1,0 +1,33 @@
+{
+  "scenarios_requested": 6,
+  "accepted": 6,
+  "failed": 0,
+  "failed_by_reason": {},
+  "candidates": 1,
+  "concurrency": 3,
+  "seed": 9001,
+  "model": "gemini-3.5-flash-lite",
+  "critic_model": null,
+  "prompt_version": "p9",
+  "wall_seconds": 8.341406799998367,
+  "generator_calls": 6,
+  "critic_calls": 0,
+  "generator_tokens": {
+    "prompt": 10850,
+    "output": 4018,
+    "thoughts": 0,
+    "total": 14868
+  },
+  "critic_tokens": {
+    "prompt": 0,
+    "output": 0,
+    "thoughts": 0,
+    "total": 0
+  },
+  "generator_outcomes": {
+    "ok": 6
+  },
+  "rejection_rate": 0.0,
+  "critic_outcomes": {},
+  "rejection_issue_codes": {}
+}

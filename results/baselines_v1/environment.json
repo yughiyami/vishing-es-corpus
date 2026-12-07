@@ -1,0 +1,28 @@
+{
+  "environment": {
+    "python": "3.13.14",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "scikit-learn": "1.9.0",
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "torch": "2.12.1",
+    "sentence-transformers": "5.6.0",
+    "transformers": "5.12.1"
+  },
+  "seeds": {
+    "split": 13,
+    "bootstrap": 13,
+    "noise": 13,
+    "label_shuffle": 7,
+    "label_shuffle_repeats": 5
+  },
+  "corpus": {
+    "file": "dialogues.jsonl",
+    "sha256": "8b2df963717e0032ae6eaaab8433d73c32094f050323e236595b41fb28494a7d",
+    "n_records": 3977
+  },
+  "command": "python tools/run_baselines.py --corpus corpus_v1/dialogues.jsonl --out results/baselines_v1",
+  "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 snapshot e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "skipped": {}
+}

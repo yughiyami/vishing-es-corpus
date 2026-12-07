@@ -1,0 +1,13 @@
+variant,wer,wer_ci_lo,wer_ci_hi,key_hits,key_total,key_fraud_hits,key_fraud_total,wer_source_file
+seg/analytic,0.5305,0.4862,0.575,64,141,42,101,0.53
+seg/analytic+level,0.5363,0.4906,0.5814,61,141,42,101,0.536
+seg/calibrated,0.5198,0.474,0.5648,64,141,44,101,0.52
+seg/calibrated+level,0.5315,0.4865,0.5768,64,141,45,101,0.531
+stream/analytic,0.5508,0.5074,0.5939,58,141,40,101,0.551
+stream/analytic+level,0.5576,0.5161,0.5983,63,141,40,101,0.558
+stream/calibrated,0.547,0.5025,0.5904,58,141,40,101,0.547
+stream/calibrated+level,0.5566,0.5139,0.5982,62,141,40,101,0.557
+whole/analytic,0.5402,0.491,0.5894,60,141,38,101,0.54
+whole/analytic+level,0.5518,0.499,0.6042,51,141,31,101,0.552
+whole/calibrated,0.5421,0.4944,0.5906,60,141,40,101,0.542
+whole/calibrated+level,0.5479,0.4967,0.5985,52,141,33,101,0.548

@@ -1,0 +1,2 @@
+# Store every file byte-for-byte: the corpus checksum in README.md depends on it.
+* -text

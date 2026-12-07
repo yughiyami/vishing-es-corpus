@@ -1,0 +1,242 @@
+{
+  "splits": {
+    "counts": {
+      "train": {
+        "total": 1585,
+        "fraud": 639,
+        "legit": 476,
+        "legit_hard": 470
+      },
+      "dev": {
+        "total": 799,
+        "fraud": 320,
+        "legit": 240,
+        "legit_hard": 239
+      },
+      "test": {
+        "total": 796,
+        "fraud": 317,
+        "legit": 239,
+        "legit_hard": 240
+      },
+      "test_unseen_family": {
+        "total": 797,
+        "fraud": 318,
+        "legit": 239,
+        "legit_hard": 240
+      }
+    },
+    "unseen_domains": [
+      "extortion_threat",
+      "payment_app_support",
+      "romance_scam"
+    ],
+    "params": {
+      "seed": 13,
+      "n_unseen_families": 3,
+      "dev_frac": 0.25,
+      "test_frac": 0.25,
+      "group_unit": "story = (label, domain, scenario_id)",
+      "strata": "(label, domain)"
+    },
+    "stories": 288
+  },
+  "leakage": {
+    "n_records": 3977,
+    "group_overlap": {
+      "story": {
+        "groups": 360,
+        "straddling": 0,
+        "examples": []
+      },
+      "cell": {
+        "groups": 1638,
+        "straddling": 0,
+        "examples": []
+      },
+      "scenario_id": {
+        "groups": 360,
+        "straddling": 0,
+        "examples": []
+      },
+      "domain": {
+        "groups": 15,
+        "straddling": 12,
+        "examples": [
+          [
+            "bank_impersonation",
+            [
+              "dev",
+              "test",
+              "train"
+            ]
+          ],
+          [
+            "debt_collection_fake",
+            [
+              "dev",
+              "test",
+              "train"
+            ]
+          ],
+          [
+            "delivery_customs_fee",
+            [
+              "dev",
+              "test",
+              "train"
+            ]
+          ],
+          [
+            "family_emergency",
+            [
+              "dev",
+              "test",
+              "train"
+            ]
+          ],
+          [
+            "government_impersonation",
+            [
+              "dev",
+              "test",
+              "train"
+            ]
+          ]
+        ]
+      }
+    },
+    "near_duplicates": {
+      "0.50": {
+        "threshold": 0.5,
+        "shingle": 2,
+        "pairs_total": 0,
+        "pairs_within_split": 0,
+        "pairs_across_splits": 0,
+        "pairs_by_split_pair": {},
+        "max_jaccard_across_splits": 0.0,
+        "cross": {
+          "dev": {
+            "n": 799,
+            "with_near_duplicate_in_train": 0,
+            "rate": 0.0
+          },
+          "test": {
+            "n": 796,
+            "with_near_duplicate_in_train": 0,
+            "rate": 0.0
+          },
+          "test_unseen_family": {
+            "n": 797,
+            "with_near_duplicate_in_train": 0,
+            "rate": 0.0
+          }
+        }
+      },
+      "0.70": {
+        "threshold": 0.7,
+        "shingle": 2,
+        "pairs_total": 0,
+        "pairs_within_split": 0,
+        "pairs_across_splits": 0,
+        "pairs_by_split_pair": {},
+        "max_jaccard_across_splits": 0.0,
+        "cross": {
+          "dev": {
+            "n": 799,
+            "with_near_duplicate_in_train": 0,
+            "rate": 0.0
+          },
+          "test": {
+            "n": 796,
+            "with_near_duplicate_in_train": 0,
+            "rate": 0.0
+          },
+          "test_unseen_family": {
+            "n": 797,
+            "with_near_duplicate_in_train": 0,
+            "rate": 0.0
+          }
+        }
+      }
+    },
+    "entity_overlap_informational": {
+      "caller_name": {
+        "distinct_in_train": 439,
+        "test_share_seen_in_train": 0.9773869346733668
+      },
+      "callee_name": {
+        "distinct_in_train": 432,
+        "test_share_seen_in_train": 0.9660804020100503
+      },
+      "org_name": {
+        "distinct_in_train": 31,
+        "test_share_seen_in_train": 1.0
+      }
+    },
+    "native_split_field_overlap": {
+      "story": {
+        "groups": 360,
+        "straddling": 0,
+        "examples": []
+      },
+      "cell": {
+        "groups": 1638,
+        "straddling": 0,
+        "examples": []
+      },
+      "scenario_id": {
+        "groups": 360,
+        "straddling": 0,
+        "examples": []
+      },
+      "domain": {
+        "groups": 15,
+        "straddling": 15,
+        "examples": [
+          [
+            "bank_impersonation",
+            [
+              "dev",
+              "test",
+              "train"
+            ]
+          ],
+          [
+            "debt_collection_fake",
+            [
+              "dev",
+              "test",
+              "train"
+            ]
+          ],
+          [
+            "delivery_customs_fee",
+            [
+              "dev",
+              "test",
+              "train"
+            ]
+          ],
+          [
+            "extortion_threat",
+            [
+              "dev",
+              "test",
+              "train"
+            ]
+          ],
+          [
+            "family_emergency",
+            [
+              "dev",
+              "test",
+              "train"
+            ]
+          ]
+        ]
+      }
+    },
+    "controlled_group_overlap_is_zero": true
+  }
+}

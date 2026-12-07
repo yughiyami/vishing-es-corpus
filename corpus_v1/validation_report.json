@@ -1,0 +1,400 @@
+{
+  "n": 3977,
+  "parse_errors": [],
+  "errors": [],
+  "legacy_v1": false,
+  "valid_n": 3977,
+  "schema_errors": [],
+  "schema_error_records": 0,
+  "duplicate_ids": [],
+  "semantic_issue_codes": {},
+  "semantic_issues": [],
+  "flagged_entities": {},
+  "flagged_entity_records": 0,
+  "leakage": {
+    "story_straddle": [],
+    "cell_straddle": [],
+    "split_mismatch": [],
+    "unknown_story": []
+  },
+  "label_counts": {
+    "fraud": 1594,
+    "legit": 1194,
+    "legit_hard": 1189
+  },
+  "label_share": {
+    "fraud": 0.40080462660296706,
+    "legit": 0.3002263012320845,
+    "legit_hard": 0.29896907216494845
+  },
+  "domain_label_counts": {
+    "bank_impersonation": {
+      "fraud": 106,
+      "legit": 80,
+      "legit_hard": 73
+    },
+    "debt_collection_fake": {
+      "fraud": 105,
+      "legit": 80,
+      "legit_hard": 79
+    },
+    "delivery_customs_fee": {
+      "fraud": 107,
+      "legit": 80,
+      "legit_hard": 80
+    },
+    "extortion_threat": {
+      "fraud": 106,
+      "legit": 80,
+      "legit_hard": 80
+    },
+    "family_emergency": {
+      "fraud": 107,
+      "legit_hard": 80,
+      "legit": 79
+    },
+    "government_impersonation": {
+      "legit_hard": 80,
+      "fraud": 106,
+      "legit": 79
+    },
+    "investment_crypto": {
+      "legit_hard": 79,
+      "fraud": 107,
+      "legit": 80
+    },
+    "job_offer": {
+      "fraud": 106,
+      "legit": 79,
+      "legit_hard": 79
+    },
+    "loan_advance_fee": {
+      "legit": 80,
+      "fraud": 107,
+      "legit_hard": 80
+    },
+    "payment_app_support": {
+      "legit": 80,
+      "legit_hard": 80,
+      "fraud": 106
+    },
+    "prize_lottery": {
+      "legit_hard": 80,
+      "fraud": 106,
+      "legit": 80
+    },
+    "romance_scam": {
+      "legit": 79,
+      "fraud": 106,
+      "legit_hard": 80
+    },
+    "tech_support": {
+      "legit_hard": 80,
+      "fraud": 106,
+      "legit": 80
+    },
+    "telecom_sim": {
+      "fraud": 106,
+      "legit_hard": 80,
+      "legit": 79
+    },
+    "virtual_kidnapping": {
+      "legit_hard": 79,
+      "legit": 79,
+      "fraud": 107
+    }
+  },
+  "split_label_counts": {
+    "dev": {
+      "fraud": 397,
+      "legit_hard": 291,
+      "legit": 299
+    },
+    "test": {
+      "fraud": 398,
+      "legit": 300,
+      "legit_hard": 300
+    },
+    "train": {
+      "legit": 595,
+      "legit_hard": 598,
+      "fraud": 799
+    }
+  },
+  "victim_behavior_counts": {
+    "compliant": 1921,
+    "hesitant": 1184,
+    "hangs_up": 347,
+    "resistant": 525
+  },
+  "tactic_counts": {
+    "authority": 774,
+    "trust_building": 576,
+    "fear_threat": 642,
+    "technical_confusion": 535,
+    "reward": 571,
+    "urgency": 913,
+    "secrecy_isolation": 648
+  },
+  "target_counts": {
+    "money_transfer": 1105,
+    "national_id": 288,
+    "none": 2383,
+    "otp_code": 158,
+    "card_number": 306,
+    "password_pin": 172,
+    "remote_access_install": 91,
+    "link_click": 359
+  },
+  "axis_caller_gender": {
+    "male": 1974,
+    "female": 2003
+  },
+  "axis_victim_age_band": {
+    "50-64": 948,
+    "65+": 994,
+    "18-29": 1054,
+    "30-49": 981
+  },
+  "axis_region": {
+    "amazonia": 981,
+    "andes_sur": 989,
+    "costa_norte": 975,
+    "lima": 1032
+  },
+  "axis_formality": {
+    "neutral": 1287,
+    "informal": 1355,
+    "formal": 1335
+  },
+  "axis_length_band": {
+    "medium": 1775,
+    "long": 1330,
+    "short": 872
+  },
+  "fraud_signal_turn": {
+    "min": 1,
+    "p10": 3.0,
+    "p25": 5.0,
+    "median": 6.0,
+    "mean": 6.861355081555835,
+    "p75": 9.0,
+    "p90": 11.0,
+    "max": 26
+  },
+  "fraud_signal_turn_rule": {
+    "min": 1,
+    "p10": 3.0,
+    "p25": 5.0,
+    "median": 6.0,
+    "mean": 6.977867203219316,
+    "p75": 9.0,
+    "p90": 11.0,
+    "max": 27
+  },
+  "signal_agreement": {
+    "fraud_records": 1594,
+    "exact": 844,
+    "within_1": 1259,
+    "rule_none": 103,
+    "model_earlier": 316,
+    "rule_earlier": 331
+  },
+  "turn_count": {
+    "min": 4,
+    "p10": 7.0,
+    "p25": 10.0,
+    "median": 13.0,
+    "mean": 15.220015086748806,
+    "p75": 20.0,
+    "p90": 26.0,
+    "max": 42
+  },
+  "length": {
+    "min": 57,
+    "p10": 103.0,
+    "p25": 147.0,
+    "median": 216.0,
+    "mean": 243.27131003268795,
+    "p75": 314.0,
+    "p90": 428.4000000000001,
+    "max": 774
+  },
+  "duration": {
+    "mean_seconds": 97.30852401307519,
+    "min_seconds": 22.8,
+    "max_seconds": 309.6,
+    "median_seconds": 86.4,
+    "total_hours": 107.49888888888889,
+    "wpm": 150
+  },
+  "band_compliance": {
+    "short": {
+      "ok": 872
+    },
+    "medium": {
+      "ok": 1775
+    },
+    "long": {
+      "ok": 1330
+    }
+  },
+  "length_by_label": {
+    "fraud": {
+      "min": 66,
+      "p10": 109.0,
+      "p25": 157.0,
+      "median": 236.0,
+      "mean": 271.53074027603515,
+      "p75": 365.0,
+      "p90": 497.0,
+      "max": 774
+    },
+    "legit": {
+      "min": 57,
+      "p10": 91.0,
+      "p25": 131.0,
+      "median": 185.0,
+      "mean": 210.10636515912898,
+      "p75": 280.75,
+      "p90": 352.0,
+      "max": 600
+    },
+    "legit_hard": {
+      "min": 64,
+      "p10": 107.0,
+      "p25": 155.0,
+      "median": 213.0,
+      "mean": 238.69049621530698,
+      "p75": 315.0,
+      "p90": 408.20000000000005,
+      "max": 636
+    }
+  },
+  "alternation": {
+    "records_with_violations": 0,
+    "violations": 0
+  },
+  "disclaimer": {
+    "legit_hard": 1189,
+    "with_disclaimer": 22
+  },
+  "fraud_endings": {
+    "fraud": 1594,
+    "ending_in_refusal": 341,
+    "by_behavior": {
+      "compliant": {
+        "n": 554,
+        "refusal": 0
+      },
+      "hesitant": {
+        "n": 496,
+        "refusal": 84
+      },
+      "resistant": {
+        "n": 304,
+        "refusal": 183
+      },
+      "hangs_up": {
+        "n": 240,
+        "refusal": 74
+      }
+    },
+    "victim_advice_records": 0
+  },
+  "openings": {
+    "n": 3977,
+    "distinct_first_turns": 730,
+    "distinct_first_3_words": 130,
+    "alo_in_first_turn": 922
+  },
+  "fillers": {
+    "counts": {
+      "mmm": 3548,
+      "digamos": 702,
+      "bueno": 2805,
+      "eh": 1319,
+      "a ver": 4932,
+      "nomas": 181,
+      "pues": 194,
+      "mira": 503,
+      "oye": 677,
+      "o sea": 147,
+      "pe": 99,
+      "este": 48,
+      "ah ya": 53,
+      "ya pues": 5
+    },
+    "distinct_in_corpus": 14,
+    "mean_distinct_per_dialogue": 2.9238119185315563,
+    "per_100_words": 1.572419353171609,
+    "interruption_share": 0.3975358310284134
+  },
+  "org_mentions": {
+    "mean_per_dialogue": 0.8144329896907216,
+    "records_with_any": 2749
+  },
+  "critic": {
+    "n": 0
+  },
+  "markers": {
+    "shares": {
+      "ahorita": 0.049031933618305254,
+      "pues": 0.04878048780487805,
+      "pe": 0.024893135529293436,
+      "nomas": 0.04551169223032436,
+      "este": 0.012069399044505909,
+      "o sea": 0.03696253457379935,
+      "ya pues": 0.001257229067136032
+    },
+    "threshold": 0.25,
+    "flagged": [],
+    "max_uses_in_one_dialogue": {
+      "ahorita": 1,
+      "pues": 1,
+      "pe": 1,
+      "nomas": 1,
+      "este": 1,
+      "o sea": 1,
+      "ya pues": 1
+    }
+  },
+  "verification": {
+    "by_label": {},
+    "codes": {},
+    "ids": [],
+    "requested": {
+      "none": 2256,
+      "non_secret": 127
+    }
+  },
+  "style_warnings": {
+    "verification_records": 0,
+    "coinage_records": 0,
+    "number_rule_records": 0
+  },
+  "plot_devices": {
+    "linear": 198,
+    "multi_stage_ask": 212,
+    "callback_deflect": 192,
+    "supervisor_joins": 186,
+    "partial_true_data": 217,
+    "misunderstanding_reexplain": 188,
+    "failed_first_attempt": 207,
+    "small_talk_first": 194
+  },
+  "legit_hard_official_channel": {
+    "with_channel": 1098,
+    "total": 1189
+  },
+  "near_duplicates": {
+    "threshold": 0.5,
+    "shingle": 2,
+    "pairs_within_split": 0,
+    "pairs_across_splits": 0,
+    "records_involved": 0,
+    "rate": 0.0,
+    "top_pairs": []
+  },
+  "error_count": 0
+}

@@ -1,0 +1,18 @@
+pair_id,comparison,system_a,system_b,delta_wer,lo,hi,poi,p_boot,sign_a_better,sign_b_better,sign_ties,p_sign,p_wilcoxon,delta_key,key_lo,key_hi,holm_p_boot,verdict_ci
+1,"Whisper small q5_1 vs base, same phone and settings",a71_small_q5,a71_base_b1,-0.1384,-0.191,-0.0897,1.0,0.0001,24,2,1,0.0,0.0001,0.156,0.0759,0.2378,0.0017,significant (A lower WER)
+2,Phone 1 base: beam 5 + full ctx vs beam 1 + ctx 768,phone1_base_b5,phone1_base_b1,-0.0542,-0.0876,-0.0236,0.9998,0.0004,16,5,6,0.0266,0.0024,0.0709,0.0213,0.125,0.0036,significant (A lower WER)
+3,"F1 greedy vs phone base (beam 5, full ctx)",f1_greedy,phone1_base_b5,0.0794,0.0361,0.1246,0.0005,0.001,5,22,0,0.0015,0.0015,-0.0426,-0.1143,0.0284,0.008,significant (B lower WER)
+4,"F1 greedy vs phone base (beam 1, ctx 768)",f1_greedy,phone1_base_b1,0.0252,-0.018,0.0665,0.1205,0.2494,7,16,4,0.0931,0.0727,0.0284,-0.0486,0.1079,0.7482,not significant
+5,Phone small q5_1 vs F1 greedy,a71_small_q5,f1_greedy,-0.1636,-0.1996,-0.1289,1.0,0.0001,26,0,1,0.0,0.0,0.1277,0.0493,0.2098,0.0017,significant (A lower WER)
+6,PC small vs PC base,pc_small,pc_base,-0.1113,-0.1755,-0.0538,1.0,0.0001,23,4,0,0.0003,0.0005,0.0638,-0.0072,0.1361,0.0017,significant (A lower WER)
+7,PC medium vs PC small,pc_medium,pc_small,-0.0029,-0.0447,0.0385,0.5506,0.9172,13,9,5,0.5235,0.8202,0.1277,0.0559,0.2071,1.0,not significant
+8,PC base vs phone base (beam 5): runtime/segmentation effect,pc_base,phone1_base_b5,-0.06,-0.1087,-0.0069,0.9865,0.0284,19,6,2,0.0146,0.037,0.1206,0.0493,0.1958,0.142,significant (A lower WER)
+9,"PC small (fp, int8) vs phone small q5_1",pc_small,a71_small_q5,-0.0871,-0.1474,-0.0251,0.9963,0.0078,19,6,2,0.0146,0.0049,0.0993,0.0294,0.1714,0.0468,significant (A lower WER)
+10,F1 greedy vs PC base,f1_greedy,pc_base,0.1394,0.0904,0.1813,0.0,0.0001,3,22,2,0.0002,0.0003,-0.1631,-0.2429,-0.0803,0.0017,significant (B lower WER)
+11,"F1 + lexicon vs F1 greedy, same int8 engine (decoder effect only)",f1_lex_analytic,f1_eng_greedy_analytic,-0.06,-0.0792,-0.0421,1.0,0.0001,22,0,5,0.0,0.0,0.0,-0.058,0.058,0.0017,significant (A lower WER)
+12,F1 + lexicon (int8 engine) vs F1 greedy (float PyTorch),f1_lex_analytic,f1_greedy,-0.0639,-0.0847,-0.044,1.0,0.0001,22,1,4,0.0,0.0,0.0142,-0.05,0.0845,0.0017,significant (A lower WER)
+13,"F1 + lexicon vs phone base (beam 5, full ctx)",f1_lex_analytic,phone1_base_b5,0.0155,-0.0336,0.0644,0.25,0.513,10,13,4,0.6776,0.3777,-0.0284,-0.1197,0.0608,1.0,not significant
+14,"F1 + lexicon vs phone base (beam 1, ctx 768)",f1_lex_analytic,phone1_base_b1,-0.0387,-0.0854,0.0066,0.9515,0.1014,16,10,1,0.3269,0.1996,0.0426,-0.053,0.1379,0.4056,not significant
+15,F1 + lexicon vs phone small q5_1,f1_lex_analytic,a71_small_q5,0.0997,0.0629,0.1376,0.0,0.0001,4,22,1,0.0005,0.0002,-0.1135,-0.2042,-0.0276,0.0017,significant (B lower WER)
+16,F1 + lexicon vs PC small,f1_lex_analytic,pc_small,0.1868,0.1338,0.2372,0.0,0.0001,2,25,0,0.0,0.0,-0.2128,-0.2993,-0.1277,0.0017,significant (B lower WER)
+17,F1 + lexicon vs PC base,f1_lex_analytic,pc_base,0.0755,0.0233,0.1174,0.0029,0.0062,6,21,0,0.0059,0.0014,-0.1489,-0.2465,-0.0556,0.0434,significant (B lower WER)

@@ -1,0 +1,269 @@
+{
+  "n": 60,
+  "parse_errors": [],
+  "errors": [],
+  "valid_n": 60,
+  "schema_errors": [],
+  "schema_error_records": 0,
+  "duplicate_ids": [],
+  "semantic_issue_codes": {},
+  "semantic_issues": [],
+  "flagged_entities": {},
+  "flagged_entity_records": 0,
+  "leakage": {
+    "story_straddle": [],
+    "cell_straddle": [],
+    "split_mismatch": [],
+    "unknown_story": []
+  },
+  "label_counts": {
+    "legit": 20,
+    "fraud": 20,
+    "legit_hard": 20
+  },
+  "label_share": {
+    "legit": 0.3333333333333333,
+    "fraud": 0.3333333333333333,
+    "legit_hard": 0.3333333333333333
+  },
+  "domain_label_counts": {
+    "bank_impersonation": {
+      "legit_hard": 1,
+      "fraud": 1,
+      "legit": 2
+    },
+    "debt_collection_fake": {
+      "fraud": 1,
+      "legit": 1,
+      "legit_hard": 2
+    },
+    "delivery_customs_fee": {
+      "fraud": 1,
+      "legit_hard": 1,
+      "legit": 2
+    },
+    "extortion_threat": {
+      "legit": 1,
+      "fraud": 1,
+      "legit_hard": 1
+    },
+    "family_emergency": {
+      "legit": 1,
+      "legit_hard": 1,
+      "fraud": 1
+    },
+    "government_impersonation": {
+      "legit_hard": 1,
+      "legit": 1,
+      "fraud": 1
+    },
+    "investment_crypto": {
+      "legit_hard": 2,
+      "fraud": 1,
+      "legit": 1
+    },
+    "job_offer": {
+      "legit_hard": 1,
+      "fraud": 1,
+      "legit": 1
+    },
+    "loan_advance_fee": {
+      "legit_hard": 1,
+      "legit": 1,
+      "fraud": 2
+    },
+    "payment_app_support": {
+      "legit_hard": 2,
+      "legit": 2,
+      "fraud": 1
+    },
+    "prize_lottery": {
+      "fraud": 2,
+      "legit": 2,
+      "legit_hard": 1
+    },
+    "romance_scam": {
+      "legit": 1,
+      "legit_hard": 1,
+      "fraud": 2
+    },
+    "tech_support": {
+      "fraud": 1,
+      "legit_hard": 1,
+      "legit": 1
+    },
+    "telecom_sim": {
+      "legit": 1,
+      "fraud": 2,
+      "legit_hard": 2
+    },
+    "virtual_kidnapping": {
+      "legit": 2,
+      "fraud": 2,
+      "legit_hard": 2
+    }
+  },
+  "split_label_counts": {
+    "dev": {
+      "fraud": 4,
+      "legit_hard": 5,
+      "legit": 4
+    },
+    "test": {
+      "fraud": 6,
+      "legit_hard": 3,
+      "legit": 6
+    },
+    "train": {
+      "legit": 10,
+      "legit_hard": 12,
+      "fraud": 10
+    }
+  },
+  "victim_behavior_counts": {
+    "compliant": 31,
+    "hesitant": 19,
+    "resistant": 10
+  },
+  "tactic_counts": {
+    "authority": 8,
+    "secrecy_isolation": 11,
+    "urgency": 10,
+    "fear_threat": 9,
+    "trust_building": 5,
+    "reward": 6,
+    "technical_confusion": 6
+  },
+  "target_counts": {
+    "none": 40,
+    "money_transfer": 18,
+    "card_number": 3,
+    "otp_code": 3,
+    "remote_access_install": 1,
+    "national_id": 3,
+    "link_click": 1
+  },
+  "axis_caller_gender": {
+    "female": 26,
+    "male": 34
+  },
+  "axis_victim_age_band": {
+    "30-49": 14,
+    "50-64": 16,
+    "18-29": 13,
+    "65+": 17
+  },
+  "axis_region": {
+    "andes_sur": 15,
+    "costa_norte": 12,
+    "lima": 15,
+    "amazonia": 18
+  },
+  "axis_formality": {
+    "formal": 18,
+    "neutral": 19,
+    "informal": 23
+  },
+  "axis_length_band": {
+    "short": 14,
+    "medium": 34,
+    "long": 12
+  },
+  "fraud_signal_turn": {
+    "min": 3,
+    "p10": 3.0,
+    "p25": 3.0,
+    "median": 5.0,
+    "mean": 5.05,
+    "p75": 5.5,
+    "p90": 7.200000000000003,
+    "max": 11
+  },
+  "turn_count": {
+    "min": 4,
+    "p10": 6.0,
+    "p25": 8.0,
+    "median": 9.0,
+    "mean": 9.966666666666667,
+    "p75": 11.25,
+    "p90": 15.0,
+    "max": 18
+  },
+  "length": {
+    "min": 72,
+    "p10": 85.0,
+    "p25": 127.0,
+    "median": 163.0,
+    "mean": 175.13333333333333,
+    "p75": 196.25,
+    "p90": 274.2,
+    "max": 407
+  },
+  "duration": {
+    "mean_seconds": 70.05333333333333,
+    "min_seconds": 28.8,
+    "max_seconds": 162.8,
+    "median_seconds": 65.2,
+    "total_hours": 1.1675555555555555,
+    "wpm": 150
+  },
+  "band_compliance": {
+    "short": {
+      "ok": 14
+    },
+    "medium": {
+      "under": 1,
+      "ok": 33
+    },
+    "long": {
+      "ok": 9,
+      "under": 3
+    }
+  },
+  "length_by_label": {
+    "fraud": {
+      "min": 72,
+      "p10": 110.9,
+      "p25": 146.5,
+      "median": 163.5,
+      "mean": 173.45,
+      "p75": 191.0,
+      "p90": 232.80000000000007,
+      "max": 342
+    },
+    "legit": {
+      "min": 75,
+      "p10": 81.8,
+      "p25": 98.5,
+      "median": 124.0,
+      "mean": 142.0,
+      "p75": 168.75,
+      "p90": 225.10000000000008,
+      "max": 274
+    },
+    "legit_hard": {
+      "min": 85,
+      "p10": 130.6,
+      "p25": 156.0,
+      "median": 184.0,
+      "mean": 209.95,
+      "p75": 233.5,
+      "p90": 345.90000000000003,
+      "max": 407
+    }
+  },
+  "legit_hard_official_channel": {
+    "with_channel": 18,
+    "total": 20
+  },
+  "near_duplicates": {
+    "threshold": 0.5,
+    "shingle": 2,
+    "pairs_within_split": 0,
+    "pairs_across_splits": 0,
+    "records_involved": 0,
+    "rate": 0.0,
+    "top_pairs": []
+  },
+  "error_count": 0
+}

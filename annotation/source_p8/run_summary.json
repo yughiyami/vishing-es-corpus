@@ -1,0 +1,44 @@
+{
+  "scenarios_requested": 105,
+  "accepted": 104,
+  "failed": 1,
+  "failed_by_reason": {
+    "rejected:digits_in_text": 1
+  },
+  "candidates": 1,
+  "concurrency": 4,
+  "seed": 9000,
+  "model": "gemini-3.5-flash-lite",
+  "critic_model": null,
+  "prompt_version": "p8",
+  "wall_seconds": 109.66041589999804,
+  "generator_calls": 130,
+  "critic_calls": 0,
+  "generator_tokens": {
+    "prompt": 220078,
+    "output": 77691,
+    "thoughts": 0,
+    "total": 297769
+  },
+  "critic_tokens": {
+    "prompt": 0,
+    "output": 0,
+    "thoughts": 0,
+    "total": 0
+  },
+  "generator_outcomes": {
+    "ok": 104,
+    "rejected": 26
+  },
+  "rejection_rate": 0.2,
+  "critic_outcomes": {},
+  "rejection_issue_codes": {
+    "word_budget": 4,
+    "number_rule": 7,
+    "digits_in_text": 15,
+    "foreign_link": 1,
+    "disclaimer": 3,
+    "coinage": 1,
+    "secret_request_in_legit": 1
+  }
+}

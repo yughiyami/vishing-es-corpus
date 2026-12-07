@@ -1,0 +1,444 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/vishing-es-corpus/dialogue.schema.json",
+  "title": "Vishing ES corpus dialogue record",
+  "description": "One synthetic Peruvian-Spanish phone-call dialogue (one JSON object per JSONL line). All entities are fictional. For defensive vishing-detection research only.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "split",
+    "label",
+    "domain",
+    "tactics",
+    "target_data",
+    "victim_behavior",
+    "scenario",
+    "turns",
+    "first_fraud_signal_turn_model",
+    "first_fraud_signal_turn_rule",
+    "word_count",
+    "taxonomy_version",
+    "generator"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^vsh-s[0-9]+-[0-9]{6}$"
+    },
+    "split": {
+      "enum": [
+        "train",
+        "dev",
+        "test"
+      ]
+    },
+    "label": {
+      "enum": [
+        "fraud",
+        "legit",
+        "legit_hard"
+      ]
+    },
+    "fraud_type": {
+      "enum": [
+        "bank_impersonation",
+        "payment_app_support",
+        "delivery_customs_fee",
+        "family_emergency",
+        "virtual_kidnapping",
+        "extortion_threat",
+        "prize_lottery",
+        "tech_support",
+        "government_impersonation",
+        "investment_crypto",
+        "loan_advance_fee",
+        "telecom_sim",
+        "job_offer",
+        "romance_scam",
+        "debt_collection_fake"
+      ]
+    },
+    "domain": {
+      "enum": [
+        "bank_impersonation",
+        "payment_app_support",
+        "delivery_customs_fee",
+        "family_emergency",
+        "virtual_kidnapping",
+        "extortion_threat",
+        "prize_lottery",
+        "tech_support",
+        "government_impersonation",
+        "investment_crypto",
+        "loan_advance_fee",
+        "telecom_sim",
+        "job_offer",
+        "romance_scam",
+        "debt_collection_fake"
+      ]
+    },
+    "tactics": {
+      "type": "array",
+      "uniqueItems": true,
+      "maxItems": 4,
+      "items": {
+        "enum": [
+          "urgency",
+          "authority",
+          "fear_threat",
+          "reward",
+          "secrecy_isolation",
+          "trust_building",
+          "technical_confusion"
+        ]
+      }
+    },
+    "target_data": {
+      "type": "array",
+      "uniqueItems": true,
+      "minItems": 1,
+      "items": {
+        "enum": [
+          "card_number",
+          "otp_code",
+          "password_pin",
+          "national_id",
+          "money_transfer",
+          "remote_access_install",
+          "link_click",
+          "none"
+        ]
+      }
+    },
+    "victim_behavior": {
+      "enum": [
+        "compliant",
+        "hesitant",
+        "resistant",
+        "hangs_up"
+      ]
+    },
+    "scenario": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scenario_id",
+        "cell",
+        "caller_gender",
+        "victim_age_band",
+        "region",
+        "formality",
+        "length_band"
+      ],
+      "properties": {
+        "scenario_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "cell": {
+          "type": "string",
+          "minLength": 1
+        },
+        "caller_gender": {
+          "enum": [
+            "female",
+            "male"
+          ]
+        },
+        "victim_age_band": {
+          "enum": [
+            "18-29",
+            "30-49",
+            "50-64",
+            "65+"
+          ]
+        },
+        "region": {
+          "enum": [
+            "lima",
+            "costa_norte",
+            "andes_sur",
+            "amazonia"
+          ]
+        },
+        "formality": {
+          "enum": [
+            "formal",
+            "neutral",
+            "informal"
+          ]
+        },
+        "length_band": {
+          "enum": [
+            "short",
+            "medium",
+            "long"
+          ]
+        },
+        "allow_disclaimer": {
+          "type": "boolean"
+        },
+        "target_words": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "first_speaker": {
+          "enum": [
+            "caller",
+            "callee"
+          ]
+        },
+        "slang_markers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "plot_device": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "turns": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 80,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "speaker",
+          "text"
+        ],
+        "properties": {
+          "speaker": {
+            "enum": [
+              "caller",
+              "callee"
+            ]
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "word_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "taxonomy_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "entities": {
+      "type": "object"
+    },
+    "generator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "model",
+        "prompt_version",
+        "seed",
+        "timestamp"
+      ],
+      "properties": {
+        "model": {
+          "type": "string",
+          "minLength": 1
+        },
+        "prompt_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "seed": {
+          "type": "integer"
+        },
+        "run_seed": {
+          "type": "integer"
+        },
+        "thinking_level": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "timestamp": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9:.]+Z$"
+        },
+        "style_edits": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "attempt": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "prior_rejections": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "turn_merges": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "first_fraud_signal_turn_model": {
+      "description": "0-based index of the first caller turn with a fraud cue, as annotated by the generator model. Not human-validated.",
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "first_fraud_signal_turn_rule": {
+      "description": "Same, computed by the deterministic cue-lexicon heuristic in corpus/checks.py (rule_signal_turn). Null if no caller turn matches or for legit classes.",
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "selection": {
+      "description": "How this dialogue was selected among candidates (generate-then-rerank). Absent for single-candidate, un-reranked output.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "n_candidates",
+        "selected_index"
+      ],
+      "properties": {
+        "n_candidates": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "selected_index": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "critic_model": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "critic_thinking_level": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "critic_scores": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "critic_mean": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "penalty": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "penalty_reasons": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "final_score": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "n_valid": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "verification_requested": {
+      "description": "What identity check the caller asked for in a legit/legit_hard call: none, or non_secret (name, district, last purchase, last digits). Null for fraud. Secrets are never requested in genuine calls.",
+      "enum": [
+        "none",
+        "non_secret",
+        null
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "label": {
+            "const": "fraud"
+          }
+        },
+        "required": [
+          "label"
+        ]
+      },
+      "then": {
+        "required": [
+          "fraud_type"
+        ],
+        "properties": {
+          "tactics": {
+            "minItems": 1
+          },
+          "target_data": {
+            "items": {
+              "not": {
+                "const": "none"
+              }
+            }
+          },
+          "first_fraud_signal_turn_model": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "else": {
+        "not": {
+          "required": [
+            "fraud_type"
+          ]
+        },
+        "properties": {
+          "tactics": {
+            "maxItems": 0
+          },
+          "target_data": {
+            "const": [
+              "none"
+            ]
+          },
+          "first_fraud_signal_turn_model": {
+            "type": "null"
+          },
+          "first_fraud_signal_turn_rule": {
+            "type": "null"
+          }
+        }
+      }
+    }
+  ]
+}

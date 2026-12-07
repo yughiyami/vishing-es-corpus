@@ -1,0 +1,45 @@
+{
+  "scenarios_requested": 60,
+  "accepted": 59,
+  "failed": 1,
+  "failed_by_reason": {
+    "rejected:first_speaker": 1
+  },
+  "candidates": 1,
+  "concurrency": 4,
+  "seed": 1,
+  "model": "gemini-3.5-flash-lite",
+  "critic_model": null,
+  "prompt_version": "p5",
+  "wall_seconds": 75.49202520000108,
+  "generator_calls": 84,
+  "critic_calls": 0,
+  "generator_tokens": {
+    "prompt": 134372,
+    "output": 43943,
+    "thoughts": 0,
+    "total": 178315
+  },
+  "critic_tokens": {
+    "prompt": 0,
+    "output": 0,
+    "thoughts": 0,
+    "total": 0
+  },
+  "generator_outcomes": {
+    "ok": 58,
+    "rejected": 22
+  },
+  "critic_outcomes": {},
+  "rejection_issue_codes": {
+    "first_speaker": 13,
+    "word_budget": 1,
+    "digits_in_text": 2,
+    "secret_request_in_legit": 1,
+    "alternation": 3,
+    "schema": 1,
+    "disclaimer": 1,
+    "signal_turn_speaker": 5
+  },
+  "note": "merged: first pass plus --resume --retry-round 1 for failed scenarios"
+}

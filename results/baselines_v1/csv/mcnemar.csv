@@ -1,0 +1,9 @@
+split,recipe_a,recipe_b,only_a_correct,only_b_correct,p_two_sided
+test,R0,R1,36,264,5.13634e-44
+test,R1,R2,3,83,2.74216e-21
+test,R2,R3,6,4,0.753906
+test,R3,R4,16,8,0.15159
+test_unseen_family,R0,R1,109,228,8.30446e-11
+test_unseen_family,R1,R2,2,194,3.84473e-55
+test_unseen_family,R2,R3,5,4,1
+test_unseen_family,R3,R4,34,5,2.42991e-06

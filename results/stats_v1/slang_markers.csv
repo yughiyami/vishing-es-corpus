@@ -1,0 +1,29 @@
+scope,marker,dialogues_with_marker_share,uses,per_1000_words
+all,ahorita,0.04903,195,0.2016
+all,pues,0.04878,194,0.2005
+all,pe,0.02489,99,0.1023
+all,nomas,0.04551,181,0.1871
+all,este,0.01207,48,0.0496
+all,o sea,0.03696,147,0.1519
+all,ya pues,0.00126,5,0.0052
+fraud,ahorita,0.05332,85,0.1964
+fraud,pues,0.04768,76,0.1756
+fraud,pe,0.03137,50,0.1155
+fraud,nomas,0.0458,73,0.1687
+fraud,este,0.01317,21,0.0485
+fraud,o sea,0.03576,57,0.1317
+fraud,ya pues,0.00125,2,0.0046
+legit,ahorita,0.04439,53,0.2113
+legit,pues,0.05025,60,0.2392
+legit,pe,0.02513,30,0.1196
+legit,nomas,0.05611,67,0.2671
+legit,este,0.01256,15,0.0598
+legit,o sea,0.0335,40,0.1594
+legit,ya pues,0.00168,2,0.008
+legit_hard,ahorita,0.04794,57,0.2008
+legit_hard,pues,0.04878,58,0.2044
+legit_hard,pe,0.01598,19,0.0669
+legit_hard,nomas,0.03448,41,0.1445
+legit_hard,este,0.01009,12,0.0423
+legit_hard,o sea,0.04205,50,0.1762
+legit_hard,ya pues,0.00084,1,0.0035

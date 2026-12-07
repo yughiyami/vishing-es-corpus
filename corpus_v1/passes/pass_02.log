@@ -1,0 +1,16 @@
+generating 4 dialogues (model=gemini-3.5-flash-lite, candidates=1, concurrency=4, seed=100) -> D:\proyectos\proyecto\vishing-es-corpus\corpus_v1\dialogues.jsonl
+[1/4] vsh-s100-000339 fraud -> ok
+[2/4] vsh-s100-000490 fraud -> ok
+[3/4] vsh-s100-000295 legit_hard -> rejected:disclaimer
+[4/4] vsh-s100-000233 fraud -> rejected:coinage
+
+=== summary ===
+scenarios requested this run: 4 | accepted: 2 | failed: 2
+generator calls: 8 {'rejected': 6, 'ok': 2}
+generator tokens: prompt 14631 | output 4455 | thoughts 0 | total 19086
+per accepted dialogue: generator prompt 7316 / output 2228 / total 9543 tokens; critic total 0; all 9543
+wall time: 11.3 s (5.65 s per accepted dialogue at concurrency 4)
+naive projection to 6000 dialogues: 57.3M tokens, 9.4 h wall at this concurrency
+rejection rate (non-ok generator calls / calls): 75.0%
+rejection issue codes: {'disclaimer': 3, 'coinage': 5}
+failed scenarios by reason: {'rejected:disclaimer': 1, 'rejected:coinage': 1}
